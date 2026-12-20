@@ -117,6 +117,20 @@ The project tracks every feature in a capability register (`CAPABILITY_REGISTER.
 | Overlay pipeline | Overlays are streamed into the export through named pipes |
 | Low-end hardware | Runs on an 8 GB laptop, with a memory-leak guard in the tests |
 
+## Development timeline
+
+The dates come from the project's private Git history (623 commits, 4 Nov – 4 Dec 2026). That history is not published, because it contains my personal working notes. From now on, new work is committed here.
+
+| Date (2026) | Milestone |
+|---|---|
+| Before 4 Nov | Module 1: the core editor (import, timeline, preview, export) |
+| 4–7 Nov | First commit; caption import and export (SRT / ASS), audio tools, keyframed effects and compositions (337 commits in 4 days) |
+| 12–14 Nov | Remotion / HyperFrames animation engines; publishing to four platforms; a test safety net with per-test timeouts and a leak guard |
+| 15 Nov | Timeline repaint on a playhead move: 260–380 ms down to under 1 ms |
+| 16–21 Nov | 55 professionally edited Shorts broken down into 58 techniques; the auto-edit agent edits by that rule book |
+| 28 Nov – 4 Dec | Protection for verse captions and recitation; proof runs of the auto-edit |
+| Now | About 80% complete; the auto-edit is being tuned |
+
 ## Size
 
 | | Files | Lines |
