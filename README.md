@@ -121,6 +121,8 @@ The project tracks every feature in a capability register (`CAPABILITY_REGISTER.
 
 The dates come from the project's private Git history (623 commits, 4 Nov – 4 Dec 2026). That history is not published, because it contains my personal working notes. From now on, new work is committed here.
 
+**How it was built:** by me with AI coding assistants (Claude Code). I designed, directed, tested and reviewed every part.
+
 | Date (2026) | Milestone |
 |---|---|
 | Before 4 Nov | Module 1: the core editor (import, timeline, preview, export) |
