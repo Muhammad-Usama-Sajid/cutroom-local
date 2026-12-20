@@ -1,0 +1,49 @@
+{
+ "id": "speakers_multicam",
+ "title": "Speakers and several cameras",
+ "about": "Tell voices apart (who speaks when), name them, remove one, and cut between camera angles to follow the speaker.",
+ "cost": "fast",
+ "commands": {
+  "speakers.detect": {
+   "when": "A podcast, interview, Q and A or discussion has two or more voices.",
+   "not_when": "A Bayan with one speaker: nothing to find.",
+   "cost": "slow",
+   "needs": ["model"],
+   "pairs_with": ["speakers.rename", "speakers.label_captions", "multicam.follow_speakers"]
+  },
+  "speakers.label_captions": {
+   "when": "Captions should say who is speaking (an interview, a Q and A).",
+   "not_when": "One speaker only; a Short where the face already shows who speaks.",
+   "by_kind": {"other": "Podcasts and interviews: names at the first turn of each person, colours after."},
+   "pairs_with": ["speakers.detect"]
+  },
+  "speakers.remove": {
+   "when": "The interviewer's questions or one voice should go and the rest should play straight on.",
+   "limits": "A turn over recitation is refused."
+  },
+  "speakers.rename": {
+   "when": "The owner knows who 'Speaker 2' is and the name should show in the transcript and the speaker captions.",
+   "pairs_with": ["speakers.label_captions"],
+   "limits": "Names as the owner spells them; honorifics written in full."
+  },
+  "speakers.select": {
+   "when": "One speaker's parts are needed for another command: cut the host's questions, caption only the guest, mark a guest's answers for Shorts.",
+   "pairs_with": ["timeline.extract_many", "speakers.detect"],
+   "limits": "Islamic video: ranges over recitation must not be cut."
+  },
+  "multicam.cut_to_angle": {
+   "when": "A multicam edit should switch camera from a moment on: to the close-up on a key line, to the wide shot when two people talk at once, or to hide a jump cut.",
+   "not_when": "The angles are not stacked and synced yet; following every speaker turn by hand (multicam.follow_speakers does it).",
+   "where": "At the start of a sentence or a reaction; hold each angle at least about 2 s.",
+   "by_kind": {"bayan_long": "A wide and a close angle: switch at paragraph changes, the close-up for the strong lines, about every 10-30 s."},
+   "pairs_with": ["multicam.follow_speakers"]
+  },
+  "multicam.follow_speakers": {
+   "when": "A podcast or interview filmed with one camera per person should show whoever speaks.",
+   "why": "Showing the speaker's face keeps attention; a wide shot covers overlaps.",
+   "where": "At each speaker's turn, never a shot shorter than about 2 s.",
+   "cost": "medium",
+   "pairs_with": ["speakers.detect"]
+  }
+ }
+}

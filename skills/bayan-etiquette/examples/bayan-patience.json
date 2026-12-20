@@ -1,0 +1,31 @@
+{
+ "goal": "clean_talk",
+ "task": "bayan-patience",
+ "fixture": "basic",
+ "summary": "Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.",
+ "steps": [
+  {
+   "cmd": "clip.remove",
+   "args": {
+    "clip_id": "@a1clip",
+    "ripple": false
+   },
+   "reason": "Background music would play under both Quran verses (removed before the cut splits it).",
+   "confidence": 0.8
+  },
+  {
+   "cmd": "timeline.extract_many",
+   "args": {
+    "ranges": [
+     [
+      9779,
+      10200
+     ]
+    ]
+   },
+   "reason": "Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.",
+   "confidence": 0.85
+  }
+ ],
+ "notes": "Approved on the golden task 'bayan-patience' of benchmarks/phase_c_ab.py: The basic fixture as an Urdu Bayan: two clips with a Quran verse in each, background music, a placeholder title."
+}

@@ -1,0 +1,12 @@
+{
+ "id": "bayan-etiquette",
+ "name": "Bayan etiquette",
+ "description": "Edits an Islamic talk (Bayan, khutbah, dars) with respect: quotations whole and the pause after them kept, calm graphics, no sound effects, honorifics written in full; recitation kept whole, with no music under it, when the video has some.",
+ "goals": ["clean_talk", "polish", "documentary"],
+ "languages": ["ur", "hi", "en"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["timeline.extract_many"],
+ "use_when": "A Bayan, khutbah, dars, tafsir or naat with Quran recitation, hadith or Arabic quotations, in Urdu, Hindi or English.",
+ "author": "Cutroom Local (first-party)"
+}

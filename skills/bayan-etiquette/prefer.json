@@ -1,0 +1,4 @@
+{
+ "prefer": ["timeline.extract_many", "audio.clip"],
+ "avoid": ["clip.speed", "clip.speed_ramp", "clip.blend_mode"]
+}

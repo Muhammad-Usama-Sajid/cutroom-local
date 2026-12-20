@@ -1,0 +1,10 @@
+{
+  "id": "marker-tools",
+  "name": "Marker Tools",
+  "version": "1.0.0",
+  "api_version": 1,
+  "entry": "main.py",
+  "author": "Cutroom Local example",
+  "description": "Example extension: adds a marker every 5 seconds (one undo) and shows a timeline summary.",
+  "permissions": ["commands", "read_project", "edit_project"]
+}

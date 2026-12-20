@@ -1,0 +1,28 @@
+documentary on 'doc-winter'
+
+The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.
+
+1. marker.add
+   {"position_ms": 0, "name": "Hook: winter came too early"}
+   The hook's chapter.
+2. marker.add
+   {"position_ms": 10000, "name": "Turning point: the order"}
+   The story turns where the order comes.
+3. graphic.update
+   {"clip_id": "f828a198320f4343b02f5f804d32ee98", "graphic": {"kind": "text", "x": 360, "y": 820, "width": 1200, "height": 130, "font_size": 72, "bold": true, "alignment": "center", "stroke_width": 3, "stroke_color": "#000000", "text": "Winter on the Ridge"}}
+   The placeholder becomes the film's title.
+4. clip.move
+   {"clip_id": "f828a198320f4343b02f5f804d32ee98", "start_ms": 2693}
+   The hook line plays first; the title follows it.
+5. graphic.add
+   {"graphic": {"kind": "text", "x": 360, "y": 820, "width": 1200, "height": 130, "font_size": 72, "bold": true, "alignment": "center", "stroke_width": 3, "stroke_color": "#000000", "text": "The Order"}, "track_id": "v2", "start_ms": 10400, "duration_ms": 3000, "name": "Title"}
+   A title where the second act begins.
+6. track.state
+   {"track_id": "a1", "gain_db": -14.0}
+   The music becomes a low bed under the narration.
+7. transition.add
+   {"outgoing_id": "c2c4af9379a543eea12c6f8d6e9556ec", "incoming_id": "415c9d7a6ded4703b0df07794c98fd98", "kind": "dip_to_black", "duration_ms": 600}
+   One dip to black between the two acts.
+8. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

@@ -1,0 +1,109 @@
+{
+  "method": "Alternating order f=0 then f=0.3, three runs each, runtime_profile --skip-engine, offscreen, sequential, battery power. Baseline (pre-fix, debounce+cancel-on-request): frames_presented 1, settle 660.59 ms, cold 714.25 ms (benchmarks/baseline-20261104.json).",
+  "runs": [
+    {
+      "file": "scrub-f0-1.json",
+      "young_fraction": 0.0,
+      "frames_presented": 6,
+      "settle_ms": 1143.18,
+      "settle_over_median_worker": 1.758,
+      "worker_median_ms": 650.16,
+      "cold_presented_median_ms": 691.1,
+      "warm_presented_median_ms": 22.42
+    },
+    {
+      "file": "scrub-f0-2.json",
+      "young_fraction": 0.0,
+      "frames_presented": 4,
+      "settle_ms": 1528.91,
+      "settle_over_median_worker": 1.287,
+      "worker_median_ms": 1187.55,
+      "cold_presented_median_ms": 605.34,
+      "warm_presented_median_ms": 16.83
+    },
+    {
+      "file": "scrub-f0-3.json",
+      "young_fraction": 0.0,
+      "frames_presented": 5,
+      "settle_ms": 752.0,
+      "settle_over_median_worker": 1.074,
+      "worker_median_ms": 700.07,
+      "cold_presented_median_ms": 744.47,
+      "warm_presented_median_ms": 17.59
+    },
+    {
+      "file": "scrub-f0.3-1.json",
+      "young_fraction": 0.3,
+      "frames_presented": 5,
+      "settle_ms": 1017.47,
+      "settle_over_median_worker": 1.585,
+      "worker_median_ms": 641.76,
+      "cold_presented_median_ms": 729.76,
+      "warm_presented_median_ms": 19.85
+    },
+    {
+      "file": "scrub-f0.3-2.json",
+      "young_fraction": 0.3,
+      "frames_presented": 5,
+      "settle_ms": 1115.78,
+      "settle_over_median_worker": 1.515,
+      "worker_median_ms": 736.59,
+      "cold_presented_median_ms": 656.16,
+      "warm_presented_median_ms": 23.42
+    },
+    {
+      "file": "scrub-f0.3-3.json",
+      "young_fraction": 0.3,
+      "frames_presented": 5,
+      "settle_ms": 1209.43,
+      "settle_over_median_worker": 1.801,
+      "worker_median_ms": 671.55,
+      "cold_presented_median_ms": 735.44,
+      "warm_presented_median_ms": 19.54
+    }
+  ],
+  "summary_f0.0": {
+    "frames_presented": {
+      "median": 5,
+      "min": 4,
+      "max": 6
+    },
+    "settle_ms": {
+      "median": 1143.18,
+      "min": 752.0,
+      "max": 1528.91
+    },
+    "settle_over_median_worker": {
+      "median": 1.287,
+      "min": 1.074,
+      "max": 1.758
+    },
+    "cold_presented_median_ms": {
+      "median": 691.1,
+      "min": 605.34,
+      "max": 744.47
+    }
+  },
+  "summary_f0.3": {
+    "frames_presented": {
+      "median": 5,
+      "min": 5,
+      "max": 5
+    },
+    "settle_ms": {
+      "median": 1115.78,
+      "min": 1017.47,
+      "max": 1209.43
+    },
+    "settle_over_median_worker": {
+      "median": 1.585,
+      "min": 1.515,
+      "max": 1.801
+    },
+    "cold_presented_median_ms": {
+      "median": 729.76,
+      "min": 656.16,
+      "max": 735.44
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "id": "talk_cleanup",
+ "title": "Cleaning a talk",
+ "about": "Make a recorded talk tight and smooth: pauses out or faster, the cuts smooth to the ear, takes put in order from a script.",
+ "cost": "fast",
+ "commands": {
+  "timeline.remove_pauses": {
+   "when": "The pauses a speech check found (Find Pauses) should go, and the room's own quiet sound should stay at every join.",
+   "why": "Cuts into digital silence sound like holes; room tone hides them.",
+   "by_kind": {
+    "bayan_long": "Remove only long, lost pauses; a Bayan's pauses are part of the delivery.",
+    "bayan_short": "Tighten firmly: pauses over about 0.4 s go down to about 0.3 s.",
+    "family_moment": "Usually nothing to remove: no speech."
+   },
+   "pairs_with": ["audio.cut_fades", "audio.room_tone"],
+   "limits": "Never inside recitation or right after a verse."
+  },
+  "timeline.speed_up_many": {
+   "when": "Quiet parts of a tutorial, cooking step or screen recording should pass quickly but stay visible.",
+   "not_when": "A Bayan or any religious speech: speed changes there look disrespectful. Never on recitation.",
+   "cost": "medium"
+  },
+  "audio.room_tone": {
+   "when": "Cuts in speech drop to dead silence or click, and the recording's room tone was learnt.",
+   "where": "At every sound cut of the talk.",
+   "pairs_with": ["timeline.extract_many", "timeline.remove_pauses"]
+  },
+  "audio.cut_fades": {
+   "when": "After any cutting of speech: every audio cut gets a short fade so nothing clicks.",
+   "why": "A cheap step that removes clicks at every cut; do it last in the cutting pass.",
+   "pairs_with": ["timeline.extract_many", "timeline.remove_pauses", "clip.ripple_trim"]
+  },
+  "script.assemble": {
+   "when": "Each line of a script has a chosen take and the takes should become the first edit.",
+   "cost": "medium"
+  },
+  "media.attach_transcript": {
+   "when": "A media file has a transcript (from whisper or a file) that the planners and captions should use."
+  }
+ }
+}

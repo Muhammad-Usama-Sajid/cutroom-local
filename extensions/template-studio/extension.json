@@ -1,0 +1,13 @@
+{
+  "id": "template-studio",
+  "name": "AI Template Studio",
+  "version": "0.2.1",
+  "api_version": 2,
+  "cutroom_versions": ">=0.5.0,<1.0",
+  "entry": "main.py",
+  "author": "Cutroom",
+  "description": "Turns a plain-language description into an editable, reusable template: generate with a connected model, copy a prompt for a free chatbot and upload its answer, or save the selected layers as a template with declared parameters. Templates are data in Cutroom's own format; nothing leaves the PC except through the app's model providers.",
+  "permissions": ["commands", "read_project", "edit_project", "templates", "model_providers", "render", "panel",
+                  "background_jobs"],
+  "self_check": true
+}

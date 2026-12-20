@@ -1,0 +1,41 @@
+{
+ "id": "transitions",
+ "title": "Transitions",
+ "about": "What happens at a cut. A plain cut is the default; a transition must have a reason (time passes, a chapter changes, a card scene starts).",
+ "cost": "fast",
+ "commands": {
+  "transition.add": {
+   "when": "A cut is too abrupt, time passes, or a new chapter or card scene starts.",
+   "not_when": "Between every clip (amateur sign); across recitation.",
+   "where": "At a real scene, place or time change; 300-500 ms for a dissolve, 250-300 ms for a whip.",
+   "by_kind": {
+    "bayan_long": "Cuts; a short cross dissolve (300-500 ms) only at chapter changes.",
+    "bayan_short": "Cuts only.",
+    "family_moment": "Cuts; one dissolve for time passing at most.",
+    "motion_explainer": "Cuts; a wipe or flash only into and out of card scenes; from the training batch (request 114): shape_morph (a card grows, 400-500 ms) into a stage, zoom_blur (300 ms) back from a stage to the speaker, whip_left / whip_right (250-300 ms) to clear a stage.",
+    "other": "Hard cuts by default; a dip to black for a big time jump; whips only in fast vlogs, travel and ads."
+   },
+   "limits": "No glitch, spin or velocity transitions on Islamic content: glitch_slices and glitch_blocks are for other videos only, and every training-batch kind refuses a protected part (recitation)."
+  },
+  "transition.apply_template": {
+   "when": "A saved transition (the channel's own) should be reused at a real scene or time change.",
+   "not_when": "Between every clip; across recitation.",
+   "pairs_with": ["transition.add"],
+   "limits": "Islamic video: no glitch, spin or velocity transitions."
+  },
+  "transition.at_cuts": {
+   "when": "A talk was cut (pauses, fillers, repeats) and the owner asked for soft fades or mixes at those jump cuts.",
+   "not_when": "He did not ask (jump cuts stay hard, the Shorts way); near recitation; an Islamic video gets soft mixes only.",
+   "by_kind": {
+    "bayan_long": "Soft 300 ms mixes, few.",
+    "bayan_short": "200 ms cross dissolves at some cuts, never near a verse.",
+    "motion_explainer": "200 ms, the style's kinds in turn."
+   },
+   "why": "The edit's own cuts make new clips whose ids no plan can know before the cuts run: this finds the cut by its time.",
+   "pairs_with": [
+    "timeline.extract_many"
+   ],
+   "limits": "A cut too near a protected range or short of media on either side stays a hard cut; refused when none could take one."
+  }
+ }
+}

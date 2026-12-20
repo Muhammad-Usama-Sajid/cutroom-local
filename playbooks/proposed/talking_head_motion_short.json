@@ -1,0 +1,53 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "talking_head_motion_short",
+  "title": "Talking-Head Motion Short",
+  "best_for": "A talk Short of 15-60 s made the way the owner's 55 training Shorts are made: a headline by 1 s, word captions with one big key word, a new picture about every 1.5 s (key word, card, icon, stage, B-roll or punch-in), one accent colour, back to the face after every stage; no music and no sound hits.",
+  "kinds": ["bayan_short", "motion_explainer", "other"],
+  "source": "docs/research/training-batch1/README.md (proposed by helper STUDY, 16 Nov 2026; BRAIN decides when to wire it in)",
+  "beats": [
+    {"id": "hook", "seconds": [0, 2], "say": "Motion from the first frame; the promise as a 2-5 word headline by 1 s, a second change before 2 s."},
+    {"id": "setup", "seconds": [2, 8], "say": "The problem in one or two lines, each with its key word big."},
+    {"id": "build", "seconds": [8, 50], "say": "One picture per idea: a key word, a label, a card, an icon, a short stage or B-roll, then back to the face."},
+    {"id": "payoff", "seconds": [3, 8], "say": "The answer the hook promised, the strongest key word of the video."},
+    {"id": "close", "seconds": [2, 4], "say": "The last line, or a short invite (share it with your family); it may loop into the start."}
+  ],
+  "families": ["structure", "framing", "captions", "overlays", "icons", "cards", "transitions", "look", "sound", "broll"],
+  "moves": ["keep", "trim_weak", "hook_first", "punch_in", "title", "emphasis_word", "word_pop", "lower_third",
+            "icon_accent", "card_scene", "light_sweep", "broll", "closing_line", "accent", "nasheed_bed"],
+  "budgets": {
+    "visual_changes_per_min": 40,
+    "overlays_at_once": 2,
+    "graphics_per_min": 20,
+    "punch_ins_per_min": 4,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 300,
+    "max_quiet_ms": 1500
+  },
+  "timing": {"title_ms": 1300, "emphasis_ms": 900, "icon_ms": 1300, "lower_third_ms": 1400, "closing_ms": 2500,
+             "punch_ms": 1600, "cold_open_ms": 2000, "pause_max_ms": 300, "pause_keep_ms": 150, "weak_min_ms": 1000,
+             "card_ms": 2300, "sparkles_ms": 2000, "accent_ms": 800},
+  "placement": {"anchor": ["key_word", "key_moment", "shot_change"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "best_moment", "emphasis": "top_moments", "icon": "keyword", "words": "key_words"},
+  "look": {"zoom_to": 1.0, "punch_to": 1.2, "sparkles": "none", "motion_look": "clean_cards"},
+  "rules": {
+    "captions": "1-4 words a card at chest height, words appear one by one; one key word per caption 2-3x bigger in the accent colour.",
+    "colour": "One accent colour for the whole video, white text, one dark or light neutral.",
+    "stages": "Full-screen stages (card_scene) at most about a fifth of the run time, each 1.5-3 s, then back to the face.",
+    "at_once": "Captions plus one main graphic; a label may join it; never over the eyes or mouth.",
+    "punch_ins": "Alternate in and out (about 1.2x), on a strong word or to hide a jump cut; never two in a row.",
+    "transitions": "Hard cuts; a white flash or a panel wipe of 100-400 ms only into and out of stages.",
+    "text_behind_person": "Once, on the title (question 189 default).",
+    "sound": "No music; a nasheed bed only when the owner wants one; no sound accents on an Islamic video."
+  },
+  "wants_when_built": ["label_tag", "ui_card", "checklist_card", "image_card", "chat_bubble", "grid_background",
+                       "phone_mockup", "face_circle", "keyword_serif_mix", "focus_pull_open", "underline_draw"],
+  "phrases": {
+    "title": {"en": "One lesson", "ur": "ایک سبق"},
+    "label": {"en": "Key point", "ur": "اہم بات"},
+    "closing": {"en": "Share it with your family", "ur": "اپنے گھر والوں کو بھیجیں"},
+    "pops": {"ur": ["صبر", "شکر", "سچ", "محنت"], "en": ["Patience", "Gratitude", "Truth", "Effort"]}
+  }
+}

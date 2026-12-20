@@ -1,0 +1,12 @@
+{
+ "id": "shorts-rubric",
+ "name": "Shorts rubric",
+ "description": "Judges a Short before its hook: whole sentences, quotations and Quran verses whole with who said them, no cut that turns a sentence round, no anger or controversy as the draw. A Bayan variant for Islamic talks.",
+ "goals": ["daily_short"],
+ "languages": ["en", "ur", "hi"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["timeline.extract_many", "clip.remove"],
+ "use_when": "Any Short, Reel or TikTok cut from a longer talk, and above all a Short from a Bayan, khutbah or dars.",
+ "author": "Cutroom Local (first-party)"
+}

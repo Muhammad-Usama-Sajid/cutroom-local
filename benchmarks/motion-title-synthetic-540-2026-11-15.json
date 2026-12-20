@@ -1,0 +1,31 @@
+{
+  "label": "synthetic-540-2026-11-15",
+  "size": "540x1024",
+  "window": null,
+  "project": "synthetic",
+  "cpus": 12,
+  "new": {
+    "total_s": 6.47,
+    "rasters_s": 0.58,
+    "frames": 60,
+    "s_per_frame": 0.1078,
+    "s_per_frame_without_rasters": 0.0982
+  },
+  "old": {
+    "total_s": 566.88,
+    "rasters_s": 0.11,
+    "frames": 60,
+    "s_per_frame": 9.4481,
+    "s_per_frame_without_rasters": 9.4463
+  },
+  "pictures": {
+    "window": [
+      0,
+      30
+    ],
+    "max": 0,
+    "mean": 0.0,
+    "samples_over_2": 0,
+    "samples": 3133440
+  }
+}

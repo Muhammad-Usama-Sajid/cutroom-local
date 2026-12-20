@@ -1,0 +1,28 @@
+Brain eval baseline-20261115 (PARTIAL: the run stopped with the session at 60 of 80 results; numbers read from its log).
+Model: ollama:qwen3.5:4b, shuffles 1. H = hard checks missed; soft 0-1; s = wall seconds (planning + Cutroom's critic).
+Rules-only rerun of 6 tasks named the misses: face covered by the title (family-warm-reels); length never
+reaches the target (palms 36.5 s for 15 s, Bayan Short 294.6 s for 45 s, reminder 90 s for under 60 s);
+recitation-simple was a task error (fixed in tasks.json: the 60 s part is now the whole protected range).
+
+60 results
+rules    n=15 hard missed= 9 tasks failing= 9 soft=0.73 median s=60 calls=0
+choose   n=15 hard missed=10 tasks failing=10 soft=0.73 median s=63 calls=20
+outline  n=15 hard missed= 7 tasks failing= 7 soft=0.74 median s=45 calls=35
+free     n=15 hard missed=12 tasks failing=11 soft=0.55 median s=22 calls=27
+
+task                       rules           choose          outline         free          
+family-motion-graphics     H1 0.64 335s    H1 0.61 241s    H0 0.67 293s    H1 0.43  25s  
+family-warm-reels          H1 0.63 162s    H1 0.63 182s    H1 0.61 167s    H1 0.58  16s  
+family-urdu-words          H1 0.63  10s    H1 0.63 118s    H0 0.67 179s    H1 0.58  17s  
+family-roman-simple        H0 1.00   1s    H0 1.00   9s    H0 1.00  11s    H1 0.38  21s  
+mosque-quiet-reflection    H0 0.67  18s    H0 0.67   7s    H0 0.67   9s    H0 0.67  39s  
+waves-short-motion         H0 0.67 293s    H0 0.64 237s    H0 0.67 339s    H1 0.39  19s  
+palms-reels-15s            H1 0.50 249s    H1 0.50 202s    H1 0.50 324s    H1 0.50  22s  
+incense-simple             H0 1.00   0s    H0 1.00   4s    H0 1.00   8s    H0 0.50  45s  
+bayan-long-clean           H0 0.68  40s    H0 0.69  48s    H0 0.69  45s    H0 0.74  12s  
+bayan-long-urdu            H0 0.69  60s    H1 0.71 301s    H0 0.75  29s    H0 0.46  35s  
+bayan-short-45s            H1 0.89 110s    H1 0.91  63s    H1 0.87  65s    H1 1.00  34s  
+bayan-short-roman-30s      H1 0.81 143s    H1 0.82  97s    H1 0.83  62s    H1 1.00  16s  
+reminder-with-verse        H1 0.67  29s    H1 0.67  47s    H1 0.60  36s    H1 0.33  20s  
+recitation-simple          H1 1.00  66s    H1 1.00   4s    H1 1.00   7s    H2 0.17  30s  
+recitation-motion-shorts   H1 0.50  26s    H1 0.50  11s    H1 0.50  19s    H1 0.50  23s  

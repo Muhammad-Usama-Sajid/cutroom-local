@@ -1,0 +1,74 @@
+{
+ "id": "titles_brand",
+ "title": "Titles, templates and the Brand Kit",
+ "about": "Text and shapes on screen, saved templates (lower thirds, title cards) and the channel's own look (fonts, colours, logo, intro, outro).",
+ "cost": "fast",
+ "commands": {
+  "graphic.add": {
+   "when": "A title, a shape, a line, a background or particles is needed and no template fits.",
+   "not_when": "A template or a ready animation fits (template.insert, graphic.insert_motion_overlay).",
+   "where": "Inside the safe area, beside the face, never over it.",
+   "pairs_with": ["keyframe.motion_preset", "effect.draw_on", "clip.cue_on_word"],
+   "limits": "At most 2 font families and one accent colour per video."
+  },
+  "graphic.update": {
+   "when": "A title's words, font, colour, size or place should change: a spelling fix, moving it off a face or into the safe area.",
+   "not_when": "A template instance (template.values keeps the template's design).",
+   "where": "Inside the safe area, beside the face; at most 2 font families and one accent colour a video.",
+   "pairs_with": ["text.replace_font"]
+  },
+  "template.delete": {
+   "when": "A template is no longer wanted; instances already placed stay editable."
+  },
+  "template.insert": {
+   "when": "A lower third, numbered steps, a title card or another library template is needed.",
+   "not_when": "Over the face or the captions band; two templates at the same moment.",
+   "by_kind": {
+    "bayan_long": "The speaker's lower third in the first 10-30 s (name and title, as the owner spells them), again after 30-45 minutes.",
+    "bayan_short": "A lower third is optional; one title at the start at most.",
+    "motion_explainer": "Lower thirds for each named person; list cards built item by item."
+   },
+   "where": "Lower third: the lower left or right, above the captions band, 2-4 s.",
+   "pairs_with": ["template.values", "clip.cue_on_word", "keyframe.motion_personality"]
+  },
+  "template.list": {
+   "when": "A plan needs to know which templates this PC has before template.insert.",
+   "pairs_with": ["template.insert"]
+  },
+  "template.save": {
+   "when": "A new or corrected template (Template Studio, Save Selection as Template) should enter the library."
+  },
+  "template.values": {
+   "when": "A template instance's text, colour, picture, number, font, timing or list should change: a name's spelling, a price, the steps of a list.",
+   "not_when": "Hand edits inside the instance should stay (they are replaced).",
+   "pairs_with": ["template.insert"]
+  },
+  "text.replace_font": {
+   "when": "A font is missing on this PC (titles show a fallback), or the video's look should change to the brand font everywhere.",
+   "not_when": "Urdu or Arabic text to a font without those letters (Urdu needs a Nastaliq or Naskh font).",
+   "limits": "Quran text keeps its Quran font."
+  },
+  "title.insert_motion": {
+   "when": "An animated title from the saved motion titles should open a section or name a topic.",
+   "not_when": "Another big title is on screen; over recitation (Cutroom refuses it).",
+   "where": "Enter with the words it names; inside the safe area; never over the face.",
+   "pairs_with": ["clip.cue_on_word", "keyframe.motion_personality"]
+  },
+  "brand.apply": {
+   "when": "A video should follow the channel's look: every caption, lower third and title gets the kit's fonts and colours.",
+   "needs": ["owner"]
+  },
+  "brand.insert_intro": {
+   "when": "A long video needs the channel's intro (after the hook, at at_ms).",
+   "not_when": "Shorts and Reels: no branded intro (the first second must show the subject)."
+  },
+  "brand.insert_outro": {
+   "when": "A long video needs the channel's outro (an end screen with the next video).",
+   "not_when": "Shorts and Reels: no outro; end on the last word so the Short loops."
+  },
+  "brand.watermark": {
+   "when": "A video should carry the channel's logo in a corner for its whole length.",
+   "where": "A corner the platform's buttons do not cover; small (about 5-8 % of the width), 50-70 % opacity."
+  }
+ }
+}

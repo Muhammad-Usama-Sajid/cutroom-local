@@ -1,0 +1,10 @@
+# The map data is checked by its SHA-256 (maps.py): keep its bytes exactly, no line-ending conversion.
+resources/maps/*.geojson binary
+# The bundled fonts and their licences are checked by SHA-256 (resources/fonts/README.md): keep their bytes.
+resources/fonts/** binary
+# The shipped RNNoise model is checked by its SHA-256 (audio_cleanup.SHIPPED_MODEL_SHA256): keep its bytes.
+resources/models/rnnoise/** binary
+# The Urdu word lists are checked by SHA-256 (urdu_words.py, resources/urdu_words/README.md): keep their bytes.
+resources/urdu_words/** binary
+# The motion asset library's catalog and shipped CC0 sounds carry SHA-256 records (motion_assets.py): keep their bytes.
+resources/motion_assets/** binary

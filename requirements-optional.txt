@@ -1,0 +1,22 @@
+# Cutroom Local - optional Python packages: Cutroom works without them (pip install -r requirements-optional.txt).
+# ONNX Runtime, CPU build (MIT licence; it brings protobuf and flatbuffers, about 50 MB in all). onnx_runtime.py
+# runs the YuNet face detector with it - about 40 % faster than OpenCV, the same faces (docs/research/onnx-runtime.md);
+# without it OpenCV runs every model as before. Enhance speech (speech_enhance.py) needs it: its models (DPDFNet,
+# GTCRN) run on it directly - sherpa-onnx is not needed.
+onnxruntime==1.31.1
+# The graphics card (R42): onnxruntime-directml (MIT; DirectML.dll is Microsoft's redistributable) runs the models
+# measured faster there on any DirectX 12 card - on the RTX 2060 the vocal model 47x, MI-GAN 28x, the Quran speech
+# model 17x faster (onnx_runtime.GPU_MODELS). It REPLACES the line above (both install the `onnxruntime` module) and is
+# older: 1.24.4 is its last release. To switch: pip uninstall -y onnxruntime, then
+# pip install onnxruntime-directml==1.24.4 (it also brings sympy and mpmath). Not switched yet: QUESTIONS/OPEN.md.
+# onnxruntime-directml==1.24.4
+# Hugging Face tokenizers (Apache-2.0, about 8 MB): Find Shots' search by words with the SigLIP 2 picture model
+# (semantic_index.py reads the model's tokenizer.json; docs/research/semantic-index.md). Without it the picture
+# model still finds shots that look like a chosen picture. Its wheel names huggingface-hub as a dependency, which
+# Cutroom never uses (Tokenizer.from_file only): .venv has it from `pip install --no-deps tokenizers==0.23.3`.
+tokenizers==0.23.3
+# OpenColorIO (BSD-3-Clause, about 8 MB with its DLL): colour management (colour_management.py,
+# docs/research/colour-management.md). It bakes one 3D LUT per colour space for camera logs (S-Log3, V-Log, Apple Log
+# ...), Rec.2020 and the ACES 2.0 HDR film look. Without it HDR keeps the natural look and logs are shown as they are.
+opencolorio==2.6.0
+# thorvg-python (the motion overlays' engine) moved to requirements.txt on 15 Nov 2026: Export uses it now.

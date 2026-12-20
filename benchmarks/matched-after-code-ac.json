@@ -1,0 +1,791 @@
+{
+  "source_sha256": "eaf00939e95e9cfedf033c55d3a7460bfd6caf5bf810c8f79032e0b3623e8c44",
+  "implementation_sha256": {
+    "media_engine.py": "4ca63380e5e205f62d69b97f02735b20aff92f437788dfeb62e6f2ccc0dc5bf7",
+    "live_preview.py": "6127ac477ff1225901b8dc125f94a93a4d8eaf34e06617a12dd3901ab7cb8c5e",
+    "main_window.py": "2232e707f4e7e6f1deaae81ff591920497d791d857fda4d78fa1cb9b774f1da2",
+    "render_ranges.py": "6f40d184d42e33d80f61814427aca5dde98844b85bf11e1009a32054da4fea35",
+    "frame_identity.py": "e603d40df9fd9b9f53f961fe250d4c4541f10bd976410945430f212fe321d6b3"
+  },
+  "renderer": 5,
+  "workers": 4,
+  "platform": "win32",
+  "qt_platform": "offscreen",
+  "started": "2026-11-04 20:24:17",
+  "method": "Sequential; no tests or other renders running. Offscreen Qt. Event pumping yields the GIL (processEvents + 3 ms sleep). 360p fixed preview. Heavy fixture: blur 5, exposure -.25, saturation .8, scale 1.05, rotation 3 on real 576x432 H.264 source.",
+  "startup": {
+    "construct_ms": 221.27,
+    "show_first_events_ms": 285.9,
+    "total_ms": 507.18
+  },
+  "import": {
+    "ui_thread_call_ms": 4.04,
+    "until_job_done_ms": 787.1
+  },
+  "paused": {
+    "cold": [
+      {
+        "position_ms": 500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 6.82,
+        "queue_ms": 11.08,
+        "worker_ms": 1799.64,
+        "delivery_ms": 7.91,
+        "thread_start_ms": 29.83,
+        "render_ready_ms": 1848.48,
+        "presented_ms": 1868.58
+      },
+      {
+        "position_ms": 2500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 2.53,
+        "queue_ms": 5.02,
+        "worker_ms": 853.77,
+        "delivery_ms": 10.05,
+        "thread_start_ms": 6.47,
+        "render_ready_ms": 875.32,
+        "presented_ms": 893.32
+      },
+      {
+        "position_ms": 4500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 1.36,
+        "queue_ms": 1.91,
+        "worker_ms": 620.72,
+        "delivery_ms": 5.59,
+        "thread_start_ms": 3.29,
+        "render_ready_ms": 631.52,
+        "presented_ms": 648.66
+      }
+    ],
+    "warm": [
+      {
+        "position_ms": 503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 2.1,
+        "render_ready_ms": 3.29,
+        "presented_ms": 18.73
+      },
+      {
+        "position_ms": 503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 3.12,
+        "render_ready_ms": 4.86,
+        "presented_ms": 24.1
+      },
+      {
+        "position_ms": 2503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 2.42,
+        "render_ready_ms": 4.67,
+        "presented_ms": 20.66
+      },
+      {
+        "position_ms": 2503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 1.75,
+        "render_ready_ms": 2.72,
+        "presented_ms": 16.34
+      },
+      {
+        "position_ms": 4503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 2.42,
+        "render_ready_ms": 6.37,
+        "presented_ms": 24.86
+      },
+      {
+        "position_ms": 4503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 2.38,
+        "render_ready_ms": 3.89,
+        "presented_ms": 26.12
+      }
+    ],
+    "cold_presented_ms": {
+      "n": 3,
+      "median": 893.32,
+      "min": 648.66,
+      "max": 1868.58,
+      "p50": 893.32,
+      "p95": 1868.58
+    },
+    "warm_presented_ms": {
+      "n": 6,
+      "median": 22.38,
+      "min": 16.34,
+      "max": 26.12,
+      "p50": 20.66,
+      "p95": 26.12
+    },
+    "seek_handler_ui_ms": {
+      "n": 9,
+      "median": 4.07,
+      "min": 2.2,
+      "max": 8.24,
+      "p50": 4.07,
+      "p95": 8.24
+    }
+  },
+  "scrub": {
+    "events": 25,
+    "duration_ms": 2884.42,
+    "handler_ui_ms": {
+      "n": 25,
+      "median": 3.6,
+      "min": 2.41,
+      "max": 10.01,
+      "p50": 3.6,
+      "p95": 7.64
+    },
+    "seek_handler_ui_ms": {
+      "n": 20,
+      "median": 3.48,
+      "min": 2.41,
+      "max": 5.84,
+      "p50": 3.52,
+      "p95": 5.55
+    },
+    "edit_handler_ui_ms": {
+      "n": 5,
+      "median": 7.49,
+      "min": 4.78,
+      "max": 10.01,
+      "p50": 7.49,
+      "p95": 10.01
+    },
+    "requests": 25,
+    "frames_presented": 5,
+    "presented_ms": {
+      "n": 5,
+      "median": 579.3,
+      "min": 527.32,
+      "max": 802.18,
+      "p50": 579.3,
+      "p95": 802.18
+    },
+    "queue_ms": {
+      "n": 9,
+      "median": 32.92,
+      "min": 3.16,
+      "max": 135.29,
+      "p50": 32.92,
+      "p95": 135.29
+    },
+    "worker_ms": {
+      "n": 5,
+      "median": 512.4,
+      "min": 430.16,
+      "max": 729.81,
+      "p50": 512.4,
+      "p95": 729.81
+    },
+    "final_frame_presented_ms": 579.3,
+    "settle_after_last_event_ms": 499.36,
+    "settle_over_median_worker": 0.975,
+    "cache_hits": 0,
+    "events_detail": [
+      {
+        "kind": "seek",
+        "value": 2600,
+        "handler_ms": 3.44,
+        "token": 10
+      },
+      {
+        "kind": "seek",
+        "value": 2900,
+        "handler_ms": 2.41,
+        "token": 11
+      },
+      {
+        "kind": "seek",
+        "value": 3300,
+        "handler_ms": 4.58,
+        "token": 12
+      },
+      {
+        "kind": "seek",
+        "value": 3000,
+        "handler_ms": 5.55,
+        "token": 13
+      },
+      {
+        "kind": "edit",
+        "value": -0.31,
+        "handler_ms": 10.01,
+        "token": 14
+      },
+      {
+        "kind": "seek",
+        "value": 2400,
+        "handler_ms": 5.28,
+        "token": 15
+      },
+      {
+        "kind": "seek",
+        "value": 2200,
+        "handler_ms": 2.57,
+        "token": 16
+      },
+      {
+        "kind": "seek",
+        "value": 2700,
+        "handler_ms": 5.84,
+        "token": 17
+      },
+      {
+        "kind": "seek",
+        "value": 3500,
+        "handler_ms": 3.56,
+        "token": 18
+      },
+      {
+        "kind": "edit",
+        "value": -0.39,
+        "handler_ms": 7.64,
+        "token": 19
+      },
+      {
+        "kind": "seek",
+        "value": 3900,
+        "handler_ms": 3.76,
+        "token": 20
+      },
+      {
+        "kind": "seek",
+        "value": 3600,
+        "handler_ms": 3.04,
+        "token": 21
+      },
+      {
+        "kind": "seek",
+        "value": 3100,
+        "handler_ms": 4.51,
+        "token": 22
+      },
+      {
+        "kind": "seek",
+        "value": 2800,
+        "handler_ms": 2.83,
+        "token": 23
+      },
+      {
+        "kind": "edit",
+        "value": -0.47,
+        "handler_ms": 6.5,
+        "token": 24
+      },
+      {
+        "kind": "seek",
+        "value": 4100,
+        "handler_ms": 3.13,
+        "token": 25
+      },
+      {
+        "kind": "seek",
+        "value": 4400,
+        "handler_ms": 3.38,
+        "token": 26
+      },
+      {
+        "kind": "seek",
+        "value": 4000,
+        "handler_ms": 3.12,
+        "token": 27
+      },
+      {
+        "kind": "seek",
+        "value": 3700,
+        "handler_ms": 3.52,
+        "token": 28
+      },
+      {
+        "kind": "edit",
+        "value": -0.55,
+        "handler_ms": 7.49,
+        "token": 29
+      },
+      {
+        "kind": "seek",
+        "value": 2500,
+        "handler_ms": 3.6,
+        "token": 30
+      },
+      {
+        "kind": "seek",
+        "value": 2300,
+        "handler_ms": 4.73,
+        "token": 31
+      },
+      {
+        "kind": "seek",
+        "value": 2650,
+        "handler_ms": 2.86,
+        "token": 32
+      },
+      {
+        "kind": "seek",
+        "value": 3150,
+        "handler_ms": 3.07,
+        "token": 33
+      },
+      {
+        "kind": "edit",
+        "value": -0.63,
+        "handler_ms": 4.78,
+        "token": 34
+      }
+    ]
+  },
+  "during_job": {
+    "job_running_at_seek": true,
+    "seek_handler_ui_ms": 2.51,
+    "seek_created_live_request": true,
+    "seek_frame_presented_ms": 513.09,
+    "seek_wall_until_presented_or_given_up_ms": 514.52,
+    "seek_queue_ms": 2.363499952480197,
+    "seek_thread_start_ms": 1.7569000483490527,
+    "seek_worker_ms": 486.0088999848813,
+    "job_still_running_after_frame": true,
+    "edit_handler_ui_ms": 5.86,
+    "edit_created_live_request": true,
+    "edit_frame_presented_ms": 22.61,
+    "edit_wall_ms": 27.43,
+    "prep_total_ms": 1595.65,
+    "note": "Baseline: _request_live_frame returns early while self.job is set; edits/seeks during a job do not update the monitor."
+  },
+  "save_open": {
+    "clips": 300,
+    "save_ms": {
+      "n": 3,
+      "median": 23.73,
+      "min": 23.66,
+      "max": 29.28,
+      "p50": 23.73,
+      "p95": 29.28
+    },
+    "load_ms": {
+      "n": 3,
+      "median": 50.33,
+      "min": 49.52,
+      "max": 64.49,
+      "p50": 50.33,
+      "p95": 64.49
+    },
+    "window_replace_project_ms": {
+      "n": 3,
+      "median": 60.47,
+      "min": 47.73,
+      "max": 60.71,
+      "p50": 60.47,
+      "p95": 60.71
+    },
+    "single_edit_on_300_clip_project_ui_ms": 34.19,
+    "file_bytes": 384808
+  },
+  "probe_ms": {
+    "n": 3,
+    "median": 153.63,
+    "min": 132.16,
+    "max": 243.06,
+    "p50": 153.63,
+    "p95": 243.06
+  },
+  "power_state": "{\"BatteryStatus\":2,\"EstimatedChargeRemaining\":22}\nPower Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+  "heavy_prep_2s": {
+    "runs": [
+      {
+        "ms": 7513.55,
+        "cpu": {
+          "samples": 8,
+          "processor_performance_pct": {
+            "n": 8,
+            "median": 117.61,
+            "min": 113.05,
+            "max": 123.92,
+            "p50": 117.81,
+            "p95": 123.92
+          },
+          "frequency_mhz": {
+            "n": 8,
+            "median": 1910.0,
+            "min": 1910.0,
+            "max": 1910.0,
+            "p50": 1910.0,
+            "p95": 1910.0
+          },
+          "total_cpu_busy_pct": {
+            "n": 8,
+            "median": 90.8,
+            "min": 71.97,
+            "max": 100.0,
+            "p50": 91.12,
+            "p95": 100.0
+          }
+        },
+        "other_processes_cpu": [
+          {
+            "process": "chrome",
+            "pid": 14012,
+            "cpu_s": 4.03,
+            "avg_cores": 0.41
+          },
+          {
+            "process": "Code",
+            "pid": 20640,
+            "cpu_s": 2.91,
+            "avg_cores": 0.3
+          },
+          {
+            "process": "chrome",
+            "pid": 15280,
+            "cpu_s": 2.42,
+            "avg_cores": 0.25
+          },
+          {
+            "process": "chrome",
+            "pid": 11256,
+            "cpu_s": 1.97,
+            "avg_cores": 0.2
+          },
+          {
+            "process": "Code",
+            "pid": 17716,
+            "cpu_s": 1.8,
+            "avg_cores": 0.18
+          },
+          {
+            "process": "chrome",
+            "pid": 5420,
+            "cpu_s": 0.95,
+            "avg_cores": 0.1
+          }
+        ]
+      },
+      {
+        "ms": 6950.16,
+        "cpu": {
+          "samples": 7,
+          "processor_performance_pct": {
+            "n": 7,
+            "median": 118.4,
+            "min": 117.52,
+            "max": 129.29,
+            "p50": 118.4,
+            "p95": 129.29
+          },
+          "frequency_mhz": {
+            "n": 7,
+            "median": 1910.0,
+            "min": 1910.0,
+            "max": 1910.0,
+            "p50": 1910.0,
+            "p95": 1910.0
+          },
+          "total_cpu_busy_pct": {
+            "n": 7,
+            "median": 85.66,
+            "min": 51.34,
+            "max": 94.05,
+            "p50": 85.66,
+            "p95": 94.05
+          }
+        },
+        "other_processes_cpu": [
+          {
+            "process": "chrome",
+            "pid": 14012,
+            "cpu_s": 3.19,
+            "avg_cores": 0.34
+          },
+          {
+            "process": "chrome",
+            "pid": 11256,
+            "cpu_s": 1.7,
+            "avg_cores": 0.18
+          },
+          {
+            "process": "Code",
+            "pid": 17716,
+            "cpu_s": 1.2,
+            "avg_cores": 0.13
+          },
+          {
+            "process": "Code",
+            "pid": 20640,
+            "cpu_s": 0.95,
+            "avg_cores": 0.1
+          }
+        ]
+      },
+      {
+        "ms": 6808.54,
+        "cpu": {
+          "samples": 7,
+          "processor_performance_pct": {
+            "n": 7,
+            "median": 118.16,
+            "min": 116.16,
+            "max": 126.92,
+            "p50": 118.16,
+            "p95": 126.92
+          },
+          "frequency_mhz": {
+            "n": 7,
+            "median": 1910.0,
+            "min": 1910.0,
+            "max": 1910.0,
+            "p50": 1910.0,
+            "p95": 1910.0
+          },
+          "total_cpu_busy_pct": {
+            "n": 7,
+            "median": 88.82,
+            "min": 39.85,
+            "max": 97.08,
+            "p50": 88.82,
+            "p95": 97.08
+          }
+        },
+        "other_processes_cpu": [
+          {
+            "process": "chrome",
+            "pid": 14012,
+            "cpu_s": 5.67,
+            "avg_cores": 0.62
+          },
+          {
+            "process": "Code",
+            "pid": 17716,
+            "cpu_s": 1.52,
+            "avg_cores": 0.17
+          },
+          {
+            "process": "chrome",
+            "pid": 11256,
+            "cpu_s": 1.47,
+            "avg_cores": 0.16
+          },
+          {
+            "process": "Code",
+            "pid": 20640,
+            "cpu_s": 1.19,
+            "avg_cores": 0.13
+          }
+        ]
+      },
+      {
+        "ms": 8865.77,
+        "cpu": {
+          "samples": 9,
+          "processor_performance_pct": {
+            "n": 9,
+            "median": 116.7,
+            "min": 114.88,
+            "max": 125.3,
+            "p50": 116.7,
+            "p95": 125.3
+          },
+          "frequency_mhz": {
+            "n": 9,
+            "median": 1910.0,
+            "min": 1910.0,
+            "max": 1910.0,
+            "p50": 1910.0,
+            "p95": 1910.0
+          },
+          "total_cpu_busy_pct": {
+            "n": 9,
+            "median": 90.89,
+            "min": 52.89,
+            "max": 95.21,
+            "p50": 90.89,
+            "p95": 95.21
+          }
+        },
+        "other_processes_cpu": [
+          {
+            "process": "chrome",
+            "pid": 14012,
+            "cpu_s": 18.62,
+            "avg_cores": 1.67
+          },
+          {
+            "process": "Code",
+            "pid": 17716,
+            "cpu_s": 1.7,
+            "avg_cores": 0.15
+          },
+          {
+            "process": "chrome",
+            "pid": 11256,
+            "cpu_s": 1.66,
+            "avg_cores": 0.15
+          },
+          {
+            "process": "Code",
+            "pid": 20640,
+            "cpu_s": 1.44,
+            "avg_cores": 0.13
+          }
+        ]
+      }
+    ],
+    "ms": {
+      "n": 4,
+      "median": 7231.85,
+      "min": 6808.54,
+      "max": 8865.77,
+      "p50": 7513.55,
+      "p95": 8865.77
+    },
+    "workers": 4,
+    "height": 360
+  },
+  "selected_range_6s": {
+    "cold": {
+      "ms": 22091.68,
+      "rendered": 3
+    },
+    "unchanged": [
+      {
+        "ms": 2.13,
+        "hit": true
+      },
+      {
+        "ms": 1.96,
+        "hit": true
+      },
+      {
+        "ms": 1.91,
+        "hit": true
+      }
+    ],
+    "local_edit": [
+      {
+        "ms": 8519.8,
+        "rendered": 1,
+        "reused": 2
+      },
+      {
+        "ms": 6806.48,
+        "rendered": 1,
+        "reused": 2
+      },
+      {
+        "ms": 7458.35,
+        "rendered": 1,
+        "reused": 2
+      }
+    ],
+    "unchanged_ms": {
+      "n": 3,
+      "median": 1.96,
+      "min": 1.91,
+      "max": 2.13,
+      "p50": 1.96,
+      "p95": 2.13
+    },
+    "local_edit_ms": {
+      "n": 3,
+      "median": 7458.35,
+      "min": 6806.48,
+      "max": 8519.8,
+      "p50": 7458.35,
+      "p95": 8519.8
+    }
+  },
+  "ui_stalls_over_100ms": [
+    {
+      "phase": "startup",
+      "gap_ms": 642.7,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 515, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 493, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 131, in run_ui\n    from main_window import MainWindow",
+        "File \"<frozen importlib._bootstrap>\", line 1369, in _find_and_load",
+        "File \"<frozen importlib._bootstrap>\", line 1340, in _find_and_load_unlocked",
+        "File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked",
+        "File \"<frozen importlib._bootstrap_external>\", line 1023, in exec_module",
+        "File \"<frozen importlib._bootstrap_external>\", line 1161, in get_code",
+        "File \"<frozen importlib._bootstrap_external>\", line 1091, in source_to_code",
+        "File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed"
+      ]
+    },
+    {
+      "phase": "import",
+      "gap_ms": 236.2,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 515, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 493, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 140, in run_ui\n    app.processEvents()",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 735, in __call__\n    return cls._create_(",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 859, in _create_\n    classdict = metacls.__prepare__(class_name, bases)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 488, in __prepare__\n    metacls._check_for_existing_members_(cls, bases)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 942, in _check_for_existing_members_\n    if isinstance(base, EnumType) and base._member_names_:"
+      ]
+    },
+    {
+      "phase": "import",
+      "gap_ms": 106.5,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 515, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 493, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 167, in run_ui\n    window._edit(setup)",
+        "File \"C:\\Users\\User\\VideoEditor\\main_window.py\", line 730, in _edit\n    self._refresh()",
+        "File \"C:\\Users\\User\\VideoEditor\\main_window.py\", line 670, in _refresh\n    combo.clear()"
+      ]
+    },
+    {
+      "phase": "save_open",
+      "gap_ms": 336.5,
+      "stack": [
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 515, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 493, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 314, in run_ui\n    loaded = project_store.load_project(target)",
+        "File \"C:\\Users\\User\\VideoEditor\\project_store.py\", line 101, in load_project\n    return Project.from_dict(data)",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 304, in from_dict\n    clips=records(\"clips\", Clip), markers=records(\"markers\", Marker),",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 286, in records\n    record = deepcopy(value)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 197, in _deepcopy_list\n    append(deepcopy(a, memo))",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 119, in deepcopy\n    def deepcopy(x, memo=None, _nil=[]):"
+      ]
+    }
+  ],
+  "ui_stall_count_by_phase": {
+    "startup": {
+      "count": 1,
+      "max_ms": 642.7
+    },
+    "import": {
+      "count": 2,
+      "max_ms": 236.2
+    },
+    "save_open": {
+      "count": 1,
+      "max_ms": 336.5
+    }
+  },
+  "source_unchanged": true,
+  "implementation_unchanged": true
+}

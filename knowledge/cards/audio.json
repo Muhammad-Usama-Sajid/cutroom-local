@@ -1,0 +1,121 @@
+{
+ "id": "audio",
+ "title": "Sound",
+ "about": "Levels, loudness, clean-up and voice-over. Speech is king: clear, steady and never clipping.",
+ "cost": "fast",
+ "commands": {
+  "audio.add_bus": {
+   "when": "A mix has several tracks of one kind (two mic tracks, music and sound effects) and each group needs one fader: Dialogue, Music, Effects.",
+   "not_when": "One voice and one bed: track.state gain is enough.",
+   "where": "Make the buses first, then send the tracks (track.bus).",
+   "pairs_with": ["track.bus", "audio.bus_state"]
+  },
+  "audio.bus_state": {
+   "when": "A whole group should be louder, quieter, panned or muted: all music 3 dB down, effects off to check the voice.",
+   "where": "Dialogue near 0 dB; a music bed about -18 to -12 dB under speech; voices panned near the centre.",
+   "pairs_with": ["audio.add_bus", "audio.normalize_loudness"]
+  },
+  "audio.clear_volume_keys": {
+   "when": "A clip's level ride is wrong or messy and should start again flat, before a new ride.",
+   "pairs_with": ["audio.volume_key", "audio.fit_nasheed"]
+  },
+  "audio.clip": {
+   "when": "One clip is too loud or quiet, or its sound starts or ends abruptly (fades).",
+   "not_when": "The whole mix is off (audio.normalize_loudness); voices from several recordings differ (audio.match_loudness).",
+   "where": "Fades of 10-30 ms at hard sound cuts; 0.5-2 s at the start and end of a bed.",
+   "pairs_with": ["audio.cut_fades"]
+  },
+  "audio.dereverb": {
+   "when": "A talk recorded in an echoing hall or mosque sounds far away.",
+   "cost": "slow",
+   "needs": ["model"],
+   "limits": "Over recitation only by the owner's own choice; plans and agents are refused."
+  },
+  "audio.enhance_speech": {
+   "when": "A talk has fan, traffic, crowd noise or hiss.",
+   "cost": "slow",
+   "needs": ["model", "owner"],
+   "limits": "Over recitation only by the owner's own choice."
+  },
+  "audio.generate_voice": {
+   "when": "A documentary or Short needs a narration line or a scratch voice before the owner records his own.",
+   "not_when": "Any Quran text (a machine voice never recites); anyone's real voice; a Local video (nothing is sent).",
+   "cost": "slow",
+   "needs": ["paid", "network"],
+   "pairs_with": ["audio.place_recorded_voice"]
+  },
+  "audio.link": {
+   "when": "A separated sound clip still covers exactly its picture's span and both should be one clip again (the unlink was only for a sound fix).",
+   "not_when": "A J or L cut was made, or one of them was moved (the spans differ and Cutroom refuses).",
+   "pairs_with": ["audio.unlink", "clip.nudge"]
+  },
+  "audio.master_gain": {
+   "when": "The whole mix is too loud or too quiet by the same amount, or the master clips.",
+   "not_when": "One voice or one track is wrong (audio.clip, track.state); a platform loudness target (audio.normalize_loudness with a measurement).",
+   "where": "Small steps of 1-3 dB; true peaks at or below -1 dB.",
+   "pairs_with": ["audio.normalize_loudness"]
+  },
+  "audio.match_loudness": {
+   "when": "Voices from different recordings should sound equally loud.",
+   "not_when": "One recording only (audio.normalize_loudness on the mix is enough).",
+   "by_kind": {
+    "bayan_long": "About -16 LUFS for a talk.",
+    "bayan_short": "About -14 LUFS for Shorts and Reels."
+   },
+   "cost": "medium",
+   "pairs_with": ["audio.normalize_loudness"]
+  },
+  "audio.normalize_loudness": {
+   "when": "The whole mix should reach the platform's loudness: about -14 LUFS, true peak at or below -1 dB.",
+   "not_when": "Before the cleanup, the levels and the bed are done (measure again after any change).",
+   "where": "Last, after every other sound change.",
+   "by_kind": {
+    "bayan_long": "About -14 LUFS for YouTube; a quiet talk may sit at -16 LUFS.",
+    "bayan_short": "About -14 LUFS for Shorts, Reels and TikTok."
+   },
+   "cost": "medium"
+  },
+  "audio.place_recorded_voice": {
+   "when": "The owner recorded his own narration and it should go at the playhead.",
+   "limits": "Over recitation only after the owner's own warning answer."
+  },
+  "audio.processing": {
+   "when": "A voice is noisy, boomy, harsh or uneven: rumble filter, noise reduction, de-ess, EQ, compressor, limiter.",
+   "not_when": "Clean studio sound (leave it); heavy fan or crowd noise (audio.enhance_speech does more).",
+   "where": "In this order: high-pass about 80 Hz, gentle noise reduction (too much sounds watery), de-ess, compressor, limiter at about -1 dB.",
+   "by_kind": {"other": "Podcasts and interviews: the same chain on every voice so they match."},
+   "pairs_with": ["audio.match_loudness"],
+   "limits": "Islamic video: a clip that is mostly recitation gets the gentle Recitation profile instead (decision 62)."
+  },
+  "audio.remove_bus": {
+   "when": "A bus is no longer used; its tracks go straight to the master again."
+  },
+  "audio.remove_music": {
+   "when": "An old talk has music under the speech and only the voice should stay.",
+   "not_when": "The sound under the voice is a nasheed the owner wants; a video that is not Islamic where the owner keeps the music.",
+   "why": "Islamic videos use no ordinary music (decisions 27 and 60); the voice and the recitation stay as recorded.",
+   "cost": "slow",
+   "needs": ["model"]
+  },
+  "audio.unlink": {
+   "when": "Sound and picture must be trimmed apart: a J cut (sound first) or an L cut (sound runs on over the next picture).",
+   "where": "J cut: the next sound starts 0.3-1 s before its picture; L cut: the sound runs 0.5-2 s over the next picture.",
+   "by_kind": {"other": "Interviews, podcasts and documentaries: J and L cuts make speaker changes smooth."},
+   "pairs_with": ["clip.trim", "audio.link"]
+  },
+  "audio.volume_key": {
+   "when": "The level must change inside one clip: music dips under a line and swells in a pause or at the end, a loud laugh comes down.",
+   "not_when": "A bed under a whole talk (audio.fit_nasheed or track.state duck_under does it in one step); one steady change (audio.clip gain).",
+   "where": "Start a dip 200-500 ms before the voice, come back 300-800 ms after it; a bed sits about -18 to -12 dB under speech.",
+   "pairs_with": ["audio.fit_nasheed", "audio.clear_volume_keys"],
+   "limits": "Islamic video: no ordinary music; a nasheed is silent under recitation."
+  },
+  "track.bus": {
+   "when": "A track should go through a bus so a group shares one fader (every mic track to Dialogue, the bed and effects to their own).",
+   "pairs_with": ["audio.add_bus", "audio.bus_state"]
+  },
+  "source.sound_type": {
+   "when": "Media should be marked as speech, music, effects or ambience, so the right sound tools open."
+  }
+ }
+}

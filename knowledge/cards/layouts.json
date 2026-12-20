@@ -1,0 +1,96 @@
+{
+ "id": "layouts",
+ "title": "Footage layouts",
+ "about": "Ready layouts of the speaker's own footage from the owner's training batch (request 114): a cut-out sticker, a new background behind the speaker, making room for words, a split screen, a card over a blurred copy and a band in a tall frame. Each is ONE command and one undo; each keeps off recitation, verses, hadith and duas (the commands refuse protected parts).",
+ "cost": "fast",
+ "commands": {
+  "layout.cutout_sticker": {
+   "when": "The speaker or a guest is introduced (with a name tag), or one moment should feel playful and designed: a still of the speaker cut out with a white stroke pops in as a tilted sticker for 1-2 s.",
+   "not_when": "Over recitation, a verse, a hadith or a dua; more than once in a Short (4 of 55 pro Shorts used it, once each); a calm long Bayan.",
+   "why": "A cut-out with a thick white outline and a name tag introduces a person in one look (training batch, technique cutout_sticker).",
+   "where": "Beside the talk on one side (x 0.25-0.75), about 0.5-0.8 of the frame's height; stage none keeps the footage behind, stage stage puts it on the look's colours.",
+   "by_kind": {
+    "bayan_short": "At most once, to introduce the speaker (name and title in the tag).",
+    "motion_explainer": "Once at the start to introduce the speaker."
+   },
+   "pairs_with": ["clip.isolate_subject", "graphic.insert_motion_overlay"],
+   "limits": "Never over a protected part (a verse or a dua); one accent colour from the look; the name tag holds a name, never an Arabic quotation.",
+   "cost": "medium",
+   "needs": ["mask"]
+  },
+  "layout.new_background": {
+   "when": "Places, examples or a list should show behind the speaker without leaving the talk: a picture or clip (or several taking turns, 0.5-1.5 s each) or a stage in the look's colours behind the speaker's cut-out.",
+   "not_when": "Over recitation, a verse or a dua; a moving or blurred speaker (the mask edge shows); pictures of people or holy places as decoration.",
+   "why": "The speaker stays the main picture while the place changes behind (training batch, technique background_swap).",
+   "where": "The whole frame behind the speaker; 1.5-4 s.",
+   "by_kind": {
+    "bayan_short": "Rare: one stage or one place picture for the main point.",
+    "motion_explainer": "For a list of places or examples, one picture for each spoken name."
+   },
+   "pairs_with": ["clip.isolate_subject", "broll.propose"],
+   "limits": "Modest pictures only; the speaker's cut-out has a soft edge and a soft shadow; never over a protected part.",
+   "cost": "medium",
+   "needs": ["mask"]
+  },
+  "layout.make_room": {
+   "when": "Words, a list or a card need room and the speaker should stay in view: the speaker glides down or to one side for 1.5-3 s and back; a panel in the look's colours fills the free part.",
+   "not_when": "Over recitation, a verse or a dua; every few seconds; when the face would leave the frame (keep amount 0.25-0.4).",
+   "why": "When text needs room the speaker moves, so text and face never fight (training batch, technique reframe_layout).",
+   "where": "side down puts the words on top; left / right puts them on the other side. With a person mask the head stays in front of the panel.",
+   "by_kind": {
+    "bayan_short": "Once or twice, for the one list or the main point.",
+    "motion_explainer": "For each list or step-by-step part."
+   },
+   "pairs_with": ["graphic.insert_motion_overlay", "kinetic.insert", "layout.speaker"],
+   "limits": "The voice goes on; the speaker glides back after the words. Never over a protected part."
+  },
+  "layout.split": {
+   "when": "An example, a comparison or a before / after should show beside the speaker: the frame splits into 2 or 3 parts for 2-4 s while cards change on top.",
+   "not_when": "Over recitation, a verse or a dua; a picture that cannot be read at half size; a long Bayan's main part.",
+   "why": "Shows two things at once while the speaker stays (training batch, technique split_screen).",
+   "where": "top_bottom for a tall Short (speaker on top), side_by_side for a wide video; give face_x / face_y from the video map.",
+   "by_kind": {
+    "bayan_short": "Rare: one example beside the speaker.",
+    "motion_explainer": "For comparisons and before / after."
+   },
+   "pairs_with": ["broll.propose", "graphic.insert_motion_overlay"],
+   "limits": "Modest pictures only; never over a protected part."
+  },
+  "layout.focus_box": {
+   "when": "Words should appear under the speaker with clean space and no new picture: the shot glides into a rounded card over a blurred, darker copy of itself for about 2 s.",
+   "not_when": "Over recitation, a verse or a dua; more than about twice in a Short.",
+   "why": "Clean room for words with depth and no new picture (training batch, technique blurred_backdrop_card).",
+   "where": "The card in the upper middle (y 0.35-0.45), 0.75-0.9 of the width; the words under it.",
+   "by_kind": {
+    "bayan_short": "Once, for the key line.",
+    "motion_explainer": "Before a list or a summary line."
+   },
+   "pairs_with": ["kinetic.insert", "captions.emphasise"],
+   "limits": "Never over a protected part; it glides back to the full shot at the end."
+  },
+  "layout.band": {
+   "when": "A landscape talk becomes a Short without cropping the speaker, or B-roll and quotes need room for words: the picture as a band across a tall frame with its own blurred copy (or a stage) around it and words above and below.",
+   "not_when": "When a reframe (clip.reframe) can follow the speaker in a full tall frame and no words need the room; over recitation (the command refuses it).",
+   "why": "The whole picture stays visible and the empty parts hold a title and a line (training batch, technique letterbox_band).",
+   "where": "The band in the middle (band_y 0.45-0.5); the title above, a short line below.",
+   "by_kind": {
+    "bayan_short": "For a wide talk made into a Short: the whole length, title above, the lesson line below.",
+    "bayan_long": "Not used: a long Bayan keeps its own frame."
+   },
+   "pairs_with": ["clip.reframe", "sequence.settings"],
+   "limits": "Never over a protected part; the words never hold an Arabic quotation (use Quran captions)."
+  },
+  "layout.stacked": {
+   "when": "A wide recording with a webcam corner, a podcast or a talk with slides becomes a vertical Short: the face part of the clip on top, the screen or slides of the same clip below, the top part following the face.",
+   "not_when": "A plain talking head with nothing else in the picture (use clip.reframe); over recitation (the command refuses it).",
+   "why": "Both the person and what they show stay readable in a tall frame (the study's stacked layout, row 16).",
+   "where": "The whole clip, top 0.35-0.45 of the height; faces from the face map; content auto or the screen's box.",
+   "by_kind": {
+    "bayan_short": "When the Bayan has slides or a screen beside the speaker.",
+    "bayan_long": "Not used: a long Bayan keeps its own frame."
+   },
+   "pairs_with": ["sequence.settings", "captions.apply_style"],
+   "limits": "Never over a protected part (recitation); needs a tall frame; the face part keeps one zoom."
+  }
+ }
+}

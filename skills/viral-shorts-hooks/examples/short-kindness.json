@@ -1,0 +1,359 @@
+{
+ "goal": "daily_short",
+ "task": "short-kindness",
+ "fixture": "basic",
+ "summary": "Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+ "steps": [
+  {
+   "cmd": "clip.reorder",
+   "args": {
+    "clip_id": "@v1b",
+    "direction": -1
+   },
+   "reason": "The strongest line opens the second clip: it becomes the hook.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "clip.remove",
+   "args": {
+    "clip_id": "@title",
+    "ripple": false
+   },
+   "reason": "A placeholder title card would sit over the hook.",
+   "confidence": 0.85
+  },
+  {
+   "cmd": "clip.framing",
+   "args": {
+    "clip_id": "@v1b",
+    "mode": "reset"
+   },
+   "reason": "Clear the old slow zoom first.",
+   "confidence": 0.85
+  },
+  {
+   "cmd": "clip.transform",
+   "args": {
+    "clip_id": "@v1b",
+    "values": {
+     "scale": 2.3,
+     "x": -340,
+     "y": -60
+    }
+   },
+   "reason": "Punch-in on the hook, the face centred above the captions.",
+   "confidence": 0.85
+  },
+  {
+   "cmd": "clip.transform",
+   "args": {
+    "clip_id": "@v1a",
+    "values": {
+     "scale": 2.0,
+     "x": -295
+    }
+   },
+   "reason": "Normal framing for the rest, the face centred.",
+   "confidence": 0.85
+  },
+  {
+   "cmd": "timeline.extract_many",
+   "args": {
+    "ranges": [
+     [
+      0,
+      250
+     ],
+     [
+      2933,
+      3283
+     ],
+     [
+      4041,
+      4216
+     ],
+     [
+      4866,
+      5026
+     ],
+     [
+      5735,
+      5904
+     ],
+     [
+      6576,
+      7176
+     ],
+     [
+      9908,
+      10250
+     ],
+     [
+      12643,
+      12993
+     ],
+     [
+      13684,
+      13828
+     ],
+     [
+      14544,
+      14733
+     ],
+     [
+      15454,
+      15619
+     ],
+     [
+      16349,
+      16949
+     ],
+     [
+      19729,
+      20000
+     ]
+    ]
+   },
+   "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+   "confidence": 0.8
+  },
+  {
+   "cmd": "captions.insert_template",
+   "args": {
+    "payload": {
+     "graphic": {
+      "kind": "text",
+      "text": "Caption",
+      "x": 90,
+      "y": 1290,
+      "width": 810,
+      "height": 200,
+      "font_size": 72,
+      "bold": true,
+      "alignment": "center",
+      "stroke_width": 6,
+      "stroke_color": "#000000",
+      "highlight_color": "#ffd400",
+      "highlight_animation": "pop"
+     },
+     "effects": []
+    },
+    "cues": [
+     [
+      150,
+      1050,
+      "one kind",
+      [
+       [
+        150,
+        439,
+        "one"
+       ],
+       [
+        650,
+        922,
+        "kind"
+       ]
+      ]
+     ],
+     [
+      1050,
+      2612,
+      "word changes everything",
+      [
+       [
+        1050,
+        1429,
+        "word"
+       ],
+       [
+        1614,
+        1976,
+        "changes"
+       ],
+       [
+        2214,
+        2533,
+        "everything"
+       ]
+      ]
+     ],
+     [
+      2833,
+      5401,
+      "I have seen it",
+      [
+       [
+        2833,
+        3291,
+        "I"
+       ],
+       [
+        3591,
+        3941,
+        "have"
+       ],
+       [
+        4241,
+        4650,
+        "seen"
+       ],
+       [
+        4950,
+        5322,
+        "it"
+       ]
+      ]
+     ],
+     [
+      5622,
+      6781,
+      "so start",
+      [
+       [
+        5622,
+        5981,
+        "so"
+       ],
+       [
+        6212,
+        6558,
+        "start"
+       ]
+      ]
+     ],
+     [
+      6781,
+      8133,
+      "with your family",
+      [
+       [
+        6781,
+        7059,
+        "with"
+       ],
+       [
+        7238,
+        7619,
+        "your"
+       ],
+       [
+        7765,
+        8054,
+        "family"
+       ]
+      ]
+     ],
+     [
+      8354,
+      9291,
+      "let us",
+      [
+       [
+        8354,
+        8667,
+        "let"
+       ],
+       [
+        8779,
+        9172,
+        "us"
+       ]
+      ]
+     ],
+     [
+      9291,
+      10526,
+      "talk about patience",
+      [
+       [
+        9291,
+        9591,
+        "talk"
+       ],
+       [
+        9762,
+        10026,
+        "about"
+       ],
+       [
+        10150,
+        10447,
+        "patience"
+       ]
+      ]
+     ],
+     [
+      10747,
+      13384,
+      "it is not easy",
+      [
+       [
+        10747,
+        11138,
+        "it"
+       ],
+       [
+        11438,
+        11854,
+        "is"
+       ],
+       [
+        12154,
+        12575,
+        "not"
+       ],
+       [
+        12875,
+        13305,
+        "easy"
+       ]
+      ]
+     ],
+     [
+      13605,
+      15140,
+      "but it really",
+      [
+       [
+        13605,
+        13953,
+        "but"
+       ],
+       [
+        14121,
+        14433,
+        "it"
+       ],
+       [
+        14633,
+        14973,
+        "really"
+       ]
+      ]
+     ],
+     [
+      15140,
+      16235,
+      "changes everything",
+      [
+       [
+        15140,
+        15478,
+        "changes"
+       ],
+       [
+        15718,
+        16085,
+        "everything"
+       ]
+      ]
+     ]
+    ]
+   },
+   "reason": "Word-pop captions, 2-4 words, below the face.",
+   "confidence": 0.8
+  }
+ ],
+ "notes": "Approved on the golden task 'short-kindness' of benchmarks/phase_c_ab.py: The basic fixture as a 1080x1920 Short: two clips of an English talk to a camera, the strongest line at the start of the second, music, a placeholder title."
+}

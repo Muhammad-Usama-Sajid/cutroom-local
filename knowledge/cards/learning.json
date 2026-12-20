@@ -1,0 +1,63 @@
+{
+ "id": "learning",
+ "title": "Rules, memory and skills",
+ "about": "What Auto Edit learns from the owner: rules (his limits as numbers), memories (spellings, names) and skills (guidance for a kind of video). All visible, editable and reversible.",
+ "cost": "fast",
+ "commands": {
+  "rule.approve": {
+   "when": "The owner agrees with something Vidu noticed; it becomes a rule or a memory (he may edit it first).",
+   "needs": ["owner"]
+  },
+  "rule.create": {
+   "when": "The owner states a lasting limit (for example: at most two zooms a minute).",
+   "needs": ["owner"]
+  },
+  "rule.delete": {
+   "when": "A rule is not wanted at all (it can be restored from the Rules tab).",
+   "not_when": "Only for now (rule.disable).",
+   "needs": ["owner"]
+  },
+  "rule.disable": {
+   "when": "A rule should stop for now without being deleted (one video that is different).",
+   "needs": ["owner"]
+  },
+  "rule.suggest": {
+   "when": "The owner wants to see what Vidu learnt from his repeated corrections, to approve or drop."
+  },
+  "rule.update": {
+   "when": "A rule's value, wording or scope should change; the old version stays for rollback.",
+   "needs": ["owner"]
+  },
+  "memory.forget": {
+   "when": "A memory is wrong or no longer wanted (an old spelling, a dislike the owner changed his mind on).",
+   "needs": ["owner"]
+  },
+  "memory.remember": {
+   "when": "A name, title or spelling should be used the same way in every video (the speaker's name as the owner writes it)."
+  },
+  "skill.capture": {
+   "when": "An edit the owner liked should become guidance for the next video of the same kind."
+  },
+  "skill.disable": {
+   "when": "A skill's guidance is not wanted for now; it stays installed.",
+   "needs": ["owner"]
+  },
+  "skill.enable": {
+   "when": "The owner wants a skill's guidance in the next plans.",
+   "needs": ["owner"]
+  },
+  "skill.list": {
+   "when": "To see which skills are installed and which are on (for one Auto Edit goal when given)."
+  },
+  "style.teach": {
+   "when": "The owner describes a style in his own words and wants to see what Cutroom understood (pace, captions, graphics, colour, sound, things to avoid).",
+   "why": "His words become measurable settings; wishes no command can make are listed as not possible yet.",
+   "cost": "medium",
+   "pairs_with": ["style.save"]
+  },
+  "style.save": {
+   "when": "The owner checked a style breakdown and wants to keep it as his own named style.",
+   "needs": ["owner"]
+  }
+ }
+}

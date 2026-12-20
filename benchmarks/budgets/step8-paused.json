@@ -1,0 +1,120 @@
+{
+ "label": "step8-paused",
+ "time": "2026-11-06 09:03:43",
+ "quick": false,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "ead7c5a",
+  "uncommitted_changes": true,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "True"
+ },
+ "runs_per_budget": {
+  "paused": 3,
+  "scrub": 3
+ },
+ "metrics": {
+  "paused_cold_ms": {
+   "median": 422.7774,
+   "runs": [
+    469.4831,
+    382.2033,
+    422.7774
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "paused_new_frame_ms": {
+   "median": 647.6834,
+   "runs": [
+    702.0979,
+    600.3707,
+    647.6834
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "paused_cached_ms": {
+   "median": 23.0206,
+   "runs": [
+    23.0206,
+    33.3275,
+    21.3889
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "scrub_settle_ms": {
+   "median": 295.8427,
+   "runs": [
+    429.92,
+    295.8427,
+    218.2606
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "scrub_frames_shown": {
+   "median": 6.0,
+   "runs": [
+    6.0,
+    5.0,
+    6.0
+   ],
+   "unit": "frames",
+   "better": "higher"
+  }
+ },
+ "errors": [],
+ "comparison": {
+  "baseline": "baseline-2026-11-06-interactive",
+  "threshold_percent": 5.0,
+  "rows": [
+   {
+    "metric": "paused_cold_ms",
+    "unit": "ms",
+    "baseline": 424.9904,
+    "current": 422.7774,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "paused_new_frame_ms",
+    "unit": "ms",
+    "baseline": 864.3347,
+    "current": 647.6834,
+    "worse_percent": -25.1,
+    "status": "ok"
+   },
+   {
+    "metric": "paused_cached_ms",
+    "unit": "ms",
+    "baseline": 25.0661,
+    "current": 23.0206,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "scrub_settle_ms",
+    "unit": "ms",
+    "baseline": 759.5419,
+    "current": 295.8427,
+    "worse_percent": -61.0,
+    "status": "ok"
+   },
+   {
+    "metric": "scrub_frames_shown",
+    "unit": "frames",
+    "baseline": 4.0,
+    "current": 6.0,
+    "worse_percent": -50.0,
+    "status": "ok"
+   }
+  ],
+  "regressions": []
+ }
+}

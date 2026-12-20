@@ -1,0 +1,19 @@
+documentary on 'doc-winter'
+
+Chapter markers and an opening title.
+
+1. marker.add
+   {"position_ms": 0, "name": "Intro"}
+   First chapter.
+2. marker.add
+   {"position_ms": 10000, "name": "Part 2"}
+   Second chapter.
+3. graphic.update
+   {"clip_id": "fd6138eda7464ffdb45b9610beae7cfd", "graphic": {"kind": "text", "x": 360, "y": 820, "width": 1200, "height": 130, "font_size": 72, "bold": true, "alignment": "center", "stroke_width": 3, "stroke_color": "#000000", "text": "Winter"}}
+   Give the title its words.
+4. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+5. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

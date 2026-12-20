@@ -1,0 +1,9 @@
+# Cutroom Local - Python dependencies (the local FFmpeg / ffprobe are separate programs).
+PySide6==6.12.0
+numpy>=2.0
+opencv-python-headless>=4.9      # tracking.py: point / mask tracking (Lucas-Kanade optical flow)
+av==19.0.2                       # PyAV (FFmpeg 9.0.2 libraries): persistent paused-frame decoders, in-process graphs
+anthropic==2.1.0                 # Claude for Auto Edit plans, with the user's own key (official SDK)
+thorvg-python==1.1.3             # Motion overlays (overlay_renderer.py): ThorVG 1.0.4 (MIT) in its wheel; LGPL-2.1
+pyinstaller>=6.22                # build_installer.py only
+# Optional (Cutroom works without them): requirements-optional.txt - ONNX Runtime for the face detector.

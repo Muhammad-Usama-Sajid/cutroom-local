@@ -1,0 +1,12 @@
+{
+  "id": "panel-demo",
+  "name": "Panel Demo",
+  "version": "1.0.0",
+  "api_version": 2,
+  "cutroom_versions": ">=0.5.0,<1.0",
+  "entry": "main.py",
+  "author": "Cutroom Local example",
+  "description": "Example extension (API version 2): a docked panel whose button adds a marker through the command layer, a background job that counts the clips, a self_check the Self-Test runs, and its own command-layer command panel_demo.chapter (API v2.1).",
+  "permissions": ["commands", "read_project", "edit_project", "panel", "background_jobs", "command_layer"],
+  "self_check": true
+}

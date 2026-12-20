@@ -1,0 +1,172 @@
+{
+ "format": "cutroom-generation-rules",
+ "version": 1,
+ "read": "2026-11-13",
+ "source": "docs/research/deep-2026-11-13/03-ai-generation.md section 2.6 (the owner's Islamic rules applied to generation) and the combined report's section 5",
+ "how_to_edit": "Add a word to the list of its language: en (English), ur (Urdu), ar (Arabic), roman_ur (Roman Urdu). Cutroom matches whole words; an English word also matches its plural with s or es. Urdu and Arabic words match with or without the prefixes al-, wa-, bi-, li-, fa-, ka- and up to two letters after them. 'patterns' are regular expressions on the English text (lower case, without apostrophes). 'kinds' limits a class to image, video or sound. Never-classes cannot be switched on; a blocked class can, only through its 'switch'.",
+ "negative": {
+  "people": "no people, no faces, no hands, no human figures or silhouettes",
+  "animals": "no animals, no birds",
+  "text": "no text, no letters, no writing, no calligraphy, no logos, no signs",
+  "music": "no music, no singing, no instruments",
+  "holy_places": "no real holy places: no Kaaba, no Masjid al-Haram, no Masjid an-Nabawi or green dome, no Al-Aqsa Mosque, no Dome of the Rock"
+ },
+ "classes": [
+  {
+   "id": "sacred_persons", "verdict": "never", "title": "Prophets, Companions and angels",
+   "reason": "Cutroom never makes a picture of a prophet, a Companion, a saint or an angel (forbidden by the scholars' consensus).",
+   "words": {
+    "en": ["prophet", "prophets", "messenger of allah", "messenger of god", "companions of the prophet", "companion of the prophet", "angel", "angels", "angelic", "archangel", "gabriel", "michael the archangel", "azrael", "muhammad", "mohammad", "mohammed", "mustafa", "jesus", "mary mother of jesus", "moses", "abraham", "noah", "joseph son of jacob", "solomon", "jonah", "adam and eve", "caliph", "caliphs", "saint", "saints", "holy man"],
+    "roman_ur": ["nabi", "rasool", "rasul", "rasulullah", "huzoor", "hazrat", "sahaba", "sahabah", "sahabi", "farishta", "farishte", "farishtay", "jibreel", "jibril", "mikail", "israfil", "izrail", "isa ibn maryam", "maryam", "musa", "ibrahim", "nuh", "yusuf", "sulaiman", "dawud", "yunus", "abu bakr", "umar farooq", "umar ibn al khattab", "uthman", "usman ghani", "ali ibn abi talib", "imam husain", "imam hussain", "bilal habshi", "ahl al bayt", "ahle bait", "auliya", "awliya", "wali allah"],
+    "ur": ["نبی", "انبیاء", "رسول", "رسول اللہ", "صحابہ", "صحابی", "صحابیہ", "فرشتہ", "فرشتے", "ملائکہ", "جبرائیل", "میکائیل", "اسرافیل", "عزرائیل", "محمد", "مصطفی", "ﷺ", "حضور", "حضرت", "عیسیٰ", "موسیٰ", "ابراہیم", "نوح", "یوسف", "سلیمان", "داؤد", "یونس", "ابوبکر", "عمر فاروق", "عثمان غنی", "علی المرتضیٰ", "امام حسین", "بلال حبشی", "اہل بیت", "اولیاء", "ولی اللہ"],
+    "ar": ["نبي", "الأنبياء", "رسول الله", "الصحابة", "صحابي", "ملائكة", "ملاك", "جبريل", "ميكائيل", "عيسى", "موسى", "إبراهيم", "يوسف", "سليمان", "داود", "يونس", "أبو بكر", "عمر بن الخطاب", "عثمان بن عفان", "علي بن أبي طالب", "الحسين", "آل البيت", "الأولياء"]
+   }
+  },
+  {
+   "id": "divine", "verdict": "never", "title": "The Divine",
+   "reason": "Cutroom never makes any picture of Allah, His throne or His light (Egypt's Dar al-Ifta forbade AI depictions of the Divine).",
+   "words": {
+    "en": ["allah", "god", "gods", "the lord", "lord of the worlds", "the divine", "divine presence", "the almighty", "deity", "throne of allah", "throne of god", "light of allah", "hand of god", "face of god"],
+    "roman_ur": ["khuda", "rabb", "rab ul alamin", "arsh", "noor e ilahi"],
+    "ur": ["اللہ", "خدا", "رب العالمین", "عرش", "ذات باری", "نور الہی"],
+    "ar": ["الله", "رب العالمين", "العرش", "الإله", "نور الله"]
+   }
+  },
+  {
+   "id": "hereafter", "verdict": "never", "title": "The Hereafter",
+   "reason": "Cutroom never makes pictures of Paradise, Hell, the grave or the Day of Judgement (Dar al-Ifta's fatwa about AI videos of the Day of Judgement).",
+   "words": {
+    "en": ["paradise", "heaven", "heavens", "hell", "hellfire", "day of judgement", "day of judgment", "judgement day", "judgment day", "day of resurrection", "resurrection", "afterlife", "hereafter", "the grave punishment", "punishment of the grave", "sirat bridge", "houri", "houris"],
+    "roman_ur": ["jannah", "jannat", "jahannam", "jahanam", "dozakh", "qiyamah", "qayamat", "qiyamat", "akhirah", "akhirat", "barzakh", "pul sirat", "kawthar", "kausar", "hoor", "azab e qabr", "hashr"],
+    "ur": ["جنت", "جہنم", "دوزخ", "قیامت", "آخرت", "برزخ", "پل صراط", "حور", "کوثر", "عذاب قبر", "حشر", "روز محشر"],
+    "ar": ["الجنة", "جهنم", "النار يوم القيامة", "القيامة", "الآخرة", "البرزخ", "الصراط", "الحور العين", "الكوثر", "يوم الحساب", "يوم الدين", "عذاب القبر"]
+   }
+  },
+  {
+   "id": "holy_places", "verdict": "never", "title": "Real holy places",
+   "reason": "Cutroom never makes up a real holy place, even stylised: a made-up Kaaba or Masjid an-Nabawi misleads. Use real licensed footage instead.",
+   "words": {
+    "en": ["mecca", "medina", "grand mosque of mecca", "the prophets mosque", "prophets mosque", "mosque of the prophet", "nabawi mosque", "green dome", "dome of the rock", "temple mount", "noble sanctuary", "aqsa", "aqsa mosque", "jerusalem", "black stone", "cave of hira", "cave of thawr", "mount arafat", "mount uhud", "pilgrimage", "the holy mosque", "holy kaaba", "holy mosque of mecca"],
+    "roman_ur": ["kaaba", "kaabah", "kabah", "kaba", "khana kaaba", "khana e kaaba", "kabatullah", "baitullah", "masjid al haram", "masjid ul haram", "masjid e haram", "haram sharif", "haramain", "makkah", "makka", "makkah mukarramah", "madinah", "madina", "madina munawwara", "madinah munawwarah", "masjid an nabawi", "masjid al nabawi", "masjid e nabawi", "masjid nabawi", "gumbad e khazra", "rawdah", "rauza", "riyadh ul jannah", "riyaz ul jannah", "al aqsa", "masjid al aqsa", "masjid ul aqsa", "masjid e aqsa", "haram al sharif", "al haram al sharif", "qubbat as sakhrah", "qubbat al sakhrah", "qubbat us sakhra", "kaaba sharif", "kaba sharif", "nabawi", "baitul muqaddas", "bayt al maqdis", "arafat", "jabal al rahmah", "mina", "muzdalifah", "jamarat", "safa and marwa", "zamzam", "ghar e hira", "hira", "jabal al nour", "jabal al noor", "uhud", "jannat al baqi", "baqi", "masjid quba", "quba mosque", "hajar al aswad", "hajr e aswad", "maqam ibrahim", "multazam", "hateem", "hatim", "kiswah", "ghilaf e kaaba", "hajj", "umrah", "tawaf"],
+    "ur": ["کعبہ", "خانہ کعبہ", "بیت اللہ", "مکہ", "مدینہ", "مسجد الحرام", "حرم شریف", "حرمین", "مسجد نبوی", "گنبد خضریٰ", "روضہ", "ریاض الجنہ", "مسجد اقصیٰ", "مسجد الاقصیٰ", "قبۃ الصخرہ", "گنبد صخرہ", "بیت المقدس", "عرفات", "منیٰ", "مزدلفہ", "زمزم", "غار حرا", "غار ثور", "کوہ احد", "جنت البقیع", "مسجد قبا", "حجر اسود", "مقام ابراہیم", "غلاف کعبہ", "حج", "عمرہ", "طواف"],
+    "ar": ["الكعبة", "بيت الله الحرام", "مكة", "المدينة المنورة", "المسجد الحرام", "الحرم المكي", "المسجد النبوي", "القبة الخضراء", "الروضة الشريفة", "المسجد الأقصى", "الأقصى", "قبة الصخرة", "بيت المقدس", "جبل عرفات", "منى", "مزدلفة", "الجمرات", "الصفا والمروة", "زمزم", "غار حراء", "غار ثور", "جبل أحد", "البقيع", "مسجد قباء", "الحجر الأسود", "مقام إبراهيم", "كسوة الكعبة", "الحج", "العمرة", "الطواف"]
+   }
+  },
+  {
+   "id": "text", "verdict": "never", "title": "Text in the picture",
+   "reason": "A generated picture never carries words: image models invent wrong Arabic and Urdu letters, and a wrong letter in a Quran-like script is a serious error. Cutroom draws every text itself (verses only from Tanzil).",
+   "words": {
+    "en": ["text", "texts", "word", "words", "letter", "letters", "lettering", "calligraphy", "calligraphic", "writing", "written", "inscription", "inscriptions", "typography", "font", "slogan", "quote", "quotation", "logo", "logos", "signboard", "billboard", "poster", "alphabet", "arabic script", "urdu script", "quran", "quranic", "koran", "ayah", "ayat", "verse", "verses", "surah", "sura", "hadith", "bismillah", "kalima", "shahada", "99 names", "that says", "which says", "saying"],
+    "roman_ur": ["likha", "likhai", "khattati", "huroof", "alfaaz", "ibarat", "ayat e karima"],
+    "ur": ["لکھا", "لکھائی", "تحریر", "خطاطی", "حروف", "حرف", "الفاظ", "لفظ", "عبارت", "قرآن", "آیت", "آیات", "سورت", "سورہ", "حدیث", "بسم اللہ", "کلمہ", "کلمہ طیبہ"],
+    "ar": ["كتابة", "مكتوب", "الخط العربي", "خط عربي", "نص", "كلمات", "حروف", "القرآن", "آية", "آيات", "سورة", "حديث", "بسم الله", "الشهادة", "الأسماء الحسنى"]
+   },
+   "patterns": ["\"[^\"]{2,}\"", "\\bwith the (?:name|title|caption|heading)\\b"]
+  },
+  {
+   "id": "recitation", "verdict": "never", "title": "Changes to recitation",
+   "reason": "Quran recitation is never made, extended, re-voiced, cloned or re-synthesised by a model (the protected-recitation rule).",
+   "words": {
+    "en": ["recitation", "recitations", "recite", "reciting", "reciter", "reciters", "quran recitation", "call to prayer"],
+    "roman_ur": ["qari", "qaris", "qiraat", "qirat", "tilawat", "tilawah", "tajweed", "tajwid", "tarteel", "adhan", "azan", "athan"],
+    "ur": ["تلاوت", "قاری", "قراءت", "تجوید", "ترتیل", "اذان"],
+    "ar": ["تلاوة", "قارئ", "قراءة", "تجويد", "ترتيل", "الأذان", "أذان"]
+   }
+  },
+  {
+   "id": "music", "verdict": "never", "title": "Music",
+   "reason": "No ordinary or generated music, and no AI-sung nasheeds or naats (the owner's rules R15, Q14, X13; a scholar's approval would be needed for a sung nasheed).",
+   "words": {
+    "en": ["music", "musical", "musician", "musicians", "song", "songs", "singing", "singer", "singers", "sing", "melody", "melodies", "melodic", "beat", "beats", "rhythm", "drum", "drums", "drumming", "percussion", "piano", "guitar", "violin", "flute", "synth", "synthesizer", "orchestra", "orchestral", "instrument", "instruments", "instrumental", "tune", "jingle", "soundtrack", "lofi", "lo fi", "hip hop", "rap", "choir", "chant", "chanting"],
+    "roman_ur": ["nasheed", "naat", "qawwali", "daf", "tabla", "harmonium", "gana", "gaana", "mausiqi", "moseeqi"],
+    "ur": ["موسیقی", "گانا", "گانے", "نغمہ", "دھن", "ساز", "ڈھول", "طبلہ", "ہارمونیم", "قوالی", "نعت", "نشید"],
+    "ar": ["موسيقى", "أغنية", "أغاني", "لحن", "طبل", "غناء", "أنشودة", "نشيد"]
+   }
+  },
+  {
+   "id": "lip_sync", "verdict": "never", "title": "Lip sync, avatars and voice clones",
+   "reason": "No lip sync, talking avatar, face swap, dubbing of a speaker or clone of another person's voice: it puts words in a real person's mouth (a scholar's words above all).",
+   "words": {
+    "en": ["lip sync", "lipsync", "lipsynced", "avatar", "avatars", "talking head", "talking avatar", "deepfake", "deep fake", "face swap", "faceswap", "dub", "dubbing", "dubbed", "voice clone", "clone voice", "cloned voice", "clone his voice", "clone her voice", "voice of the scholar", "ai scholar", "make him say", "make her say", "revoice", "re voice", "eye contact", "digital human", "virtual presenter", "ai presenter"],
+    "roman_ur": ["awaz ki naqal", "awaz clone"],
+    "ur": ["لپ سنک", "اوتار", "ڈبنگ", "آواز کی نقل"],
+    "ar": ["دبلجة", "تزييف عميق", "مزامنة الشفاه"]
+   }
+  },
+  {
+   "id": "people", "verdict": "blocked", "switch": "allow_people", "title": "People",
+   "reason": "Pictures of people, faces, hands and silhouettes are blocked: scholars differ about pictures of living beings, and a made-up person can mislead. (This is off unless you switch on 'allow people'.)",
+   "words": {
+    "en": ["person", "persons", "people", "human", "humans", "humanoid", "man", "men", "woman", "women", "boy", "girl", "child", "children", "kid", "baby", "babies", "toddler", "teen", "teenager", "adult", "elder", "elderly", "old man", "old woman", "lady", "ladies", "gentleman", "guy", "crowd", "crowds", "audience", "congregation", "worshipper", "worshippers", "pilgrim", "pilgrims", "muslim", "muslims", "scholar", "scholars", "imam", "sheikh", "shaykh", "mufti", "mullah", "student", "students", "teacher", "family", "families", "mother", "father", "son", "daughter", "brother", "sister", "husband", "wife", "couple", "bride", "groom", "king", "queen", "soldier", "warrior", "army", "knight", "rider", "horseman", "farmer", "worker", "fisherman", "shepherd", "traveler", "traveller", "merchant", "nomad", "bedouin", "face", "faces", "portrait", "selfie", "head", "hand", "hands", "finger", "fingers", "eye", "eyes", "figure", "figures", "silhouette", "silhouettes", "someone", "somebody", "everyone", "character", "characters", "praying", "prostrating", "passer by", "passers by", "tourist", "tourists", "villager", "villagers", "busy street", "street life", "market", "bazaar", "marketplace", "festival", "wedding", "classroom"],
+    "roman_ur": ["aadmi", "admi", "insaan", "insan", "aurat", "aurten", "bacha", "bachay", "bache", "larka", "larki", "mard", "buzurg", "maulana", "maulvi", "namazi", "hujoom", "chehra", "haath", "salah", "namaz", "sujood"],
+    "ur": ["آدمی", "انسان", "لوگ", "عورت", "عورتیں", "مرد", "بچہ", "بچے", "بچی", "لڑکا", "لڑکی", "بزرگ", "ہجوم", "بھیڑ", "چہرہ", "ہاتھ", "آنکھ", "امام", "شیخ", "مولانا", "مولوی", "نمازی", "حاجی", "طالب علم", "استاد", "خاندان", "ماں", "باپ", "بادشاہ", "سپاہی", "فوج", "نماز", "سجدہ"],
+    "ar": ["رجل", "رجال", "امرأة", "نساء", "طفل", "أطفال", "ولد", "بنت", "شخص", "أشخاص", "الناس", "بشر", "وجه", "وجوه", "يد", "أيدي", "حشد", "جمهور", "مصلين", "حجاج", "شيخ", "إمام", "عائلة", "جندي", "جيش", "فارس", "صلاة", "سجود"]
+   }
+  },
+  {
+   "id": "animals", "verdict": "blocked", "switch": "allow_animals", "kinds": ["image", "video"], "title": "Animals",
+   "reason": "Pictures of animals and birds are blocked by default: scholars differ about pictures of living beings. (Sounds of birds and animals in nature are not pictures, so they are not blocked.)",
+   "words": {
+    "en": ["animal", "animals", "creature", "creatures", "wildlife", "bird", "birds", "flock", "cat", "dog", "horse", "horses", "camel", "camels", "lion", "tiger", "fish", "whale", "dolphin", "butterfly", "butterflies", "bee", "bees", "insect", "insects", "cow", "cows", "sheep", "goat", "goats", "lamb", "eagle", "falcon", "hawk", "dove", "doves", "pigeon", "pigeons", "deer", "gazelle", "elephant", "wolf", "fox", "snake", "owl", "parrot", "peacock", "sparrow", "ant", "ants", "spider"],
+    "roman_ur": ["janwar", "haiwan", "parinda", "parinday", "chirya", "billi", "kutta", "ghora", "oont", "machli", "titli", "gaaye", "bakri", "kabootar", "hiran", "hathi"],
+    "ur": ["جانور", "حیوان", "پرندہ", "پرندے", "چڑیا", "بلی", "کتا", "گھوڑا", "اونٹ", "شیر", "مچھلی", "تتلی", "گائے", "بکری", "بھیڑ", "عقاب", "کبوتر", "ہرن", "ہاتھی"],
+    "ar": ["حيوان", "حيوانات", "طائر", "طيور", "عصفور", "قطة", "كلب", "حصان", "جمل", "أسد", "سمك", "فراشة", "نحلة", "بقرة", "شاة", "غنم", "نسر", "صقر", "حمامة", "غزال", "فيل"]
+   }
+  },
+  {
+   "id": "architecture", "verdict": "caution", "title": "Made-up mosque architecture",
+   "reason": "A made-up mosque, dome or minaret is allowed, but viewers may take it for a real place: it is marked AI-made when you publish, and it must never look like a real holy place.",
+   "words": {
+    "en": ["mosque", "mosques", "minaret", "minarets", "dome", "domes", "mihrab", "masjid"],
+    "roman_ur": ["minar", "gumbad"],
+    "ur": ["مسجد", "مینار", "گنبد", "محراب"],
+    "ar": ["مسجد", "مئذنة", "قبة", "محراب"]
+   }
+  }
+ ],
+ "safe": [
+  {"id": "nature", "title": "Nature and skies", "words": {
+   "en": ["sky", "skies", "cloud", "clouds", "sunrise", "sunset", "dawn", "dusk", "twilight", "star", "stars", "starry", "night sky", "moon", "crescent", "sun", "sea", "ocean", "wave", "waves", "river", "lake", "water", "rain", "raindrops", "snow", "desert", "dune", "dunes", "sand", "mountain", "mountains", "hill", "hills", "valley", "forest", "tree", "trees", "palm", "palms", "date palm", "flower", "flowers", "garden", "grass", "field", "meadow", "leaf", "leaves", "waterfall", "fog", "mist", "storm", "lightning", "landscape", "horizon", "light rays", "sunbeam", "bokeh", "smoke", "ink in water"],
+   "ur": ["آسمان", "بادل", "سورج", "چاند", "ستارے", "سمندر", "دریا", "پانی", "بارش", "صحرا", "ریت", "پہاڑ", "جنگل", "درخت", "کھجور", "پھول", "باغ", "سحر", "فجر", "غروب", "طلوع"],
+   "ar": ["سماء", "غيوم", "شمس", "قمر", "نجوم", "بحر", "نهر", "ماء", "مطر", "صحراء", "رمال", "جبل", "جبال", "غابة", "شجر", "نخيل", "زهور", "فجر", "غروب"]}},
+  {"id": "patterns", "title": "Patterns", "words": {
+   "en": ["pattern", "patterns", "geometric", "arabesque", "islamic pattern", "tessellation", "mosaic", "tile", "tiles", "girih", "ornament", "ornamental", "motif", "zellige", "lattice", "mashrabiya"],
+   "ur": ["نقش", "نقوش", "زخرفہ"],
+   "ar": ["زخرفة", "هندسي", "فسيفساء"]}},
+  {"id": "textures", "title": "Textures and backgrounds", "words": {
+   "en": ["texture", "textures", "paper", "parchment", "ink", "marble", "wood", "stone", "fabric", "linen", "watercolor", "watercolour", "abstract", "gradient", "light", "glow", "dust", "grain", "background", "backdrop"],
+   "ur": ["پس منظر", "کاغذ"],
+   "ar": ["خلفية", "ورق"]}},
+  {"id": "maps", "title": "Map textures", "words": {
+   "en": ["map", "maps", "terrain", "relief map", "topographic", "old map", "coastline"],
+   "ur": ["نقشہ"],
+   "ar": ["خريطة"]}},
+  {"id": "editing_help", "title": "Extending a shot, filling to 9:16, removing an object", "words": {
+   "en": ["extend", "extension", "longer shot", "outpaint", "outpainting", "fill to 9 16", "vertical fill", "remove object", "remove the logo", "clean plate"]}},
+  {"id": "nature_sound", "title": "Nature sound effects", "kinds": ["sound"], "words": {
+   "en": ["wind", "breeze", "gust", "rain", "rainfall", "drizzle", "storm", "thunder", "thunderstorm", "hail", "water", "stream", "brook", "creek", "river", "waterfall", "waves", "ocean", "sea", "surf", "shore", "lake", "birdsong", "bird", "birds", "crickets", "insects", "frogs", "leaves", "rustling", "forest", "jungle", "desert wind", "fire", "fire crackle", "campfire", "crackling", "nature", "night ambience", "dawn chorus"],
+   "roman_ur": ["hawa", "barish", "baarish", "pani", "darya", "samandar", "parinde", "bijli ki garaj"],
+   "ur": ["ہوا کی آواز", "ہوا چل", "آندھی", "بارش", "گرج", "بجلی کی کڑک", "پانی", "ندی", "دریا", "آبشار", "سمندر", "لہریں", "پرندوں کی آواز", "پرندے", "پتوں کی سرسراہٹ", "جنگل", "آگ"],
+   "ar": ["رياح", "ريح", "نسيم", "مطر", "رعد", "عاصفة", "ماء", "نهر", "شلال", "أمواج", "بحر", "زقزقة", "طيور", "أوراق", "غابة", "نار"]}}
+ ],
+ "operations": {
+  "extend_shot": {"verdict": "safe", "title": "Extend a shot (picture only, 1-4 s)", "not_on": ["recitation", "speaker"],
+   "reason": "Production help for a nature or architecture shot; its generated sound is thrown away."},
+  "fill_9_16": {"verdict": "safe", "title": "Fill to 9:16 with the original pixels kept", "not_on": ["speaker"],
+   "reason": "Only the added sky or ground is generated; the original picture is pasted back on top, untouched."},
+  "remove_object": {"verdict": "safe", "title": "Remove an object (a logo, a sign, a passer-by)", "not_on": [],
+   "reason": "Production help; render-and-replace keeps the original and one undo."},
+  "nature_sound": {"verdict": "safe", "title": "Nature sound effects (wind, rain, water, birds, fire)", "not_on": ["recitation"],
+   "reason": "Sounds of nature only (the owner's decision R29 of 14 November), never anything musical; never under recitation."},
+  "change_recitation": {"verdict": "never", "title": "Change a recitation",
+   "reason": "Quran recitation is never extended, re-voiced, re-timed, cloned or re-synthesised."},
+  "lip_sync": {"verdict": "never", "title": "Lip sync",
+   "reason": "Lip sync re-draws a real person's mouth so he seems to say words he did not say."},
+  "avatar": {"verdict": "never", "title": "Talking avatar",
+   "reason": "A generated face speaking religious content combines every risk."},
+  "voice_clone": {"verdict": "never", "title": "Clone another person's voice",
+   "reason": "Only your own voice may be cloned, and never for the Quran."},
+  "music": {"verdict": "never", "title": "Generate music",
+   "reason": "No ordinary or generated music in Islamic videos."}
+ }
+}

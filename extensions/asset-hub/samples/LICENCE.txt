@@ -1,0 +1,3 @@
+The two sample files of the Asset Hub (sample-icon.svg, sample-photo.png) were drawn for Cutroom Local and are
+dedicated to the public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+They exist for the extension's examples and its install check; use them however you like.

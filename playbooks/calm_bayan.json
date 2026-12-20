@@ -1,0 +1,37 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "calm_bayan",
+  "title": "Calm Bayan",
+  "best_for": "A long Islamic talk (10-90 minutes): trust and full context. Only dead air goes; a lower third at the start; a slow push-in on a peak; nothing over recitation.",
+  "kinds": ["bayan_long"],
+  "beats": [
+    {"id": "hook", "seconds": [0, 10], "say": "Trim everything before the first meaningful sentence; the greeting stays."},
+    {"id": "build", "seconds": [60, 5400], "say": "The talk in the speaker's own rhythm; a visual change every 20-40 s."},
+    {"id": "close", "seconds": [5, 60], "say": "The dua untouched, then the end."}
+  ],
+  "families": ["structure", "framing", "captions", "overlays", "sound"],
+  "moves": ["keep", "trim_weak", "punch_in", "lower_third", "emphasis_word", "nasheed_bed"],
+  "budgets": {
+    "visual_changes_per_min": 3,
+    "overlays_at_once": 1,
+    "graphics_per_min": 1,
+    "punch_ins_per_min": 1,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 20000,
+    "max_quiet_ms": 0
+  },
+  "timing": {"title_ms": 3000, "emphasis_ms": 3000, "icon_ms": 2400, "lower_third_ms": 4000, "closing_ms": 3000,
+             "punch_ms": 6000, "cold_open_ms": 0, "pause_max_ms": 1200, "pause_keep_ms": 700, "weak_min_ms": 0},
+  "placement": {"anchor": ["key_moment", "key_word"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "first", "emphasis": "top_moments", "icon": "none", "words": "key_words",
+               "caption_accent": false},
+  "look": {"zoom_to": 1.0, "punch_to": 1.06, "sparkles": "none"},
+  "crafts": {"fillers": true, "audio_clean": "talk", "colour": {"balance": true, "look": {}},
+             "transitions": {"kinds": [], "per_min": 0, "jump_cuts": "asked", "jump_kinds": ["cross_dissolve"],
+                             "jump_ms": 300, "jump_per_min": 2, "jump_gap_ms": 15000},
+             "sfx": {"per_min": 0},
+             "music": {"nasheed": "long", "music": "asked", "under_speech_db": -20, "mood": "calm"}},
+  "phrases": {}
+}

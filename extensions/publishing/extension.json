@@ -1,0 +1,14 @@
+{
+  "id": "publishing",
+  "name": "Publish",
+  "version": "0.2.0",
+  "api_version": 2,
+  "cutroom_versions": ">=0.5.0,<1.0",
+  "entry": "main.py",
+  "author": "Cutroom",
+  "command_prefix": "publish",
+  "description": "Approve-then-publish to YouTube, TikTok, Instagram and Facebook (the last two write a manual export until your Meta accounts exist) with one final approval per video and a persistent publish queue with schedules and retries: a package per platform (export target, title, description with the Asset Hub's credits, tags and hashtags, chapters from the markers, privacy, schedule, thumbnail), eight pre-publish checks (loudness, caption spelling, unsafe zones, black frames, missing assets, platform limits, music licences, the content policy), an upload queue with resumable uploads, and a folder package to post by hand. Nothing leaves the PC until you sign in and press Export and Publish; uploads stay private until the platforms approve the app. Adds the publish.prepare, publish.check, publish.upload and publish.list commands for Auto Edit and the Self-Test.",
+  "permissions": ["commands", "read_project", "panel", "background_jobs", "network", "render", "publishing",
+                  "command_layer", "model_providers"],
+  "self_check": true
+}

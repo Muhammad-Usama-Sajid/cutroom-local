@@ -1,0 +1,63 @@
+{
+ "id": "framing_speed",
+ "title": "Framing, zoom and speed",
+ "about": "Where the picture sits in the frame (fit, fill, vertical reframe, punch-in) and how fast it plays (slow motion, speed ramps, freeze frames).",
+ "cost": "fast",
+ "commands": {
+  "clip.framing": {
+   "when": "A picture or clip does not fill the frame (black bars) or is cropped badly: fill for footage and photos in a Short, fit when nothing may be cut off (a screen recording, a slide).",
+   "not_when": "A wide talk in a tall frame that should follow the face (clip.reframe); a band layout (layout.band).",
+   "pairs_with": ["clip.reframe", "sequence.settings"]
+  },
+  "clip.reframe": {
+   "when": "A landscape shot must fill a vertical 9:16 frame and follow the speaker (Shorts, Reels, TikTok).",
+   "not_when": "Two people far apart in a wide shot (use layout.split or layout.band); a slide or screen that must show whole.",
+   "where": "Face in the upper middle: eyes at about 35-40 % of the height, captions below.",
+   "by_kind": {"other": "Podcasts: one reframe per speaker's camera; tutorials: follow the hands or the screen part that is talked about."},
+   "cost": "medium",
+   "pairs_with": ["sequence.settings"]
+  },
+  "clip.transform": {
+   "when": "A clip should be placed, zoomed (a punch-in) or rotated.",
+   "where": "A punch-in at 105-115 % (up to 120 % on 4K), eyes kept on the upper third line; in on a key word, back at the next sentence.",
+   "by_kind": {
+    "bayan_long": "A punch-in only on peaks, at most about one per minute.",
+    "bayan_short": "Punch-ins of 10-15 % on key lines, at least 3 s apart, never two in a row.",
+    "recitation": "No zoom at all during recitation.",
+    "other": "Talking-head vlogs, podcasts, tutorials: 100 % and about 110 % in turn to hide jump cuts."
+   },
+   "why": "A punch-in hides a jump cut and stresses a line; too many lose the effect.",
+   "limits": "Never during recitation or an Arabic quotation."
+  },
+  "clip.speed": {
+   "when": "A detail shot (a pour, steam) should play gently slow, or a dull part faster.",
+   "not_when": "Speech, and never recitation (speed changes there are refused).",
+   "by_kind": {
+    "family_moment": "50-60 % on one or two detail shots when the frame rate allows.",
+    "other": "Cooking, crafts, travel: 50-80 % on a detail shot; 150-400 % for a dull step."
+   }
+  },
+  "clip.speed_ramp": {
+   "when": "One action shot should rush and then slow at its key moment: a jump, a pour, a reveal in a vlog, a sports or a product video.",
+   "not_when": "Speech; Islamic talks; more than once in a video.",
+   "where": "Ramp into the key moment and land at 100 % or slower on it.",
+   "by_kind": {"family_moment": "At most one, on a playful moment."},
+   "limits": "Never on recitation or speech."
+  },
+  "clip.freeze_frame": {
+   "when": "A moment should pause on screen (emphasis, a title or a cut-out over a still).",
+   "not_when": "Inside a sentence (the speech stops for the hold); inside recitation (refused).",
+   "where": "On a strong look or the end of an action; 1-3 s.",
+   "pairs_with": ["title.insert_motion", "clip.isolate_subject"]
+  },
+  "clip.retime_media": {
+   "when": "A smooth speed ramp was rendered and should replace the clip.",
+   "not_when": "Speech, and never recitation."
+  },
+  "clip.conform_rate": {
+   "when": "A 23.976 or 25 fps file sits in a 24 or 30 fps sequence and should not judder or drift.",
+   "limits": "It changes the speed a little (25 into 24 fps is 4 % slower); for recitation, a sequence at the file's own rate is better.",
+   "cost": "medium"
+  }
+ }
+}

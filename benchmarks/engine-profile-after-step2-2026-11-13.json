@@ -1,0 +1,54 @@
+{
+ "label": "after-step2-2026-11-13",
+ "time": "2026-11-13 02:50:59",
+ "runs": 3,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "45f09d4",
+  "uncommitted_changes": true,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "False"
+ },
+ "cases": {
+  "long": {
+   "100_cuts": {
+    "clips": 200,
+    "validate_ms": 31.1,
+    "paused_snapshot_ms": 11.6,
+    "playback_snapshot_ms": 31.1,
+    "export_graph_ms": 36.9,
+    "live_prepare_cold_ms": 2098.4,
+    "live_prepare_warm_ms": 96.5,
+    "live_video_windows": 1,
+    "paused_frame_ms": 568.0
+   },
+   "400_cuts": {
+    "clips": 800,
+    "validate_ms": 67.6,
+    "paused_snapshot_ms": 8.8,
+    "playback_snapshot_ms": 66.3,
+    "export_graph_ms": 105.0,
+    "live_prepare_cold_ms": 4836.3,
+    "live_prepare_warm_ms": 397.5,
+    "live_video_windows": 2,
+    "paused_frame_ms": 806.6
+   },
+   "1600_cuts": {
+    "clips": 3200,
+    "validate_ms": 510.1,
+    "paused_snapshot_ms": 58.2,
+    "playback_snapshot_ms": 288.4,
+    "export_graph_ms": 434.4,
+    "live_prepare_cold_ms": 29202.0,
+    "live_prepare_warm_ms": 8092.1,
+    "live_video_windows": 7,
+    "paused_frame_ms": 768.8
+   },
+   "case_seconds": 59.7
+  }
+ }
+}

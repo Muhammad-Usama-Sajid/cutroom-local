@@ -1,0 +1,65 @@
+{
+  "method": "Same short-fixture generator and source-relative measurement, extended to ten minutes. Synthetic 96x64, markers at start, cut/middle and end; not dialogue/real phone/visible acceptance.",
+  "checks": [
+    {
+      "rate": "30000/1001",
+      "vfr_source": false,
+      "duration_s": 600,
+      "mapping_errors_ms": [
+        0.2,
+        33.433,
+        33.833
+      ],
+      "source_av_offsets_ms": [
+        -0.104,
+        32.896,
+        31.896
+      ],
+      "output_av_offsets_abs_ms": [
+        0.096,
+        66.329,
+        65.729
+      ]
+    },
+    {
+      "rate": "24000/1001",
+      "vfr_source": false,
+      "duration_s": 600,
+      "mapping_errors_ms": [
+        0.458,
+        0.125,
+        0.042
+      ],
+      "source_av_offsets_ms": [
+        8.896,
+        7.896,
+        23.896
+      ],
+      "output_av_offsets_abs_ms": [
+        8.437,
+        7.771,
+        23.854
+      ]
+    },
+    {
+      "rate": "30000/1001",
+      "vfr_source": true,
+      "duration_s": 600,
+      "mapping_errors_ms": [
+        0.433,
+        33.267,
+        33.667
+      ],
+      "source_av_offsets_ms": [
+        33.896,
+        32.896,
+        31.896
+      ],
+      "output_av_offsets_abs_ms": [
+        33.463,
+        66.163,
+        65.563
+      ]
+    }
+  ]
+}

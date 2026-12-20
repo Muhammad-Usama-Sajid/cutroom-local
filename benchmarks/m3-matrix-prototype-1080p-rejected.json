@@ -1,0 +1,862 @@
+{
+  "synthetic": true,
+  "method": "Three uncached paused samples per case, 360p preview; sequential expression/native; no playback or real-camera acceptance.",
+  "reference": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17",
+    "reference_color": true,
+    "cpu_count": 8,
+    "repeats": 3,
+    "source": {
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 2000,
+      "fps": 30.0
+    },
+    "paused": [
+      {
+        "case": "plain",
+        "height": 360,
+        "wall_ms": 212.01,
+        "ffmpeg_ms": 203.54,
+        "graph_ms": 0.03
+      },
+      {
+        "case": "blur",
+        "height": 360,
+        "wall_ms": 223.76,
+        "ffmpeg_ms": 207.55,
+        "graph_ms": 0.03
+      },
+      {
+        "case": "color",
+        "height": 360,
+        "wall_ms": 518.17,
+        "ffmpeg_ms": 507.37,
+        "graph_ms": 0.11
+      },
+      {
+        "case": "transform",
+        "height": 360,
+        "wall_ms": 489.89,
+        "ffmpeg_ms": 479.76,
+        "graph_ms": 0.07
+      },
+      {
+        "case": "animated_transform",
+        "height": 360,
+        "wall_ms": 1798.18,
+        "ffmpeg_ms": 1790.08,
+        "graph_ms": 0.09
+      },
+      {
+        "case": "two_layers",
+        "height": 360,
+        "wall_ms": 1482.76,
+        "ffmpeg_ms": 1474.26,
+        "graph_ms": 0.17
+      },
+      {
+        "case": "combined",
+        "height": 360,
+        "wall_ms": 848.07,
+        "ffmpeg_ms": 831.61,
+        "graph_ms": 0.16
+      }
+    ],
+    "live": [
+      {
+        "case": "cold",
+        "elapsed_ms": 868.0,
+        "processes": 1,
+        "position_ms": 700,
+        "cache_hit": false,
+        "identity_ms": 0.89,
+        "queue_ms": 1.08,
+        "worker_ms": 863.11,
+        "delivery_ms": 2.48,
+        "thread_start_ms": 1.31,
+        "render_ready_ms": 868.0,
+        "presented_ms": 883.8
+      },
+      {
+        "case": "exact_cache_hit",
+        "elapsed_ms": 1.18,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.89,
+        "render_ready_ms": 1.18,
+        "presented_ms": 8.88
+      },
+      {
+        "case": "same_frame_different_ms",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.84,
+        "render_ready_ms": 1.1,
+        "presented_ms": 8.0
+      },
+      {
+        "case": "audio_only_edit",
+        "elapsed_ms": 0.99,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.73,
+        "render_ready_ms": 0.99,
+        "presented_ms": 8.36
+      },
+      {
+        "case": "marker_only_edit",
+        "elapsed_ms": 1.12,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.86,
+        "render_ready_ms": 1.12,
+        "presented_ms": 8.09
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.99,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.76,
+        "render_ready_ms": 0.99,
+        "presented_ms": 8.51
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.84,
+        "render_ready_ms": 1.09,
+        "presented_ms": 7.92
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.03,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.77,
+        "render_ready_ms": 1.03,
+        "presented_ms": 8.53
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.19,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.91,
+        "render_ready_ms": 1.19,
+        "presented_ms": 8.13
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.99,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.76,
+        "render_ready_ms": 0.99,
+        "presented_ms": 8.09
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.85,
+        "render_ready_ms": 1.1,
+        "presented_ms": 7.89
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.04,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.81,
+        "render_ready_ms": 1.04,
+        "presented_ms": 8.11
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.53,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 1.24,
+        "render_ready_ms": 1.53,
+        "presented_ms": 8.72
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.01,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.79,
+        "render_ready_ms": 1.01,
+        "presented_ms": 8.71
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.66,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 1.19,
+        "render_ready_ms": 1.66,
+        "presented_ms": 9.12
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.82,
+        "render_ready_ms": 1.1,
+        "presented_ms": 7.99
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.13,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.88,
+        "render_ready_ms": 1.13,
+        "presented_ms": 8.33
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.01,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.77,
+        "render_ready_ms": 1.01,
+        "presented_ms": 8.03
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.11,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.84,
+        "render_ready_ms": 1.11,
+        "presented_ms": 7.98
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.01,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.75,
+        "render_ready_ms": 1.01,
+        "presented_ms": 8.79
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.16,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.88,
+        "render_ready_ms": 1.16,
+        "presented_ms": 8.02
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.96,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.75,
+        "render_ready_ms": 0.96,
+        "presented_ms": 8.36
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.05,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.79,
+        "render_ready_ms": 1.05,
+        "presented_ms": 8.01
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.87,
+        "render_ready_ms": 1.1,
+        "presented_ms": 8.25
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.14,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.89,
+        "render_ready_ms": 1.14,
+        "presented_ms": 7.91
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.97,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.75,
+        "render_ready_ms": 0.97,
+        "presented_ms": 8.52
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.16,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.84,
+        "render_ready_ms": 1.16,
+        "presented_ms": 8.1
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.02,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.78,
+        "render_ready_ms": 1.02,
+        "presented_ms": 8.6
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.22,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.94,
+        "render_ready_ms": 1.22,
+        "presented_ms": 8.27
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.98,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.75,
+        "render_ready_ms": 0.98,
+        "presented_ms": 7.92
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.11,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.82,
+        "render_ready_ms": 1.11,
+        "presented_ms": 8.11
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.04,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.04,
+        "presented_ms": 8.61
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.55,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 1.14,
+        "render_ready_ms": 1.55,
+        "presented_ms": 8.74
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.83,
+        "render_ready_ms": 1.09,
+        "presented_ms": 8.3
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.08,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.82,
+        "render_ready_ms": 1.08,
+        "presented_ms": 7.81
+      }
+    ],
+    "warm_presentation": {
+      "platform": "offscreen",
+      "samples": 30,
+      "p50_ms": 8.19,
+      "p95_ms": 8.79
+    },
+    "cache_hit_ratio": 0.9714285714285714,
+    "source_unchanged": true
+  },
+  "native": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17",
+    "reference_color": false,
+    "cpu_count": 8,
+    "repeats": 3,
+    "source": {
+      "width": 1920,
+      "height": 1080,
+      "duration_ms": 2000,
+      "fps": 30.0
+    },
+    "paused": [
+      {
+        "case": "plain",
+        "height": 360,
+        "wall_ms": 233.14,
+        "ffmpeg_ms": 216.52,
+        "graph_ms": 0.02
+      },
+      {
+        "case": "blur",
+        "height": 360,
+        "wall_ms": 231.32,
+        "ffmpeg_ms": 217.88,
+        "graph_ms": 0.04
+      },
+      {
+        "case": "color",
+        "height": 360,
+        "wall_ms": 256.82,
+        "ffmpeg_ms": 244.2,
+        "graph_ms": 0.1
+      },
+      {
+        "case": "transform",
+        "height": 360,
+        "wall_ms": 512.68,
+        "ffmpeg_ms": 504.81,
+        "graph_ms": 0.06
+      },
+      {
+        "case": "animated_transform",
+        "height": 360,
+        "wall_ms": 1907.44,
+        "ffmpeg_ms": 1898.76,
+        "graph_ms": 0.09
+      },
+      {
+        "case": "two_layers",
+        "height": 360,
+        "wall_ms": 966.37,
+        "ffmpeg_ms": 950.52,
+        "graph_ms": 0.18
+      },
+      {
+        "case": "combined",
+        "height": 360,
+        "wall_ms": 593.05,
+        "ffmpeg_ms": 583.91,
+        "graph_ms": 0.11
+      }
+    ],
+    "live": [
+      {
+        "case": "cold",
+        "elapsed_ms": 783.52,
+        "processes": 1,
+        "position_ms": 700,
+        "cache_hit": false,
+        "identity_ms": 1.59,
+        "queue_ms": 1.95,
+        "worker_ms": 777.51,
+        "delivery_ms": 3.09,
+        "thread_start_ms": 0.96,
+        "render_ready_ms": 783.52,
+        "presented_ms": 790.87
+      },
+      {
+        "case": "exact_cache_hit",
+        "elapsed_ms": 1.23,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.94,
+        "render_ready_ms": 1.23,
+        "presented_ms": 9.49
+      },
+      {
+        "case": "same_frame_different_ms",
+        "elapsed_ms": 1.15,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.86,
+        "render_ready_ms": 1.15,
+        "presented_ms": 8.79
+      },
+      {
+        "case": "audio_only_edit",
+        "elapsed_ms": 1.21,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.21,
+        "presented_ms": 8.47
+      },
+      {
+        "case": "marker_only_edit",
+        "elapsed_ms": 1.04,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.77,
+        "render_ready_ms": 1.04,
+        "presented_ms": 8.13
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.17,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.86,
+        "render_ready_ms": 1.17,
+        "presented_ms": 8.64
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.81,
+        "render_ready_ms": 1.1,
+        "presented_ms": 8.22
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.31,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 1.0,
+        "render_ready_ms": 1.31,
+        "presented_ms": 8.56
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.04,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.77,
+        "render_ready_ms": 1.04,
+        "presented_ms": 8.14
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.27,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.94,
+        "render_ready_ms": 1.27,
+        "presented_ms": 8.63
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.15,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.85,
+        "render_ready_ms": 1.15,
+        "presented_ms": 8.4
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.13,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.86,
+        "render_ready_ms": 1.13,
+        "presented_ms": 8.21
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.06,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.06,
+        "presented_ms": 8.12
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.54,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 1.17,
+        "render_ready_ms": 1.54,
+        "presented_ms": 8.73
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.06,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.06,
+        "presented_ms": 8.04
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.06,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.06,
+        "presented_ms": 7.99
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.0,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.76,
+        "render_ready_ms": 1.0,
+        "presented_ms": 8.58
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.6,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 1.17,
+        "render_ready_ms": 1.6,
+        "presented_ms": 8.92
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.06,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.06,
+        "presented_ms": 8.38
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.1,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.83,
+        "render_ready_ms": 1.1,
+        "presented_ms": 7.94
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.99,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.75,
+        "render_ready_ms": 0.99,
+        "presented_ms": 8.9
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.29,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 1.0,
+        "render_ready_ms": 1.29,
+        "presented_ms": 8.19
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.02,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.77,
+        "render_ready_ms": 1.02,
+        "presented_ms": 8.25
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.33,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.99,
+        "render_ready_ms": 1.33,
+        "presented_ms": 8.6
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.83,
+        "render_ready_ms": 1.09,
+        "presented_ms": 8.67
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.24,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.96,
+        "render_ready_ms": 1.24,
+        "presented_ms": 8.67
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.8,
+        "render_ready_ms": 1.09,
+        "presented_ms": 8.47
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.24,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.93,
+        "render_ready_ms": 1.24,
+        "presented_ms": 8.4
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.84,
+        "render_ready_ms": 1.09,
+        "presented_ms": 8.15
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.15,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.85,
+        "render_ready_ms": 1.15,
+        "presented_ms": 8.11
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.98,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.74,
+        "render_ready_ms": 0.98,
+        "presented_ms": 8.8
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.05,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.79,
+        "render_ready_ms": 1.05,
+        "presented_ms": 8.15
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.98,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.73,
+        "render_ready_ms": 0.98,
+        "presented_ms": 8.86
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 1.09,
+        "processes": 0,
+        "position_ms": 700,
+        "cache_hit": true,
+        "identity_ms": 0.83,
+        "render_ready_ms": 1.09,
+        "presented_ms": 7.85
+      },
+      {
+        "case": "warm_presentation",
+        "elapsed_ms": 0.96,
+        "processes": 0,
+        "position_ms": 701,
+        "cache_hit": true,
+        "identity_ms": 0.72,
+        "render_ready_ms": 0.96,
+        "presented_ms": 8.01
+      }
+    ],
+    "warm_presentation": {
+      "platform": "offscreen",
+      "samples": 30,
+      "p50_ms": 8.39,
+      "p95_ms": 8.9
+    },
+    "cache_hit_ratio": 0.9714285714285714,
+    "source_unchanged": true
+  },
+  "adopted": false,
+  "rejection": "The 16-bit colorchannelmixer prototype passed still/alpha tolerances but animated MP4 sequence comparison measured mean RGB error 2.85075 > 0.5. Never selected by production renderer; original saturation .8 heavy path retains expression fallback."
+}

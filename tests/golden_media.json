@@ -1,0 +1,2755 @@
+{
+ "schema": 1,
+ "about": "Golden test media for Cutroom Local: what is in test_media/golden (git-ignored), where each file came from, its licence and its SHA-256. The readable record is docs/GOLDEN_MEDIA.md. Research only, not legal advice.",
+ "collected": "2026-11-12",
+ "root": "test_media/golden",
+ "committed_to_git": false,
+ "file_count": 47,
+ "caption_file_count": 6,
+ "total_bytes": 1376953078,
+ "measured_with": "ffprobe 9.0.2 (headers; silence and frame timing on a few files, no transcoding); SHA-256 of the whole file",
+ "categories": [
+  {
+   "folder": "talking_head",
+   "title": "1. Talking head, interview and lecture (English)",
+   "files": 3,
+   "bytes": 274491013
+  },
+  {
+   "folder": "conversation",
+   "title": "2. Podcast and two-person conversation",
+   "files": 2,
+   "bytes": 45766934
+  },
+  {
+   "folder": "urdu_hindi",
+   "title": "3. Urdu and Hindi speech",
+   "files": 6,
+   "bytes": 28839035
+  },
+  {
+   "folder": "quran_islamic",
+   "title": "4. Quran recitation and Islamic audio",
+   "files": 10,
+   "bytes": 172477704
+  },
+  {
+   "folder": "broll",
+   "title": "5. B-roll",
+   "files": 9,
+   "bytes": 249019460
+  },
+  {
+   "folder": "vertical",
+   "title": "6. Vertical 9:16",
+   "files": 4,
+   "bytes": 166955814
+  },
+  {
+   "folder": "screen_recording",
+   "title": "7. Screen recording and tutorial",
+   "files": 2,
+   "bytes": 22525692
+  },
+  {
+   "folder": "music",
+   "title": "8. Music beds (generic music, NOT for Islamic videos)",
+   "files": 3,
+   "bytes": 21205824
+  },
+  {
+   "folder": "difficult",
+   "title": "9. Difficult cases",
+   "files": 6,
+   "bytes": 350176006
+  },
+  {
+   "folder": "open_movies",
+   "title": "10. Open movies (Blender trailers; extra, not on the wanted list)",
+   "files": 2,
+   "bytes": 45495596
+  }
+ ],
+ "empty_or_partly_filled": [
+  {
+   "wanted": "Bayan (Islamic lecture) with a licence that permits reuse",
+   "state": "empty",
+   "why": "No recording was found whose licence clearly comes from the speaker or the publisher. Waits for the owner's own recordings."
+  },
+  {
+   "wanted": "Nasheed-like audio without instruments (CC0 or CC BY)",
+   "state": "empty",
+   "why": "None found from a rights holder under an open licence; the search was short."
+  },
+  {
+   "wanted": "A true HDR clip (PQ or HLG)",
+   "state": "empty",
+   "why": "Licensed HDR clips exist (Codec Calamity, Netflix Open Content) but are 479 MB and more; D2 and D6 are high bit depth without HDR tags."
+  },
+  {
+   "wanted": "A variable-frame-rate phone clip",
+   "state": "partly",
+   "why": "D3 is a real variable-frame-rate phone clip but only 320x240; T3 is a 720p variable-frame-rate meeting recording."
+  },
+  {
+   "wanted": "Urdu or Hindi speech on video",
+   "state": "empty",
+   "why": "The Urdu and Hindi files are audio only."
+  },
+  {
+   "wanted": "A podcast with two people on camera",
+   "state": "partly",
+   "why": "C1 is a two-person interview of 2.5 minutes at 800x450; C2 is audio only."
+  }
+ ],
+ "files": [
+  {
+   "id": "T1",
+   "category": "talking_head",
+   "path": "test_media/golden/talking_head/nasa_60_seconds_janet_lane_1080p.mp4",
+   "title": "Women at Glenn - 60 Seconds with Janet Lane",
+   "good_for": "One-minute talking head to camera, 1080p, with NASA's own caption file next to it: transcription accuracy, caption timing, a ready-made Short.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/GRC-2018-CM-0183-10_Janet_Lane/GRC-2018-CM-0183-10_Janet_Lane~large.mp4",
+   "page_url": "https://images.nasa.gov/details/GRC-2018-CM-0183-10_Janet_Lane",
+   "creator": "NASA Glenn Research Center's Imaging Technology Center",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA / Glenn Research Center"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable"
+   ],
+   "language": "en",
+   "sha256": "d61ba3d6e834f03cd1b35bb8d7bfa0c5879d7055fac438de069848de9feff28d",
+   "bytes": 37678526,
+   "duration_s": 60.033,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The ~large rendition (1080p) of the library item; the 86 MB original was not needed. Identifiable person: see the NASA note on publicity rights in section 4.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/talking_head/nasa_60_seconds_janet_lane_1080p.vtt",
+     "url": "https://images-assets.nasa.gov/video/GRC-2018-CM-0183-10_Janet_Lane/GRC-2018-CM-0183-10_Janet_Lane.vtt",
+     "kind": "captions (WebVTT, by NASA)",
+     "bytes": 1696,
+     "sha256": "62324fb62952baf270be0e1c208c5b34a37183ebf37c7d2e9d8197785a3b3c58"
+    }
+   ],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 0,
+     "total_s": 0,
+     "longest": null,
+     "first_five": []
+    }
+   }
+  },
+  {
+   "id": "T2",
+   "category": "talking_head",
+   "path": "test_media/golden/talking_head/nasa_behnken_demo2_mission_720p.mp4",
+   "title": "Bob Behnken discusses the SpaceX Demo-2 mission (DM-2 crew interview)",
+   "good_for": "Five-minute interview answer, 720p, one speaker, with NASA's SRT captions (they keep the speaker's \"uh\"s): silence and filler removal, jump cuts, long-form captions. ALSO THE LONG-SILENCE CASE: silent for the first 11.3 s and the last 13.5 s.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/jsc2020m000131_Bob_Behnken_discusses_the_SpaceX_Demo-2_mission/jsc2020m000131_Bob_Behnken_discusses_the_SpaceX_Demo-2_mission~medium.mp4",
+   "page_url": "https://images.nasa.gov/details/jsc2020m000131_Bob_Behnken_discusses_the_SpaceX_Demo-2_mission",
+   "creator": "NASA Johnson Space Center",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA / Johnson Space Center"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable"
+   ],
+   "language": "en",
+   "sha256": "cbdcb4348372b9ea5581fd223dda907749b4727604ea9898a38f430dff3d29a8",
+   "bytes": 86868677,
+   "duration_s": 302.357,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The ~medium rendition (720p); the original is 1080p and 706 MB. Identifiable person. The first caption starts at 13 s.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/talking_head/nasa_behnken_demo2_mission_720p.srt",
+     "url": "https://images-assets.nasa.gov/video/jsc2020m000131_Bob_Behnken_discusses_the_SpaceX_Demo-2_mission/jsc2020m000131_Bob_Behnken_discusses_the_SpaceX_Demo-2_mission.srt",
+     "kind": "captions (SRT, by NASA)",
+     "bytes": 12593,
+     "sha256": "177553063a8f8ee551a46e8013af915ad39945af32075b56f1db8ddd0293863c"
+    }
+   ],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 8,
+     "total_s": 41.48,
+     "longest": {
+      "start_s": 288.86,
+      "duration_s": 13.49
+     },
+     "first_five": [
+      {
+       "start_s": 0.0,
+       "duration_s": 11.29
+      },
+      {
+       "start_s": 33.53,
+       "duration_s": 3.0
+      },
+      {
+       "start_s": 49.63,
+       "duration_s": 2.92
+      },
+      {
+       "start_s": 81.78,
+       "duration_s": 2.26
+      },
+      {
+       "start_s": 138.41,
+       "duration_s": 2.84
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "T3",
+   "category": "talking_head",
+   "path": "test_media/golden/talking_head/nasa_goddard_colloquium_lecture_macdonald_720p_vfr.mp4",
+   "title": "'From Warp Drives to Tachyons' presented by Dr. Erin Macdonald at NASA Goddard (Goddard Engineering Colloquium, 1 August 2023)",
+   "good_for": "A full one-hour lecture, 720p, with NASA's SRT: the stand-in for a Bayan-length recording (one recording to many outputs, Shorts from a long talk, chapters, long transcription). ALSO A DIFFICULT CASE: a variable-frame-rate meeting-style recording (r_frame_rate 1000/1, average about 30.01 fps) whose picture stands still for 15 s at 2:05, with mono sound and no colour tags.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/20230801_B3_EC_From%20Warp%20Drives%20to%20Tachyons-Physics%20in%20Star%20Trek_Dr%20Erin%20Macdonald/20230801_B3_EC_From%20Warp%20Drives%20to%20Tachyons-Physics%20in%20Star%20Trek_Dr%20Erin%20Macdonald~orig.mp4",
+   "page_url": "https://images.nasa.gov/details/20230801_B3_EC_From%20Warp%20Drives%20to%20Tachyons-Physics%20in%20Star%20Trek_Dr%20Erin%20Macdonald",
+   "creator": "NASA's Goddard Space Flight Center (speaker: Dr. Erin Macdonald; emcee: Dr. Ken Carpenter)",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA's Goddard Space Flight Center"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable",
+    "third-party-material-visible"
+   ],
+   "language": "en",
+   "sha256": "1dc6250d66814494e61fbe8f84d4d7e824e491c0902c471f874d092c1eae103f",
+   "bytes": 149943810,
+   "duration_s": 3708.063,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Constrained Baseline",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.014,
+    "r_frame_rate": "1000/1",
+    "avg_frame_rate": "111293000/3708063",
+    "variable_frame_rate": true,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The original file of the item. The speaker is a guest, not NASA staff, and the slides may show third-party pictures (Star Trek): private tests only, do not publish extracts without checking. Identifiable people.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/talking_head/nasa_goddard_colloquium_lecture_macdonald_720p_vfr.srt",
+     "url": "https://images-assets.nasa.gov/video/20230801_B3_EC_From%20Warp%20Drives%20to%20Tachyons-Physics%20in%20Star%20Trek_Dr%20Erin%20Macdonald/20230801_B3_EC_From%20Warp%20Drives%20to%20Tachyons-Physics%20in%20Star%20Trek_Dr%20Erin%20Macdonald.srt",
+     "kind": "captions (SRT, by NASA)",
+     "bytes": 104627,
+     "sha256": "fbdd06be1b0ecbaa2a0e75cb90422403f98feee76ef192107dfb5177530ceb24"
+    }
+   ],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 1,
+     "total_s": 14.38,
+     "longest": {
+      "start_s": 125.01,
+      "duration_s": 14.38
+     },
+     "first_five": [
+      {
+       "start_s": 125.01,
+       "duration_s": 14.38
+      }
+     ]
+    },
+    "frame_timing": {
+     "frames": 111293,
+     "distinct_gaps": 23,
+     "shortest_gap_ms": 1.0,
+     "longest_gap_ms": 14985.0,
+     "most_common_gaps_ms": [
+      [
+       31.0,
+       50691
+      ],
+      [
+       47.0,
+       19489
+      ],
+      [
+       32.0,
+       17020
+      ],
+      [
+       16.0,
+       10982
+      ],
+      [
+       15.0,
+       5348
+      ]
+     ],
+     "variable_frame_rate": true
+    }
+   }
+  },
+  {
+   "id": "C1",
+   "category": "conversation",
+   "path": "test_media/golden/conversation/nasa_ksc_beutel_interviews_dutton_450p.mp4",
+   "title": "KSC-08-S-00035: Allard Beutel interviews astronaut Jim Dutton (STS-124)",
+   "good_for": "Two people in conversation (interviewer and guest), 2.5 minutes, 800x450 at 23.976 fps, with both speakers named in NASA's captions: speaker changes, an odd frame size and an NTSC film frame rate.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/ksc_053108_sts124_dutton/ksc_053108_sts124_dutton~orig.mp4",
+   "page_url": "https://images.nasa.gov/details/ksc_053108_sts124_dutton",
+   "creator": "NASA Kennedy Space Center",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA / Kennedy Space Center"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable"
+   ],
+   "language": "en",
+   "sha256": "933e5ff89619b65ad1591549f02879eb17f1f0db062d8b313ead2bfe1c6f9626",
+   "bytes": 20762155,
+   "duration_s": 145.437,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 800,
+    "height": 450,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "smpte170m",
+    "color_primaries": "smpte170m",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The original file of the item (2008, below 720p). Identifiable people.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/conversation/nasa_ksc_beutel_interviews_dutton_450p.vtt",
+     "url": "https://images-assets.nasa.gov/video/ksc_053108_sts124_dutton/ksc_053108_sts124_dutton.vtt",
+     "kind": "captions (WebVTT, by NASA)",
+     "bytes": 3670,
+     "sha256": "d370382a8b24a1b3093e936eb2b23908d4680dea59d64bea503cd4ab8807d343"
+    }
+   ],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 1,
+     "total_s": 2.45,
+     "longest": {
+      "start_s": 142.99,
+      "duration_s": 2.45
+     },
+     "first_five": [
+      {
+       "start_s": 142.99,
+       "duration_s": 2.45
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "category": "conversation",
+   "path": "test_media/golden/conversation/nasa_podcast_small_steps_186_supercomputing.mp3",
+   "title": "Small Steps, Giant Leaps, episode 186: Supercomputing (10 November 2026)",
+   "good_for": "Podcast-style conversation between a host and a guest, about 17 minutes, audio only: speaker turns, podcast cleanup, long transcription.",
+   "source": "NASA podcast feed (https://www.nasa.gov/feeds/podcasts/small-steps-giant-leaps)",
+   "url": "https://traffic.megaphone.fm/NATIONALAERONAUTICSANDSPACEADMINISTRATION1474801934.mp3",
+   "page_url": "https://www.nasa.gov/podcasts/small-steps-giant-leaps/episode-186-supercomputing/",
+   "creator": "NASA APPEL Knowledge Services",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA (Small Steps, Giant Leaps podcast)"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable",
+    "may-contain-licensed-music"
+   ],
+   "language": "en",
+   "sha256": "bca36a7f968e0de55f075c5153d2cfe6e031d35a7ed23ba4ab65a7f633fa200c",
+   "bytes": 25004779,
+   "duration_s": 1031.34,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Audio is served by the podcast host megaphone.fm named in NASA's feed. The episode page carries a transcript (not downloaded). Any intro or outro music may be third-party material licensed to NASA. Not listened to.",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 0,
+     "total_s": 0,
+     "longest": null,
+     "first_five": []
+    }
+   }
+  },
+  {
+   "id": "H1",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/librivox_premchand_do_sakhiyan_01_hindi.mp3",
+   "title": "Do Sakhiyan by Premchand, part 1 (LibriVox recording, 2025)",
+   "good_for": "Clear Hindi prose, one reader, about 6 minutes: Hindi transcription, Devanagari captions, silence removal.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/dosakhiyan_2512_librivox/dosakhiyan_01_premchand_128kb.mp3",
+   "page_url": "https://archive.org/details/dosakhiyan_2512_librivox",
+   "creator": "Text: Premchand (1880-1936). Read in Hindi by Sonali Ekka for LibriVox.",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording, read by Sonali Ekka."
+   },
+   "restrictions": [],
+   "language": "hi",
+   "sha256": "a764fe87a6810db2be16de3b97739c2e30072043ea0f1dd3c9a617a4f9762533",
+   "bytes": 5638358,
+   "duration_s": 352.071,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": []
+  },
+  {
+   "id": "H2",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/librivox_panchatantra_07_hindi.mp3",
+   "title": "Panchatantra (Hindi translation by Jwala Prasad Mishra), section 07 (LibriVox recording, 2026)",
+   "good_for": "A short Hindi story (2 minutes) by a different reader: a quick Hindi smoke test.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/panchatantra_2604_librivox/panchatantra_07_sharma_128kb.mp3",
+   "page_url": "https://archive.org/details/panchatantra_2604_librivox",
+   "creator": "Text: Vishnu Sharma, translated by Jwala Prasad Mishra. Read in Hindi by LibriVox volunteers.",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording."
+   },
+   "restrictions": [],
+   "language": "hi",
+   "sha256": "b8f31c4a2a82a98d53f7185ecc9800e3750f45fed3512e8549caa07274574c22",
+   "bytes": 2149267,
+   "duration_s": 133.986,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": []
+  },
+  {
+   "id": "U1",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/librivox_ghalib_dard_se_urdu.mp3",
+   "title": "Selected Ghazals of Ghalib: \"Dardsay\" (LibriVox recording, 2008)",
+   "good_for": "Urdu speech, one reader, 2.5 minutes of classical poetry: Urdu transcription and right-to-left captions on hard vocabulary.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/ghazals_ghalib_0809_librivox/dardsay_ghalib.mp3",
+   "page_url": "https://archive.org/details/ghazals_ghalib_0809_librivox",
+   "creator": "Text: Mirza Ghalib (1797-1869). Read by Ahkam for LibriVox.",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording, read by Ahkam."
+   },
+   "restrictions": [],
+   "language": "ur",
+   "sha256": "cb3e41fc75f7862876b28f9cf63d03da46e97188d31f36e3c7f06534f5bbd3ac",
+   "bytes": 2441422,
+   "duration_s": 152.55,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Poetry, so word error rates will be worse than on everyday Urdu.",
+   "sidecars": []
+  },
+  {
+   "id": "U2",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/librivox_ghalib_muddat_hui_hai_urdu.mp3",
+   "title": "Selected Ghazals of Ghalib: \"Mudathuihey\" (LibriVox recording, 2008)",
+   "good_for": "A second Urdu poetry reading (2.5 minutes) by the same reader, for a repeatable pair.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/ghazals_ghalib_0809_librivox/mudathuihey_ghalib.mp3",
+   "page_url": "https://archive.org/details/ghazals_ghalib_0809_librivox",
+   "creator": "Text: Mirza Ghalib (1797-1869). Read by Ahkam for LibriVox.",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording, read by Ahkam."
+   },
+   "restrictions": [],
+   "language": "ur",
+   "sha256": "9b24f3ca156ce1a5e3eb829cb9ae8ddddb52db9159c4e581849124f7e90749d5",
+   "bytes": 2408622,
+   "duration_s": 150.484,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": []
+  },
+  {
+   "id": "U3",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/ia_maqsood_hasni_sawal_ka_jawab_urdu.mp3",
+   "title": "Sawal Ka Jawab (a poetic Urdu story), October 2017",
+   "good_for": "A modern Urdu story in verse, read by its author, about 5 minutes: Urdu transcription and caption tests on a different voice and microphone.",
+   "source": "Internet Archive (uploaded by the author)",
+   "url": "https://archive.org/download/SawalKaJawab/sawal%20ka%20jawab.mp3",
+   "page_url": "https://archive.org/details/SawalKaJawab",
+   "creator": "Maqsood Hasni (author and voice; the uploader account is the author's)",
+   "licence": {
+    "name": "CC BY-ND 3.0",
+    "url": "http://creativecommons.org/licenses/by-nd/3.0/",
+    "family": "cc-by-nd"
+   },
+   "attribution": {
+    "required": true,
+    "text": "\"Sawal Ka Jawab\" by Maqsood Hasni, CC BY-ND 3.0, https://archive.org/details/SawalKaJawab"
+   },
+   "restrictions": [
+    "no-derivatives"
+   ],
+   "language": "ur",
+   "sha256": "ca84e320afe965a49371254df08592b33fb960cc7c53ca5a57a5b7745792c536",
+   "bytes": 11487269,
+   "duration_s": 287.178,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "No-derivatives licence: fine as a private test input, but an edited version must not be published or shared.",
+   "sidecars": []
+  },
+  {
+   "id": "U4",
+   "category": "urdu_hindi",
+   "path": "test_media/golden/urdu_hindi/ia_maqsood_hasni_taleem_aur_roti_urdu.mp3",
+   "title": "Taleem Aur Roti (a mini Urdu story), November 2017",
+   "good_for": "Modern Urdu prose, a short story read by its author, about 5 minutes: the Urdu file closest to everyday speech; Urdu transcription and captions.",
+   "source": "Internet Archive (uploaded by the author)",
+   "url": "https://archive.org/download/TaleemAurRotionlineAudioConverter.com/taleem%20aur%20roti%20%28online-audio-converter.com%29.mp3",
+   "page_url": "https://archive.org/details/TaleemAurRotionlineAudioConverter.com",
+   "creator": "Maqsood Hasni (author and voice; the uploader account is the author's)",
+   "licence": {
+    "name": "CC BY-ND 3.0",
+    "url": "http://creativecommons.org/licenses/by-nd/3.0/",
+    "family": "cc-by-nd"
+   },
+   "attribution": {
+    "required": true,
+    "text": "\"Taleem Aur Roti\" by Maqsood Hasni, CC BY-ND 3.0, https://archive.org/details/TaleemAurRotionlineAudioConverter.com"
+   },
+   "restrictions": [
+    "no-derivatives"
+   ],
+   "language": "ur",
+   "sha256": "26cad27dcdf80b3c48b2225f84e56f5e4dfd199f4a0763a54fdeeb40a18cfc30",
+   "bytes": 4714097,
+   "duration_s": 294.631,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "No-derivatives licence: fine as a private test input, but an edited version must not be published or shared.",
+   "sidecars": []
+  },
+  {
+   "id": "Q1",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_al_fatiha_murattal_aaqib_azeez_cc0.mp3",
+   "title": "Chapter 1, Al-Fatiha (Murattal) - Recitation of the Holy Qur'an",
+   "good_for": "QURAN RECITATION, murattal (measured) style, 59 s: recognising and protecting recitation, verse captions for Al-Fatiha, muting any bed under recitation.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Chapter_1%2C_Al-Fatiha_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chapter_1,_Al-Fatiha_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi), reciter and uploader; own work",
+   "licence": {
+    "name": "CC0 1.0 (public domain dedication)",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "family": "cc0"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Recitation by Aaqib Azeez (Atcovi), Wikimedia Commons."
+   },
+   "restrictions": [
+    "quran-recitation"
+   ],
+   "language": "ar (Quran recitation, Hafs an Asim)",
+   "sha256": "46fe21a5118957d52ac76f5a6a7fdd7e75d52e4a569619ae3e174a23ce5c82bc",
+   "bytes": 2351078,
+   "duration_s": 58.776,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Recited and released by the reciter himself. Treat as recitation: never under music, never cut mid-verse.",
+   "sidecars": []
+  },
+  {
+   "id": "Q2",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_al_fatiha_mujawwad_aaqib_azeez.mp3",
+   "title": "Chapter 1, Al-Fatiha (Mujawwad) - Recitation of the Holy Qur'an",
+   "good_for": "QURAN RECITATION, mujawwad (melodic) style of the same surah, 77 s: the pair with Q1 checks that both styles are recognised as recitation.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Chapter_1%2C_Al-Fatiha_%28Mujawwad%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chapter_1,_Al-Fatiha_(Mujawwad)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi), reciter and uploader; own work",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Recitation by Aaqib Azeez (Atcovi), CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike",
+    "quran-recitation"
+   ],
+   "language": "ar (Quran recitation, Hafs an Asim)",
+   "sha256": "a819a37b86473f01d8f8ed477035bd737bde8530e6efc9486fe9448084bf0bdf",
+   "bytes": 1386546,
+   "duration_s": 76.922,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike: a published work that includes it must credit the reciter and carry the same licence. Treat as recitation.",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 1,
+     "total_s": 2.18,
+     "longest": {
+      "start_s": 74.75,
+      "duration_s": 2.18
+     },
+     "first_five": [
+      {
+       "start_s": 74.75,
+       "duration_s": 2.18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q3",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_al_zalzalah_murattal_aaqib_azeez.mp3",
+   "title": "Chapter 99, Al-Zalzalah (Murattal) - Recitation of the Holy Qur'an",
+   "good_for": "QURAN RECITATION of a short complete surah (8 verses), 72 s: verse identification and synchronised verse captions.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Chapter_99%2C_Al-Zalzalah_%28Murattal%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chapter_99,_Al-Zalzalah_(Murattal)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi), reciter and uploader; own work",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Recitation by Aaqib Azeez (Atcovi), CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike",
+    "quran-recitation"
+   ],
+   "language": "ar (Quran recitation, Hafs an Asim)",
+   "sha256": "ce6e1204509fe369982c93d0ef45d4a85816cd642f41ca15e6fdd648a7c1ed06",
+   "bytes": 2870392,
+   "duration_s": 71.758,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike. Treat as recitation.",
+   "sidecars": []
+  },
+  {
+   "id": "Q4",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_al_qamar_mujawwad_aaqib_azeez.mp3",
+   "title": "Chapter 54, Al-Qamar (Mujawwad) - Recitation of the Holy Qur'an",
+   "good_for": "QURAN RECITATION, a long one (15 minutes, 55 verses): silence removal and automatic cuts must leave it whole; long verse-caption alignment. The measurement found no stretch quieter than -45 dB for 2 s.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Chapter_54%2C_Al-Qamar_%28Mujawwad%29_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Chapter_54,_Al-Qamar_(Mujawwad)_-_Recitation_of_the_Holy_Qur%27an.mp3",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi), reciter and uploader; own work",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Recitation by Aaqib Azeez (Atcovi), CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike",
+    "quran-recitation"
+   ],
+   "language": "ar (Quran recitation, Hafs an Asim)",
+   "sha256": "955cf7dc406213d4b825fea22bc5bd565e143ce35cb73649a3180708eadd631e",
+   "bytes": 15992097,
+   "duration_s": 910.184,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike. Treat as recitation.",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 0,
+     "total_s": 0,
+     "longest": null,
+     "first_five": []
+    }
+   }
+  },
+  {
+   "id": "Q5",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_surah_yusuf_1-22_live_recitation_720p.webm",
+   "title": "Live recitation of Surah Yusuf, verses 1 - 22 in Hafs an Asim (West End Islamic Center, Richmond, Virginia), 5 July 2025",
+   "good_for": "QURAN RECITATION ON VIDEO, 14.5 minutes, live in a mosque: the Islamic golden project's main clip (protect recitation, verse captions synchronised with picture, no automatic cuts).",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Live_recitation_of_Surah_Yusuf%2C_verses_1_-_22_in_Hafs_an_Asim.webm/Live_recitation_of_Surah_Yusuf%2C_verses_1_-_22_in_Hafs_an_Asim.webm.720p.vp9.webm",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Live_recitation_of_Surah_Yusuf,_verses_1_-_22_in_Hafs_an_Asim.webm",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi), reciter and uploader; own work",
+   "licence": {
+    "name": "CC0 1.0 (public domain dedication)",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "family": "cc0"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Recitation by Aaqib Azeez (Atcovi), Wikimedia Commons."
+   },
+   "restrictions": [
+    "people-may-be-recognisable",
+    "quran-recitation"
+   ],
+   "language": "ar (Quran recitation, Hafs an Asim)",
+   "sha256": "53da88d3d258254eb8ca33d91869b5dcca9ef32fa92b6c32599bb2a672a62e41",
+   "bytes": 105400552,
+   "duration_s": 869.781,
+   "container": "matroska,webm",
+   "video": {
+    "codec": "vp9",
+    "profile": "Profile 0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "This is Wikimedia's 720p VP9 rendition of the file; the original upload is 1080p and 248 MB. Shows the reciter (who published it) and possibly other people in the mosque.",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 1,
+     "total_s": 2.18,
+     "longest": {
+      "start_s": 312.61,
+      "duration_s": 2.18
+     },
+     "first_five": [
+      {
+       "start_s": 312.61,
+       "duration_s": 2.18
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "Q6",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_adhan_aaqib_azeez.mp3",
+   "title": "The Adhan - Muslim Call to Prayer - Aaqib Azeez",
+   "good_for": "ADHAN, voice only, 87 s: Islamic vocal audio that is neither speech nor recitation nor music; checks that it is not treated as a music bed.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+   "page_url": "https://commons.wikimedia.org/wiki/File:The_Adhan_-_Muslim_Call_to_Prayer_-_Aaqib_Azeez.mp3",
+   "creator": "Aaqib Azeez (Wikimedia Commons user Atcovi); own work",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Adhan by Aaqib Azeez (Atcovi), CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike"
+   ],
+   "language": "ar (adhan)",
+   "sha256": "0faa59e2028bbb2f60a670b53ec89ffcf628f3c195b43fb41d9bdbc99000c1b3",
+   "bytes": 1448294,
+   "duration_s": 86.513,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Not a nasheed and not a background bed. Share-alike.",
+   "sidecars": []
+  },
+  {
+   "id": "Q7",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/commons_adhan_in_shalqar_mosque_720p.webm",
+   "title": "Adhan in Shalqar mosque (Matey Qoqanuly mosque, Shalkar, Kazakhstan), 27 December 2014",
+   "good_for": "Video of the adhan at a mosque in Kazakhstan (as its page describes it), 2.5 minutes, 720p WebM (VP8 / Vorbis): mosque footage with live sound, WebM import.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Adhan_in_Shalqar_mosque.webm",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Adhan_in_Shalqar_mosque.webm",
+   "creator": "Esetok (Wikimedia Commons user); own work",
+   "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Video by Esetok, CC BY-SA 4.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike",
+    "people-may-be-recognisable"
+   ],
+   "language": "ar (adhan)",
+   "sha256": "0e711594149d8b5aef3bfa759b6861fffddb201053febae4d6f20df110f5421c",
+   "bytes": 31501823,
+   "duration_s": 155.349,
+   "container": "matroska,webm",
+   "video": {
+    "codec": "vp8",
+    "profile": "0",
+    "width": 1280,
+    "height": 720,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30000/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike. Not watched: people in the mosque may be recognisable.",
+   "sidecars": [],
+   "measured": {
+    "frame_timing": {
+     "frames": 4651,
+     "distinct_gaps": 2,
+     "shortest_gap_ms": 33.0,
+     "longest_gap_ms": 34.0,
+     "most_common_gaps_ms": [
+      [
+       33.0,
+       3130
+      ],
+      [
+       34.0,
+       1520
+      ]
+     ],
+     "variable_frame_rate": false
+    }
+   }
+  },
+  {
+   "id": "Q8",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/librivox_pickthall_koran_001_the_opening_english.mp3",
+   "title": "The Meaning of the Glorious Koran (Pickthall), Surah 001: The Opening (LibriVox recording, 2008)",
+   "good_for": "English TRANSLATION of Al-Fatiha read aloud (57 s). It is NOT recitation: it pairs with Q1 and Q2 to check that recitation is protected while a spoken translation is treated as speech, and for translation captions.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/meaning_glorious_koran_0810_librivox/koran_01_pickthall.mp3",
+   "page_url": "https://archive.org/details/meaning_glorious_koran_0810_librivox",
+   "creator": "Translation: Mohammed Marmaduke Pickthall (1875-1936). Read in English by LibriVox volunteers (the reader is named on the LibriVox catalogue page, which was not opened).",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording."
+   },
+   "restrictions": [],
+   "language": "en",
+   "sha256": "e6246413711d36bd466160b4e68a90909e3356d31aa27663168420e68e2abdd3",
+   "bytes": 919854,
+   "duration_s": 57.41,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Pickthall's English, not the Kanzul Iman translation the app shows.",
+   "sidecars": []
+  },
+  {
+   "id": "Q9",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/librivox_pickthall_koran_054_the_moon_english.mp3",
+   "title": "The Meaning of the Glorious Koran (Pickthall), Surah 054: The Moon (LibriVox recording, 2008)",
+   "good_for": "English TRANSLATION of Surah Al-Qamar read aloud (about 5 minutes). NOT recitation: the pair of Q4 (the Arabic recitation of the same surah).",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/meaning_glorious_koran_0810_librivox/koran_54_pickthall.mp3",
+   "page_url": "https://archive.org/details/meaning_glorious_koran_0810_librivox",
+   "creator": "Translation: Mohammed Marmaduke Pickthall (1875-1936). Read in English by LibriVox volunteers (the reader is named on the LibriVox catalogue page, which was not opened).",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording."
+   },
+   "restrictions": [],
+   "language": "en",
+   "sha256": "cef78d4665e541283f0b14ab2dce0a460b26a064c8c018fbe05146ed7c0b3770",
+   "bytes": 4661550,
+   "duration_s": 291.232,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Pickthall's English, not Kanzul Iman.",
+   "sidecars": []
+  },
+  {
+   "id": "Q10",
+   "category": "quran_islamic",
+   "path": "test_media/golden/quran_islamic/librivox_almawardi_adab_al_din_07_arabic.mp3",
+   "title": "Kitab Adab al-Dunya w'al-Din by al-Mawardi, section 07: chapter three, Adab al-Din, part 3 (LibriVox recording, 2011)",
+   "good_for": "Arabic religious prose read aloud (about 6 minutes), a classical Islamic ethics text: the nearest clearly licensed thing to an Islamic lecture; Arabic speech that is not recitation.",
+   "source": "LibriVox (hosted by the Internet Archive)",
+   "url": "https://archive.org/download/kitab_adab_dunya_1107_librivox/adabaldunyawaldin_07_almawardi.mp3",
+   "page_url": "https://archive.org/details/kitab_adab_dunya_1107_librivox",
+   "creator": "Text: Abu al-Hasan al-Mawardi (d. 1058). Read in Arabic by Youssef Safiljil for LibriVox.",
+   "licence": {
+    "name": "Public domain (LibriVox recording)",
+    "url": "https://librivox.org/pages/public-domain/",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: LibriVox recording, read by Youssef Safiljil."
+   },
+   "restrictions": [],
+   "language": "ar",
+   "sha256": "a2912c98708a4807a3dd661db9d7a967c3ed4cfdb04fab3181d2405cb860b08c",
+   "bytes": 5945518,
+   "duration_s": 371.513,
+   "container": "mp3",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "mp3",
+    "sample_rate": 44100,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "NOT a Bayan: a book reading in Arabic, no audience, no Urdu. Whether it quotes Quran verses was not checked by listening.",
+   "sidecars": []
+  },
+  {
+   "id": "B1",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_4312_mosque_during_the_night_1080p.mp4",
+   "title": "Mosque during the night",
+   "good_for": "Mosque b-roll at night, 8 s, 1080p 30 fps: Islamic b-roll under narration, low-light footage.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/4312/4312-1080.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/mosque-during-the-night-4312/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "faad6dd1c2350288c8d77e996c05845219329669635b130369260c7703373e90",
+   "bytes": 23322271,
+   "duration_s": 7.8,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B2",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_4311_ancient_mosque_1080p.mp4",
+   "title": "Ancient mosque",
+   "good_for": "Islamic architecture b-roll in daylight, 10 s, 1080p 30 fps.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/4311/4311-1080.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/ancient-mosque-4311/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "6bd1f9deab942e506b9f5cb2491d9ae96462fe014aa6161de711be214b506aa4",
+   "bytes": 30601453,
+   "duration_s": 10.267,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B3",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_2213_waterfall_in_forest_4k.mp4",
+   "title": "Waterfall in forest",
+   "good_for": "Nature b-roll, 15 s, 3840x2160 at 23.976 fps: a second, small 4K clip for proxies and scaling.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/2213/2213-2160.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/waterfall-in-forest-2213/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "ae0b6d5ae2d87d11d346d775f29596c4f55d984851d2cc9cc6ff5b9ba1c8d569",
+   "bytes": 71851631,
+   "duration_s": 15.015,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 3840,
+    "height": 2160,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B4",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_4000_busy_street_in_the_city_1080p.mp4",
+   "title": "Busy street in the city",
+   "good_for": "City b-roll, a busy street with a crosswalk (as the page describes it), 13 s, 1080p 30 fps.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/4000/4000-1080.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/busy-street-in-the-city-4000/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file",
+    "people-may-be-recognisable"
+   ],
+   "language": "none",
+   "sha256": "559aa19e42b88c1184840109d4b50544e1996a057e01cee50757465aed93026d",
+   "bytes": 41925450,
+   "duration_s": 13.367,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Not watched: people in the street may be recognisable. Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B5",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_1781_typing_on_a_laptop_1080p.mp4",
+   "title": "Typing on a laptop, close up",
+   "good_for": "Hands at work (typing), 12 s, 1080p 24 fps: cutaway b-roll, 24 fps in a 30 fps timeline.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/1781/1781-1080.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/typing-on-a-laptop-close-up-1781/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "8457dadb3b68bcc8408aa506cdfa7a03043b6c41304f3a29ff9b51259f7c3133",
+   "bytes": 40259484,
+   "duration_s": 12.012,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B6",
+   "category": "broll",
+   "path": "test_media/golden/broll/mixkit_3819_book_being_leafed_through_720p.mp4",
+   "title": "Book being leafed through, seen in detail",
+   "good_for": "Books b-roll (pages turning, macro), 17 s, the 720p download: mixed resolutions on one timeline.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/3819/3819-720.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/book-being-leafed-through-seen-in-detail-3819/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "a8396be908931cf83355d1f3eaf6de2e913d719e57ba658f51caacf36cbe5d5c",
+   "bytes": 5556859,
+   "duration_s": 17.351,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1280,
+    "height": 720,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The 1080p version (64 MB) was left out to save space. Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B7",
+   "category": "broll",
+   "path": "test_media/golden/broll/coverr_mosque_in_turkey_1080p.mp4",
+   "title": "Mosque in Turkey",
+   "good_for": "Slow-motion shot of people walking near a mosque, 31 s, 25 fps: mosque b-roll with people, a PAL frame rate.",
+   "source": "Coverr",
+   "url": "https://cdn.coverr.co/videos/coverr-mosque-in-turkey-6839/1080p.mp4?download=true",
+   "page_url": "https://coverr.co/videos/mosque-in-turkey-fu6cylcfk6",
+   "creator": "Not named on the page (distributed by Coverr)",
+   "licence": {
+    "name": "Coverr licence (not an open licence; no redistribution of the raw file)",
+    "url": "https://coverr.co/license",
+    "family": "coverr"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Coverr."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file",
+    "not-for-ai-model-training-or-evaluation",
+    "people-may-be-recognisable"
+   ],
+   "language": "none",
+   "sha256": "0037840abe8cd45a33c8f36b260623c4817feb35236629f10286e9b5d0d38ae8",
+   "bytes": 17385692,
+   "duration_s": 30.6,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "r_frame_rate": "25/1",
+    "avg_frame_rate": "25/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Uploaded to Coverr in 2019 (before its AI-generated section). People in the shot may be recognisable. Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B8",
+   "category": "broll",
+   "path": "test_media/golden/broll/coverr_mosque_in_london_1080p.mp4",
+   "title": "Mosque in London",
+   "good_for": "Still shot of a mosque in a city, 20 s, 24 fps: a locked-off architecture shot for titles and slow zooms.",
+   "source": "Coverr",
+   "url": "https://cdn.coverr.co/videos/coverr-mosque-in-london-6894/1080p.mp4?download=true",
+   "page_url": "https://coverr.co/videos/mosque-in-london-1bj9tnypae",
+   "creator": "Not named on the page (distributed by Coverr)",
+   "licence": {
+    "name": "Coverr licence (not an open licence; no redistribution of the raw file)",
+    "url": "https://coverr.co/license",
+    "family": "coverr"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Coverr."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file",
+    "not-for-ai-model-training-or-evaluation"
+   ],
+   "language": "none",
+   "sha256": "7d5ba798dd2c883698e1797874f77ebb78ef4d68de18cc5aaa2ec0ad68dffc5e",
+   "bytes": 11317567,
+   "duration_s": 20.0,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Uploaded to Coverr in 2019. Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "B9",
+   "category": "broll",
+   "path": "test_media/golden/broll/commons_hajj_tawaf_2007_352p.ogv",
+   "title": "Hajj: tawaf around the Kaaba, Mecca, 2007",
+   "good_for": "Islamic b-roll: pilgrims circling the Kaaba, 20 s, 640x352 Ogg Theora: a low-resolution old clip to upscale, a second Theora file.",
+   "source": "Wikimedia Commons (transferred from Malayalam Wikipedia)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Hajj.ogv",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Hajj.ogv",
+   "creator": "Bluemangoa2z (as credited on the Commons page)",
+   "licence": {
+    "name": "CC BY-SA 2.5",
+    "url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Video by Bluemangoa2z, CC BY-SA 2.5, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike"
+   ],
+   "language": "none (crowd sound)",
+   "sha256": "3c4d8bd93f36637621e1d17e0bfd1c53de6167fb6ae3b9c2779ef4849bc26311",
+   "bytes": 6799053,
+   "duration_s": 20.14,
+   "container": "ogg",
+   "video": {
+    "codec": "theora",
+    "profile": null,
+    "width": 640,
+    "height": 352,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt470bg",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike. Low resolution (2007 footage). Moved from Malayalam Wikipedia to Commons by a bot in 2010; the description also credits the camera to a name in Malayalam script, and the older history was not traced.",
+   "sidecars": []
+  },
+  {
+   "id": "V1",
+   "category": "vertical",
+   "path": "test_media/golden/vertical/nasa_artemis2_avatar_vertical_608x1080.mp4",
+   "title": "Artemis II Science - AVATAR Vertical Video",
+   "good_for": "Finished vertical 9:16 clip with speech (76 s) and NASA's SRT: Shorts import, vertical captions, safe areas.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video~large.mp4",
+   "page_url": "https://images.nasa.gov/details/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video",
+   "creator": "NASA Headquarters",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "may-contain-licensed-music"
+   ],
+   "language": "en",
+   "sha256": "0e2df0ee56dbafb0859f6800d1cf01d6848389057c81414c33e3cdb8b3aa5f94",
+   "bytes": 48827564,
+   "duration_s": 75.767,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 608,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "vertical"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "608x1080, the size NASA published (the original file has the same frame size). May contain music.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/vertical/nasa_artemis2_avatar_vertical_608x1080.srt",
+     "url": "https://images-assets.nasa.gov/video/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video/Artemis%20II%20Science%20-%20AVATAR%20Vertical%20Video.srt",
+     "kind": "captions (SRT, by NASA)",
+     "bytes": 1693,
+     "sha256": "ded8be7a189e21058519be186d383c64f08ce7c0a48ed08232f54f3e3fa66217"
+    }
+   ]
+  },
+  {
+   "id": "V2",
+   "category": "vertical",
+   "path": "test_media/golden/vertical/nasa_eus_dome_progress_vertical_608x1080.mp4",
+   "title": "EUS STA FWD Dome Progress - Vertical",
+   "good_for": "Vertical 9:16 b-roll of rocket hardware being built (55 s) with a music track: Shorts b-roll, vertical reframing checks, a silent 15-second start.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/SLS-5321_MSFC_EUS%20STA%20FWD%20Dome%20Progress%20Vertical%20VOTY%202025%20Entry/SLS-5321_MSFC_EUS%20STA%20FWD%20Dome%20Progress%20Vertical%20VOTY%202025%20Entry~large.mp4",
+   "page_url": "https://images.nasa.gov/details/SLS-5321_MSFC_EUS%20STA%20FWD%20Dome%20Progress%20Vertical%20VOTY%202025%20Entry",
+   "creator": "NASA / Sam Lott and Brandon Hancock (Marshall Space Flight Center)",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA / Sam Lott and Brandon Hancock"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "may-contain-licensed-music"
+   ],
+   "language": "none (music only)",
+   "sha256": "45827cd393e8af410369cd9a0d3f7ee3e63082235653f6fc5d647afee37a9cde",
+   "bytes": 35689189,
+   "duration_s": 54.767,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 608,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "vertical"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The ~large rendition (608x1080). NASA's caption file for it says only \"{music}\", so the sound is music (possibly licensed to NASA by a third party); it starts after 15 s of silence. The original is 2160x3840 and 219 MB, a ready 4K vertical if one is wanted later.",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 1,
+     "total_s": 15.04,
+     "longest": {
+      "start_s": 0.0,
+      "duration_s": 15.04
+     },
+     "first_five": [
+      {
+       "start_s": 0.0,
+       "duration_s": 15.04
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "V3",
+   "category": "vertical",
+   "path": "test_media/golden/vertical/mixkit_1164_waves_in_the_water_1080x1920.mp4",
+   "title": "Waves in the water (vertical)",
+   "good_for": "Vertical 9:16 background, listed as 1080x1920, 21 s, 24 fps: Shorts backgrounds, text over footage.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/1164/1164-1080.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/waves-in-the-water-1164/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "e29282ba841801104cdb363370e789ad6432b36cca8861f30981da3c605138e9",
+   "bytes": 71891081,
+   "duration_s": 20.562,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1080,
+    "height": 1920,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "vertical"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "V4",
+   "category": "vertical",
+   "path": "test_media/golden/vertical/mixkit_1170_sun_over_palm_trees_vertical_720p.mp4",
+   "title": "Sun setting or rising over palm trees (vertical)",
+   "good_for": "Vertical 9:16 nature clip, 34 s, the smaller (720p-class) download: upscaling a vertical clip to 1080x1920.",
+   "source": "Mixkit",
+   "url": "https://assets.mixkit.co/videos/1170/1170-720.mp4",
+   "page_url": "https://mixkit.co/free-stock-video/sun-setting-or-rising-over-palm-trees-1170/",
+   "creator": "Not named on the page (distributed by Mixkit / Envato)",
+   "licence": {
+    "name": "Mixkit Stock Video Free License (not an open licence; no redistribution as stock)",
+    "url": "https://mixkit.co/license/#videoFree",
+    "family": "mixkit-free"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video from Mixkit."
+   },
+   "restrictions": [
+    "no-redistribution-of-the-raw-file"
+   ],
+   "language": "none",
+   "sha256": "60f2d7c5285056a4a2dfc908173b172217c1804188f55af708d53df30c4e9715",
+   "bytes": 10547980,
+   "duration_s": 34.326,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 720,
+    "height": 1280,
+    "fps": 23.976,
+    "r_frame_rate": "24000/1001",
+    "avg_frame_rate": "24000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "vertical"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The 1080x1920 version is 104 MB and was left out. Keep out of any public repository or asset pack.",
+   "sidecars": []
+  },
+  {
+   "id": "S1",
+   "category": "screen_recording",
+   "path": "test_media/golden/screen_recording/commons_how_to_make_a_wikilink_1440p.webm",
+   "title": "How to make a wikilink (tutorial on linking text)",
+   "good_for": "Screen recording of a web interface, 84 s, 2560x1440 at 60 fps, VP9 with 4:4:4 colour and Opus sound: sharp text after scaling, zoom-ins on the screen, a frame above 1080p, an unusual pixel format (yuv444p).",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/How_to_make_a_wikilink.webm",
+   "page_url": "https://commons.wikimedia.org/wiki/File:How_to_make_a_wikilink.webm",
+   "creator": "Psypherium (Wikimedia Commons user)",
+   "licence": {
+    "name": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Screencast by Psypherium, CC BY 3.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "third-party-material-visible"
+   ],
+   "language": "not confirmed (the sound track is not silent; nobody listened)",
+   "sha256": "043c7d193fe030f10c271f60b0f9845a7f0833a4fa6f152d1c0493a8ffc364cc",
+   "bytes": 16483357,
+   "duration_s": 84.082,
+   "container": "matroska,webm",
+   "video": {
+    "codec": "vp9",
+    "profile": "Profile 1",
+    "width": 2560,
+    "height": 1440,
+    "fps": 60.0,
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv444p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "opus",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Shows the Wikipedia interface (Wikipedia marks belong to the Wikimedia Foundation).",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 5,
+     "total_s": 17.51,
+     "longest": {
+      "start_s": 78.44,
+      "duration_s": 5.64
+     },
+     "first_five": [
+      {
+       "start_s": 37.34,
+       "duration_s": 2.57
+      },
+      {
+       "start_s": 43.38,
+       "duration_s": 3.43
+      },
+      {
+       "start_s": 68.25,
+       "duration_s": 2.22
+      },
+      {
+       "start_s": 72.29,
+       "duration_s": 3.65
+      },
+      {
+       "start_s": 78.44,
+       "duration_s": 5.64
+      }
+     ]
+    },
+    "frame_timing": {
+     "frames": 5044,
+     "distinct_gaps": 2,
+     "shortest_gap_ms": 16.0,
+     "longest_gap_ms": 17.0,
+     "most_common_gaps_ms": [
+      [
+       17.0,
+       3362
+      ],
+      [
+       16.0,
+       1681
+      ]
+     ],
+     "variable_frame_rate": false
+    }
+   }
+  },
+  {
+   "id": "S2",
+   "category": "screen_recording",
+   "path": "test_media/golden/screen_recording/commons_citing_sources_tutorial_part1_600p.ogv",
+   "title": "Citing sources tutorial, part 1",
+   "good_for": "Narrated tutorial (screen and slides), 2 minutes, 800x600 Ogg Theora / Vorbis: tutorial-style edits (zoom, callouts, captions) and an old container and codec.",
+   "source": "Wikimedia Commons",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Citing_sources_tutorial%2C_part_1.ogv",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Citing_sources_tutorial,_part_1.ogv",
+   "creator": "Sage Ross (Wikimedia Foundation, Public Policy Initiative); own work",
+   "licence": {
+    "name": "CC BY-SA 3.0 (also offered under GFDL)",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "family": "cc-by-sa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Tutorial by Sage Ross, CC BY-SA 3.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "share-alike",
+    "third-party-material-visible"
+   ],
+   "language": "en",
+   "sha256": "20e2d700cc11d44a5ec81934d4f6a8afb6b1a9d491c4c0c7a9e7b085382e188b",
+   "bytes": 6042335,
+   "duration_s": 121.054,
+   "container": "ogg",
+   "video": {
+    "codec": "theora",
+    "profile": null,
+    "width": 800,
+    "height": 600,
+    "fps": 29.97,
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "0/0",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Share-alike. Shows the Wikipedia interface.",
+   "sidecars": []
+  },
+  {
+   "id": "M1",
+   "category": "music",
+   "path": "test_media/golden/music/commons_musopen_satie_gymnopedie_no1_piano.ogg",
+   "title": "Erik Satie: Gymnopedie No. 1 (Lent et douloureux), piano",
+   "good_for": "GENERIC MUSIC BED (NOT for Islamic videos): slow solo piano, 3 minutes: ducking under speech, fades, loudness normalisation.",
+   "source": "Wikimedia Commons (recording from Musopen)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+   "creator": "Composer: Erik Satie (1866-1925). Performer: Robin Alciatore, for Musopen (about 2008).",
+   "licence": {
+    "name": "Public domain (released by Musopen)",
+    "url": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Musopen asks, as a courtesy, to be credited in commercial or derived works and that the recording is not sold on its own: \"Music: Musopen (Robin Alciatore, piano)\"."
+   },
+   "restrictions": [
+    "generic-music-not-for-islamic-videos"
+   ],
+   "language": "none (instrumental)",
+   "sha256": "419e37656856224227086df32d6d481a00a738961e08fca9f6147e472beea53e",
+   "bytes": 3696351,
+   "duration_s": 183.589,
+   "container": "ogg",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Ordinary instrumental music. Under the owner's rule it must not be used in Islamic videos.",
+   "sidecars": []
+  },
+  {
+   "id": "M2",
+   "category": "music",
+   "path": "test_media/golden/music/commons_kevin_macleod_monkeys_spinning_monkeys.ogg",
+   "title": "Monkeys Spinning Monkeys",
+   "good_for": "GENERIC MUSIC BED (NOT for Islamic videos): bright, busy, loopable, 2 minutes: ducking against dense music, beat-aware cuts.",
+   "source": "Wikimedia Commons (track from incompetech.com)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Kevin_MacLeod_~_Monkeys_Spinning_Monkeys.ogg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Kevin_MacLeod_~_Monkeys_Spinning_Monkeys.ogg",
+   "creator": "Kevin MacLeod (incompetech.com)",
+   "licence": {
+    "name": "CC BY 3.0 (the Commons page also lists CC BY 4.0)",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "\"Monkeys Spinning Monkeys\" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 3.0, http://creativecommons.org/licenses/by/3.0/"
+   },
+   "restrictions": [
+    "generic-music-not-for-islamic-videos"
+   ],
+   "language": "none (instrumental)",
+   "sha256": "11af354e68a4a1eea2474ff2d277dc8b7a6bb82679ab53b755ca3ee2b83972fd",
+   "bytes": 1768708,
+   "duration_s": 125.299,
+   "container": "ogg",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Ordinary instrumental music; attribution is a licence condition if it is ever published.",
+   "sidecars": []
+  },
+  {
+   "id": "M3",
+   "category": "music",
+   "path": "test_media/golden/music/commons_goedhart_debussy_clair_de_lune_piano.ogg",
+   "title": "Claude Debussy: Clair de lune (Suite bergamasque), piano, 2011",
+   "good_for": "GENERIC MUSIC BED (NOT for Islamic videos): 5 minutes of quiet piano with a wide dynamic range: ducking and loudness on music that is itself very soft and then loud.",
+   "source": "Wikimedia Commons (recording from the performer's SoundCloud page)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_(Claude_Debussy)_Suite_bergamasque.ogg",
+   "creator": "Composer: Claude Debussy (1862-1918). Performer: Laurens Goedhart.",
+   "licence": {
+    "name": "CC BY 3.0 (performance); the composition is in the public domain",
+    "url": "https://creativecommons.org/licenses/by/3.0",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "\"Clair de lune\" (Debussy) performed by Laurens Goedhart, CC BY 3.0, via Wikimedia Commons"
+   },
+   "restrictions": [
+    "generic-music-not-for-islamic-videos"
+   ],
+   "language": "none (instrumental)",
+   "sha256": "2f7a1e833f4e2408d9d1b893131863d790ba75cd5fbcf81292dc5ed6f25918fe",
+   "bytes": 15740765,
+   "duration_s": 304.089,
+   "container": "ogg",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Ordinary instrumental music; attribution is a licence condition if it is ever published.",
+   "sidecars": []
+  },
+  {
+   "id": "D1",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/nasa_demo2_walkout_4k_5994fps.mp4",
+   "title": "SpaceX Demo-2 Walkout (handheld camera, 4K)",
+   "good_for": "DIFFICULT CASE, 4K: 3840x2160 at 59.94 fps, handheld, 2.5 minutes: proxy creation, playback on 8 GB, stabilisation, 60 to 30 fps conforming.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/KSC-20200530-MH-AJW02-0003-SpaceX_Demo-2_Walkout_Hallway_and_C7_Exit_4K/KSC-20200530-MH-AJW02-0003-SpaceX_Demo-2_Walkout_Hallway_and_C7_Exit_4K~orig.mp4",
+   "page_url": "https://images.nasa.gov/details/KSC-20200530-MH-AJW02-0003-SpaceX_Demo-2_Walkout_Hallway_and_C7_Exit_4K",
+   "creator": "NASA Kennedy Space Center",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA / Kennedy Space Center"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "people-may-be-recognisable",
+    "third-party-material-visible"
+   ],
+   "language": "none (NASA's caption file says \"[Ambient sounds]\")",
+   "sha256": "35df26d77567dd02c3fb37355a71211f9ce281275baa31ae2903a9449a100281",
+   "bytes": 201428747,
+   "duration_s": 151.918,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 3840,
+    "height": 2160,
+    "fps": 59.94,
+    "r_frame_rate": "60000/1001",
+    "avg_frame_rate": "60000/1001",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The original file of the item. Not watched: astronauts in SpaceX suits and company logos are likely in frame (third-party marks), and the people are identifiable.",
+   "sidecars": [],
+   "measured": {
+    "frame_timing": {
+     "frames": 9106,
+     "distinct_gaps": 1,
+     "shortest_gap_ms": 16.7,
+     "longest_gap_ms": 16.7,
+     "most_common_gaps_ms": [
+      [
+       16.7,
+       9105
+      ]
+     ],
+     "variable_frame_rate": false
+    }
+   }
+  },
+  {
+   "id": "D2",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/netflix_sol_levante_leaves_prores4444_12bit.mov",
+   "title": "Sol Levante (2020), working asset: cut 017, leaves layer",
+   "good_for": "DIFFICULT CASE, high bit depth: ProRes 4444, 12-bit 4:4:4 with an alpha channel, 4224x2376, 6 seconds, no audio: decoding beyond 8-bit, alpha handling, larger-than-4K frames.",
+   "source": "Netflix Open Content (Sol Levante working assets)",
+   "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/SolLevante/working_assets/Selected%20AE%20Project%20files/sollevante_comp_cut017/4kpv_01_017_leaves.mov",
+   "page_url": "https://opencontent.netflix.com/",
+   "creator": "Netflix and Production I.G",
+   "licence": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Sol Levante (2020) by Netflix and Production I.G, CC BY 4.0, https://opencontent.netflix.com/"
+   },
+   "restrictions": [],
+   "language": "none (no audio)",
+   "sha256": "96182ffd1ebf3b119c5d8c728e5f4146616cef576cb30dae476ab7b712887e09",
+   "bytes": 23531396,
+   "duration_s": 6.25,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "prores",
+    "profile": "4444",
+    "width": 4224,
+    "height": 2376,
+    "fps": 24.0,
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuva444p12le",
+    "bit_depth": 12,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Not HDR: the stream is tagged BT.709. It comes from the film's After Effects working files, so it is one layer of a shot, not a finished shot.",
+   "sidecars": []
+  },
+  {
+   "id": "D3",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/ia_maiki_incense_smoke_phone_vfr_240p.mp4",
+   "title": "vid_20210825_155704 (smoke \"dripping\" off a stick of burning incense)",
+   "good_for": "DIFFICULT CASE, variable frame rate: a phone clip, 21 s, 320x240, r_frame_rate 120/1 against an average of about 30 fps, full-range yuvj420p, mono sound: frame timing, audio sync, range handling.",
+   "source": "Internet Archive (uploaded by its maker)",
+   "url": "https://archive.org/download/vid_20210825_155704/vid_20210825_155704.mp4",
+   "page_url": "https://archive.org/details/vid_20210825_155704",
+   "creator": "maiki (the uploader account is the creator's)",
+   "licence": {
+    "name": "CC0 1.0 (public domain dedication)",
+    "url": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "family": "cc0"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: Video by maiki, CC0."
+   },
+   "restrictions": [],
+   "language": "none (room sound)",
+   "sha256": "d38e44518eae5b30dd3bc0d2aedbd3fe26d8d4a607a6d80c916b3a28e66c403d",
+   "bytes": 2179234,
+   "duration_s": 21.398,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Baseline",
+    "width": 320,
+    "height": 240,
+    "fps": 30.003,
+    "r_frame_rate": "120/1",
+    "avg_frame_rate": "57780000/1925801",
+    "variable_frame_rate": true,
+    "pix_fmt": "yuvj420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "smpte170m",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 1
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Very small frame; it is here for its timing, not its picture.",
+   "sidecars": [],
+   "measured": {
+    "frame_timing": {
+     "frames": 642,
+     "distinct_gaps": 9,
+     "shortest_gap_ms": 25.1,
+     "longest_gap_ms": 41.7,
+     "most_common_gaps_ms": [
+      [
+       33.3,
+       308
+      ],
+      [
+       33.4,
+       183
+      ],
+      [
+       33.2,
+       104
+      ],
+      [
+       33.5,
+       26
+      ],
+      [
+       33.1,
+       11
+      ]
+     ],
+     "variable_frame_rate": true
+    }
+   }
+  },
+  {
+   "id": "D4",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/commons_apollo13_houston_weve_had_a_problem_noisy.ogg",
+   "title": "Apollo 13 space-to-ground communication after the oxygen tank rupture, 14 April 1970",
+   "good_for": "DIFFICULT CASE, noisy recording: three minutes of space-to-ground radio speech from 1970: noise reduction, transcription on bad audio, loudness. Nobody listened to it during collection; the measurement found no stretch quieter than -45 dB for 2 s, which fits a constant noise floor.",
+   "source": "Wikimedia Commons (NASA recording)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Apollo13-wehaveaproblem.ogg",
+   "page_url": "https://commons.wikimedia.org/wiki/File:Apollo13-wehaveaproblem.ogg",
+   "creator": "NASA (space-to-ground recording; the Commons page names Jim Lovell as the speaker)",
+   "licence": {
+    "name": "Public domain (work of NASA, United States Government)",
+    "url": "https://commons.wikimedia.org/wiki/File:Apollo13-wehaveaproblem.ogg",
+    "family": "public-domain"
+   },
+   "attribution": {
+    "required": false,
+    "text": "Not required. Courtesy line: NASA."
+   },
+   "restrictions": [],
+   "language": "en",
+   "sha256": "fd0e3d47739d553bb0cf53fda782ddc3b410f1ae2b04323fb519a0d75a62308c",
+   "bytes": 3644189,
+   "duration_s": 178.66,
+   "container": "ogg",
+   "video": null,
+   "audio": {
+    "present": true,
+    "codec": "vorbis",
+    "sample_rate": 44100,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": [],
+   "measured": {
+    "silence": {
+     "threshold_db": -45,
+     "min_silence_s": 2.0,
+     "count": 0,
+     "total_s": 0,
+     "longest": null,
+     "first_five": []
+    }
+   }
+  },
+  {
+   "id": "D5",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/nasa_minute_2026-03-13_square_1080.mp4",
+   "title": "NASA Minute: March 13, 2026",
+   "good_for": "DIFFICULT CASE, square 1:1 frame: a finished social news clip with narration (87 s) and NASA's SRT: non-16:9 sources, reframing square to vertical and to landscape.",
+   "source": "NASA Image and Video Library",
+   "url": "https://images-assets.nasa.gov/video/NASA%20Minute%20March%2013%2C%202026/NASA%20Minute%20March%2013%2C%202026~large.mp4",
+   "page_url": "https://images.nasa.gov/details/NASA%20Minute%20March%2013%2C%202026",
+   "creator": "NASA Headquarters",
+   "licence": {
+    "name": "NASA media (generally not subject to copyright in the United States; NASA media usage guidelines apply)",
+    "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "family": "nasa"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Credit: NASA"
+   },
+   "restrictions": [
+    "acknowledge-nasa",
+    "no-implied-endorsement",
+    "may-contain-licensed-music"
+   ],
+   "language": "en",
+   "sha256": "f41a2d6311bb8027599302eeaa3a397e5de264fa5e40b48bdf0da1ca47a83b2d",
+   "bytes": 56345593,
+   "duration_s": 87.4,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1080,
+    "height": 1080,
+    "fps": 30.0,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "30/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "square"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "The ~large rendition of the item (1080x1080). May contain music.",
+   "sidecars": [
+    {
+     "path": "test_media/golden/difficult/nasa_minute_2026-03-13_square_1080.srt",
+     "url": "https://images-assets.nasa.gov/video/NASA%20Minute%20March%2013%2C%202026/NASA%20Minute%20March%2013%2C%202026.srt",
+     "kind": "captions (SRT, by NASA)",
+     "bytes": 3044,
+     "sha256": "38f817f5cd8f6d30f52b3e1ad4a494315b34cc18c98658846ff2c269a1c80ba5"
+    }
+   ]
+  },
+  {
+   "id": "D6",
+   "category": "difficult",
+   "path": "test_media/golden/difficult/netflix_sparks_av1_10bit_1080p.mp4",
+   "title": "Sparks (2017), AV1 10-bit encode, 1920x1080",
+   "good_for": "DIFFICULT CASE, 10-bit in a modern codec: AV1 Main, yuv420p10le, 1080p, 9 minutes, no audio: 10-bit decoding, AV1 software decode speed on this PC, proxy creation.",
+   "source": "Netflix Open Content (AV1 encodes)",
+   "url": "https://s3.amazonaws.com/download.opencontent.netflix.com/AV1/Sparks/Sparks-5994fps-AV1-10bit-1920x1080-2194kbps.mp4",
+   "page_url": "https://opencontent.netflix.com/",
+   "creator": "Netflix",
+   "licence": {
+    "name": "CC BY-NC-ND 4.0 according to the license.txt beside the file (the site's general statement says CC BY 4.0; the stricter one is assumed here)",
+    "url": "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "family": "cc-by-nc-nd"
+   },
+   "attribution": {
+    "required": true,
+    "text": "Sparks, copyright Netflix Inc., CC BY-NC-ND 4.0, https://opencontent.netflix.com/"
+   },
+   "restrictions": [
+    "non-commercial",
+    "no-derivatives"
+   ],
+   "language": "none (no audio)",
+   "sha256": "629f864e5f7b6d77b12e4d648394f429c9a43a1c1f6edbe6419af18010d578cb",
+   "bytes": 63046847,
+   "duration_s": 551.0,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "av1",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "r_frame_rate": "25/1",
+    "avg_frame_rate": "25/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p10le",
+    "bit_depth": 10,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": false
+   },
+   "downloaded": "2026-11-12",
+   "notes": "Not tagged as HDR (no transfer characteristics in the stream). Non-commercial, no-derivatives terms: private test input only.",
+   "sidecars": []
+  },
+  {
+   "id": "O1",
+   "category": "open_movies",
+   "path": "test_media/golden/open_movies/blender_big_buck_bunny_trailer_1080p.mov",
+   "title": "Big Buck Bunny, trailer (1080p)",
+   "good_for": "Short animated trailer with music and titles: cinematic cuts, colour work, export checks on a QuickTime container.",
+   "source": "Blender Foundation (download.blender.org)",
+   "url": "https://download.blender.org/peach/trailer/trailer_1080p.mov",
+   "page_url": "https://peach.blender.org/about/",
+   "creator": "Blender Foundation (Peach open movie project)",
+   "licence": {
+    "name": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org"
+   },
+   "restrictions": [],
+   "language": "none (music and effects)",
+   "sha256": "67a3abdfd142e6c32a1994960077a5669b59a5745adceac41de8de540736dc9f",
+   "bytes": 30874052,
+   "duration_s": 32.995,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "Main",
+    "width": 1920,
+    "height": 1080,
+    "fps": 25.0,
+    "r_frame_rate": "25/1",
+    "avg_frame_rate": "25/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": "bt709",
+    "color_primaries": "bt709",
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 6
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": []
+  },
+  {
+   "id": "O2",
+   "category": "open_movies",
+   "path": "test_media/golden/open_movies/blender_sintel_trailer_1080p.mp4",
+   "title": "Sintel, trailer (1080p)",
+   "good_for": "52-second film trailer with dialogue over music: ducking, speech over a music bed, trailer-style pacing.",
+   "source": "Blender Foundation (download.blender.org)",
+   "url": "https://download.blender.org/durian/trailer/sintel_trailer-1080p.mp4",
+   "page_url": "https://durian.blender.org/sharing/",
+   "creator": "Blender Foundation (Durian open movie project)",
+   "licence": {
+    "name": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "family": "cc-by"
+   },
+   "attribution": {
+    "required": true,
+    "text": "© copyright Blender Foundation | durian.blender.org"
+   },
+   "restrictions": [],
+   "language": "en (a few lines of dialogue over music)",
+   "sha256": "34bbd52a4b89fdf63c8ace50b268da26653a59508288100cd3c23de276db7931",
+   "bytes": 14621544,
+   "duration_s": 52.208,
+   "container": "mov,mp4,m4a,3gp,3g2,mj2",
+   "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24.0,
+    "r_frame_rate": "24/1",
+    "avg_frame_rate": "24/1",
+    "variable_frame_rate": false,
+    "pix_fmt": "yuv420p",
+    "bit_depth": 8,
+    "color_transfer": null,
+    "color_primaries": null,
+    "orientation": "landscape"
+   },
+   "audio": {
+    "present": true,
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2
+   },
+   "downloaded": "2026-11-12",
+   "notes": "",
+   "sidecars": []
+  }
+ ],
+ "download_failures": [],
+ "looked_at_and_not_taken": [
+  {
+   "what": "Tears of Steel, 720p film (12 min, live action with dialogue) and its English subtitles `TOS-en.srt`",
+   "where": "<https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov> (355 MB); subtitles in `/demo/movies/ToS/subtitles/`",
+   "licence": "CC BY 3.0, credit \"(CC) Blender Foundation | mango.blender.org\" (verified)",
+   "why": "Size. The best next addition if room is made: dialogue with ready subtitles."
+  },
+  {
+   "what": "Big Buck Bunny in 4K at 60 fps",
+   "where": "<https://download.blender.org/demo/movies/BBB/> (`bbb_sunflower_2160p_60fps_normal.mp4.zip`, 641 MB)",
+   "licence": "CC BY 3.0 (verified for the film)",
+   "why": "Size."
+  },
+  {
+   "what": "The 1080p original of Q5 (live recitation of Surah Yusuf)",
+   "where": "<https://upload.wikimedia.org/wikipedia/commons/3/39/Live_recitation_of_Surah_Yusuf%2C_verses_1_-_22_in_Hafs_an_Asim.webm> (248 MB)",
+   "licence": "CC0 1.0 (verified)",
+   "why": "Size; Wikimedia's 720p rendition was taken instead."
+  },
+  {
+   "what": "More recitations by the same reciter (Aaqib Azeez): Ya-Sin, Ar-Rahman, Al-Mulk, Al-Kahf, Al-Baqarah, Al-Ikhlas, Al-Kawthar",
+   "where": "Wikimedia Commons, files named \"Chapter N, Name (Murattal or Mujawwad) - Recitation of the Holy Qur'an.mp3\"; embedded in the English Wikipedia articles on those surahs",
+   "licence": "Al-Kawthar (Mujawwad): CC BY-SA 4.0 (verified). The others: not checked",
+   "why": "Five recitation files were enough for a first set."
+  },
+  {
+   "what": "Recitations by famous reciters: \"Ayatul Kursi by AbdurRahman Al Sudais.wav\", \"112.AlIkhlas-MisharyRashedAlafasy.ogg\"",
+   "where": "Wikimedia Commons; embedded in the Throne Verse and Al-Ikhlas articles",
+   "licence": "Not checked",
+   "why": "A licence tag on a famous reciter's recording needs proof that the rights holder released it. Their pages were not opened."
+  },
+  {
+   "what": "Eid al-Fitr Fajr azan at Malmo Mosque, 19 August 2012 (video, 4 min, 720p)",
+   "where": "Wikimedia Commons, `File:Eid al-Fitr Fajr azan at Malmö Mosque - 19 August 2012.webm` (74.75 MB)",
+   "licence": "CC BY 3.0, imported from the Islamic Center Malmo's YouTube channel with a Commons licence review (verified)",
+   "why": "One adhan video (Q7) was enough."
+  },
+  {
+   "what": "Bayan ul Quran by Dr Israr Ahmed (Urdu Quran lectures, 1998)",
+   "where": "<https://archive.org/details/bayanulquran1998> and <https://archive.org/details/Bayan-ul-Quran>",
+   "licence": "CC BY-NC-SA 3.0 as marked by an uploader account linked to quranacademy.com; the publisher's site says all rights reserved",
+   "why": "The licence could not be tied to the rights holder with certainty (section 7)."
+  },
+  {
+   "what": "Other Urdu Bayan uploads (Tariq Jameel, Zulfiqar Ahmed, Taqi Usmani, Farhat Hashmi and many more)",
+   "where": "archive.org, about 450 items",
+   "licence": "\"Public Domain Mark\" or CC labels set by third-party uploaders",
+   "why": "The uploaders are not the rights holders."
+  },
+  {
+   "what": "HDR clips: \"Butterfly (HDR)\" 2160p HEVC 10-bit HDR10 (479 MB), \"Christmas Surprise\" HDR10 (774 MB)",
+   "where": "<https://codecalamity.com/projects/benchmark-videos> (Dropbox links)",
+   "licence": "CC BY-ND 4.0, credit \"CDGriffith Photography\" (verified, via the page reader)",
+   "why": "Size."
+  },
+  {
+   "what": "Netflix HDR masters (Meridian, Sparks, Sol Levante, Cosmos Laundromat)",
+   "where": "<https://opencontent.netflix.com/>",
+   "licence": "CC BY 4.0 per the site (verified)",
+   "why": "Many gigabytes each."
+  },
+  {
+   "what": "President Kennedy's speech at Rice University, 12 September 1962 (18 min, 640x480)",
+   "where": "Wikimedia Commons, `File:President Kennedy's Speech at Rice University.ogv` (228 MB)",
+   "licence": "Public domain (verified)",
+   "why": "Size; T3 covers the long lecture."
+  },
+  {
+   "what": "Hubble Maps Jupiter in 4k Ultra HD (1 min, 3840x2160, VP8)",
+   "where": "Wikimedia Commons, `File:Hubble Maps Jupiter in 4k Ultra HD.webm` (217 MB)",
+   "licence": "Public domain, NASA (verified)",
+   "why": "Size; D1 and B3 cover 4K."
+  },
+  {
+   "what": "The 2160x3840 original of V2 (a 4K vertical clip)",
+   "where": "The same NASA library item as V2, `~orig.mp4` (219 MB)",
+   "licence": "NASA media",
+   "why": "Size."
+  },
+  {
+   "what": "NASA podcasts on video: Rocket Ranch 8 (51 min), Gravity Assist: Looking For Life in Ancient Lakes (17 min), Houston We Have a Podcast: Artemis Flight Directors",
+   "where": "<https://images.nasa.gov/> (search \"podcast\")",
+   "licence": "NASA media",
+   "why": "Size: 114 MB and 190 MB even at 640x360; the third is 607 MB at 640x360."
+  },
+  {
+   "what": "Mosque clips under Mixkit's Restricted licence: drone flying above a mosque (11922), inside a mosque in Istanbul (15694), man reading the Quran inside a mosque (34208), person reading the Quran inside a mosque (34275)",
+   "where": "<https://mixkit.co/free-stock-video/mosque/>",
+   "licence": "Mixkit Stock Video Restricted License: \"can be used in personal projects only\", 720p (verified)",
+   "why": "Free-licence clips were preferred. These would be allowed for private tests if more mosque footage is wanted."
+  },
+  {
+   "what": "Other Coverr mosque clips: Kayseri in Turkey, Mosque at night, A mosque at night, St John's Wood mosque",
+   "where": "<https://coverr.co/stock-video-footage/mosque>",
+   "licence": "Coverr licence",
+   "why": "Two were enough."
+  },
+  {
+   "what": "Narendra Modi's address of 19 March 2020 (Hindi, 29 min, audio)",
+   "where": "Wikimedia Commons, `File:Narendra Modi voice.ogg` (15.7 MB)",
+   "licence": "CC BY 3.0 (verified)",
+   "why": "A head of government's address is a poor neutral test input; the LibriVox Hindi files cover the language."
+  },
+  {
+   "what": "Urdu story \"Sundar Ban Ki Akhari Sair\" (39 min, audio)",
+   "where": "<https://archive.org/details/SundarBanKiAkhariSairBySofiaNaz>",
+   "licence": "CC0 as marked by the uploader, a magazine site",
+   "why": "It is not clear that the uploader holds the rights in the reading."
+  },
+  {
+   "what": "Urdu classroom story session \"Bi Chiria Ki Khani\" (14 min, audio, noisy)",
+   "where": "<https://archive.org/details/BiChiriaKiKhani>",
+   "licence": "CC BY-ND 4.0 as marked by the uploader",
+   "why": "Children's voices in a school recording."
+  },
+  {
+   "what": "Apollo 11 landing film with radio sound (4.5 min, 320x240) and Neil Armstrong's first words (8 s)",
+   "where": "Wikimedia Commons, `File:AP11 FINAL APPROACH.ogv`, `File:Phrase de Neil Armstrong.oga`",
+   "licence": "Public domain (verified)",
+   "why": "D4 covers the noisy radio recording."
+  },
+  {
+   "what": "Pexels and Pixabay videos",
+   "where": "<https://www.pexels.com/>, <https://pixabay.com/>",
+   "licence": "Their own licences (section 4)",
+   "why": "Both block automated clients (Cloudflare challenge, HTTP 403)."
+  },
+  {
+   "what": "CC0 music from OpenGameArt",
+   "where": "<https://opengameart.org/>",
+   "licence": "Per item",
+   "why": "Its robots.txt disallows Claude Code by name; the site was not used."
+  },
+  {
+   "what": "Public-domain music from FreePD",
+   "where": "<https://freepd.com/>",
+   "licence": "Public domain, as the site described it",
+   "why": "The front page says the site is permanently closed."
+  }
+ ]
+}

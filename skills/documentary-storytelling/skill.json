@@ -1,0 +1,12 @@
+{
+ "id": "documentary-storytelling",
+ "name": "Documentary storytelling",
+ "description": "Shapes narration and footage into a story: hook, context, turning points and resolution as chapters, titles at act changes, lower thirds for people, music under the narration.",
+ "goals": ["documentary", "polish"],
+ "languages": ["en", "ur", "hi"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["marker.add", "graphic.add", "track.state", "transition.add"],
+ "use_when": "A documentary, explainer or story video: narration (voice-over) over footage or photos, often with interviews.",
+ "author": "Cutroom Local (first-party)"
+}

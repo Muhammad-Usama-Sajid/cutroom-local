@@ -1,0 +1,32 @@
+{
+ "id": "publishing",
+ "title": "Publishing",
+ "about": "Packages for YouTube, Instagram, TikTok and Facebook: the export, the title, the description with chapters and credits, then the upload with the owner's own account.",
+ "cost": "fast",
+ "commands": {
+  "publish.prepare": {
+   "when": "A finished edit should become a publish package (video, title, description, tags, thumbnail).",
+   "not_when": "The edit is not finished or publish.check would fail (fix it first).",
+   "cost": "slow",
+   "pairs_with": ["chapters.text", "asset.credits", "publish.check"]
+  },
+  "publish.check": {
+   "when": "Before the owner publishes a package: list what needs fixing (loudness, caption spelling, safe zones, black frames, licences, the platform's limits).",
+   "not_when": "No package yet (publish.prepare first).",
+   "where": "Last, after the export settings and the description; fix every finding before the upload.",
+   "pairs_with": ["publish.prepare", "publish.upload"]
+  },
+  "publish.upload": {
+   "when": "A folder package should be written, or an upload the owner approved should be retried.",
+   "limits": "Never with a failing content-policy check; private until the platform approves the app.",
+   "cost": "slow",
+   "needs": ["network", "owner"]
+  },
+  "publish.list": {
+   "when": "To see what is waiting for approval, what failed and what is already published."
+  },
+  "asset.credits": {
+   "when": "The description needs the credit lines that the assets' licences require."
+  }
+ }
+}

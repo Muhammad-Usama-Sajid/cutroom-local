@@ -1,0 +1,159 @@
+{
+  "baseline_commit": "21e657d",
+  "before": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17",
+    "cpu_count": 8,
+    "repeats": 3,
+    "source": {
+      "width": 576,
+      "height": 432,
+      "duration_ms": 315916,
+      "fps": 29.970000455817498
+    },
+    "paused": [
+      {
+        "case": "plain",
+        "height": 360,
+        "wall_ms": 200.41,
+        "ffmpeg_ms": 192.19,
+        "graph_ms": 0.04
+      },
+      {
+        "case": "blur",
+        "height": 360,
+        "wall_ms": 198.79,
+        "ffmpeg_ms": 190.34,
+        "graph_ms": 0.04
+      },
+      {
+        "case": "color",
+        "height": 360,
+        "wall_ms": 401.91,
+        "ffmpeg_ms": 393.2,
+        "graph_ms": 0.05
+      },
+      {
+        "case": "transform",
+        "height": 360,
+        "wall_ms": 432.95,
+        "ffmpeg_ms": 424.41,
+        "graph_ms": 0.05
+      },
+      {
+        "case": "combined",
+        "height": 360,
+        "wall_ms": 751.42,
+        "ffmpeg_ms": 739.89,
+        "graph_ms": 0.07
+      }
+    ],
+    "live": [
+      {
+        "case": "cold",
+        "elapsed_ms": 718.27,
+        "processes": 1
+      },
+      {
+        "case": "exact_cache_hit",
+        "elapsed_ms": 3.1,
+        "processes": 0
+      },
+      {
+        "case": "same_frame_different_ms",
+        "elapsed_ms": 669.76,
+        "processes": 1
+      },
+      {
+        "case": "audio_only_edit",
+        "elapsed_ms": 681.7,
+        "processes": 1
+      },
+      {
+        "case": "marker_only_edit",
+        "elapsed_ms": 713.42,
+        "processes": 1
+      }
+    ],
+    "combined_playback_ms": 33732.21,
+    "source_unchanged": true
+  },
+  "after": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.17",
+    "cpu_count": 8,
+    "repeats": 3,
+    "source": {
+      "width": 576,
+      "height": 432,
+      "duration_ms": 315916,
+      "fps": 29.970000455817498
+    },
+    "paused": [
+      {
+        "case": "plain",
+        "height": 360,
+        "wall_ms": 199.45,
+        "ffmpeg_ms": 191.09,
+        "graph_ms": 0.02
+      },
+      {
+        "case": "blur",
+        "height": 360,
+        "wall_ms": 198.33,
+        "ffmpeg_ms": 189.42,
+        "graph_ms": 0.05
+      },
+      {
+        "case": "color",
+        "height": 360,
+        "wall_ms": 338.69,
+        "ffmpeg_ms": 328.7,
+        "graph_ms": 0.08
+      },
+      {
+        "case": "transform",
+        "height": 360,
+        "wall_ms": 304.83,
+        "ffmpeg_ms": 297.12,
+        "graph_ms": 0.05
+      },
+      {
+        "case": "combined",
+        "height": 360,
+        "wall_ms": 434.93,
+        "ffmpeg_ms": 426.43,
+        "graph_ms": 0.09
+      }
+    ],
+    "live": [
+      {
+        "case": "cold",
+        "elapsed_ms": 459.25,
+        "processes": 1
+      },
+      {
+        "case": "exact_cache_hit",
+        "elapsed_ms": 3.42,
+        "processes": 0
+      },
+      {
+        "case": "same_frame_different_ms",
+        "elapsed_ms": 496.06,
+        "processes": 1
+      },
+      {
+        "case": "audio_only_edit",
+        "elapsed_ms": 466.14,
+        "processes": 1
+      },
+      {
+        "case": "marker_only_edit",
+        "elapsed_ms": 449.85,
+        "processes": 1
+      }
+    ],
+    "combined_playback_ms": 15982.61,
+    "source_unchanged": true
+  }
+}

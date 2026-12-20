@@ -1,0 +1,99 @@
+{
+ "id": "captions",
+ "title": "Captions",
+ "about": "Words of the speech on screen. Most people watch short videos without sound, so captions go on every spoken video.",
+ "cost": "fast",
+ "commands": {
+  "captions.add": {
+   "when": "A spoken line has no caption (whisper missed it, or a line was added by hand).",
+   "not_when": "A whole video needs captions (captions.insert_template does every cue in one step).",
+   "where": "From the first word's sound to the last; 1-2 lines; inside the safe area.",
+   "pairs_with": ["caption.retime_words", "captions.set_times"],
+   "limits": "Islamic video: verse captions come only from quran.captions, never typed."
+  },
+  "captions.emphasise": {
+   "when": "Shorts captions should stress their key words (numbers, names, the topic word, the turn word).",
+   "not_when": "Names of Allah, honorifics, Arabic quotations, verses, captions over recitation (Cutroom skips them).",
+   "by_kind": {
+    "bayan_long": "Usually off: calm sentence captions.",
+    "bayan_short": "One or two key words per caption, one accent colour.",
+    "motion_explainer": "One accent word per line."
+   },
+   "why": "One word to remember from each sentence: 42 of 55 pro Shorts colour it, 9 set it in an italic serif (font serif) as the whole video's signature (training batch 1).",
+   "pairs_with": ["kinetic.insert"],
+   "limits": "At most one accent colour; never every word. font serif: one word per caption at most, for soft words (peace, family, mercy); Urdu keeps its Nastaliq."
+  },
+  "captions.insert_template": {
+   "when": "Transcript cues should become styled captions in one step (the usual way to caption a talk).",
+   "by_kind": {
+    "bayan_long": "Sentence captions, one or two lines, bottom centre, calm (no word pops).",
+    "bayan_short": "Short phrase captions (2-4 Urdu words a page), between about 62 % and 80 % of the height.",
+    "recitation": "The verse captions come from quran.captions, not from the transcript.",
+    "family_moment": "Often none; when people speak, simple bottom captions.",
+    "motion_explainer": "Short phrase captions, clear of the cards and charts.",
+    "other": "Podcasts, vlogs, tutorials: one clean font; Shorts 1-4 words a page with the key word highlighted."
+   },
+   "where": "Inside the safe area: clear of the platform buttons and never over a face or mouth.",
+   "pairs_with": ["captions.emphasise", "caption.retime_words"],
+   "limits": "Comfort reading speed about 17 characters a second (13 for Urdu); at most 2 lines."
+  },
+  "captions.merge": {
+   "when": "Two short captions flash by (under about 1 s each) and read better as one.",
+   "not_when": "The joined text would pass 2 lines (about 42 characters a line in 16:9, 32 in 9:16); a sentence end or a speaker change lies between them.",
+   "pairs_with": ["captions.split"]
+  },
+  "captions.replace_text": {
+   "when": "A name or word is wrong in many captions (a transcription mistake).",
+   "by_kind": {"bayan_long": "Write honorifics in full (sallallahu alaihi wasallam), never 'PBUH' or '(SAW)'."}
+  },
+  "captions.restyle": {
+   "when": "One caption was styled by hand (font, colour, size, place) and every caption on its track should match it.",
+   "where": "One caption look per track for the whole video; do it before speakers.label_captions colours.",
+   "pairs_with": ["captions.emphasise", "speakers.label_captions"]
+  },
+  "captions.set_times": {
+   "when": "A caption shows too early, too late, stays too long or flashes too fast.",
+   "where": "In on the first word's sound (or up to 100 ms before), out after the last word; at least about 1 s on screen.",
+   "pairs_with": ["caption.retime_words"]
+  },
+  "captions.split": {
+   "when": "A caption is too long to read at once (over about 42 characters a line in 16:9, 32 in 9:16).",
+   "where": "At a comma or between phrases; never between a word and its honorific or a name and its title."
+  },
+  "captions.translate": {
+   "when": "Urdu captions should also be read in English (or English in Urdu): a second track or an SRT.",
+   "not_when": "The owner already has his own translation (give it in translations); a Local video without a local model.",
+   "cost": "medium",
+   "needs": ["model"],
+   "limits": "Quran verses are never machine-translated (they get the Kanzul Iman line); recitation captions stay as they are."
+  },
+  "caption.retime_words": {
+   "when": "A caption's text was corrected and its words should light up exactly when spoken.",
+   "cost": "medium"
+  },
+  "captions.apply_style": {
+   "when": "The captions should look professional or match the owner's words: word cards with a key word (Word Pop), karaoke (the spoken word lit), bold capitals, clean Urdu Nastaliq, Urdu over English, a calm Bayan, a serif key word, boxed lines.",
+   "not_when": "The owner chose a caption look of his own or his Brand Kit's (keep it); a Bayan of an hour with plain sentence captions (Calm Bayan or none).",
+   "by_kind": {
+    "bayan_long": "calm_bayan: cream lines, slow fades, no colour.",
+    "bayan_short": "clean_nastaliq or serif_accent; urdu_english when he speaks Urdu for an English audience.",
+    "motion_explainer": "word_pop or karaoke: 2-4 words a card, one key word."
+   },
+   "why": "Captions are read on almost every Short with the sound off; the 55 professional Shorts show word cards of 1-4 words with one key word 2-3x bigger (training batch 1).",
+   "pairs_with": [
+    "captions.insert_template"
+   ],
+   "limits": "One style for the whole video; word cards at least 0.7 s; key words never on names of Allah, verses or recitation; Urdu always keeps Nastaliq."
+  },
+  "captions.styles": {
+   "when": "Something must know which caption styles there are (their ids, names and summaries) before it chooses one.",
+   "not_when": "As a plan step: it only answers, it changes nothing (choose the style with captions.apply_style).",
+   "by_kind": {},
+   "why": "The caption style library is data on this PC: the panel, the command layer and Auto Edit read the same ids.",
+   "pairs_with": [
+    "captions.apply_style"
+   ],
+   "limits": "Read only."
+  }
+ }
+}

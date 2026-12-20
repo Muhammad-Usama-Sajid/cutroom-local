@@ -1,0 +1,902 @@
+{
+ "pin": "1ffb34c752ecf5d402f04cfb4b392c77f57c54bc",
+ "objects": [
+  {
+   "name": "hot-beverage",
+   "title": "Hot beverage",
+   "upstream": "assets/Hot beverage/3D/hot_beverage_3d.png",
+   "sha256": "edeaa3fca5eace5f2546efcd3b3e42ef1fd389a0c51d374dbf7863731db8f314",
+   "size": 44337,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "cup",
+    "coffee",
+    "tea",
+    "chai",
+    "drink",
+    "warm",
+    "energy",
+    "morning"
+   ]
+  },
+  {
+   "name": "teacup",
+   "title": "Teacup without handle",
+   "upstream": "assets/Teacup without handle/3D/teacup_without_handle_3d.png",
+   "sha256": "dfe2e8975bab243637c9d05a2453850c99fe4a4b9c762f55fd8b631dfadff954",
+   "size": 31178,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "cup",
+    "tea",
+    "chai",
+    "drink"
+   ]
+  },
+  {
+   "name": "teapot",
+   "title": "Teapot",
+   "upstream": "assets/Teapot/3D/teapot_3d.png",
+   "sha256": "2784c6fdf222b0304e9a09bb7e53f9ec8183e7dcac58cbaf79b1cfbde1455d8d",
+   "size": 30721,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "tea",
+    "chai",
+    "pot",
+    "guest",
+    "hospitality"
+   ]
+  },
+  {
+   "name": "house",
+   "title": "House",
+   "upstream": "assets/House/3D/house_3d.png",
+   "sha256": "0279b073321551b55c86a10dc2fff5bf66c8dec895672004da43482c5a1de87c",
+   "size": 43007,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "home",
+    "house",
+    "ghar",
+    "family"
+   ]
+  },
+  {
+   "name": "house-with-garden",
+   "title": "House with garden",
+   "upstream": "assets/House with garden/3D/house_with_garden_3d.png",
+   "sha256": "57f676a85409d18348c069cebf35b4b4082498b0ddb783c54166eac15d402b81",
+   "size": 41641,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "home",
+    "house",
+    "garden",
+    "family",
+    "ghar"
+   ]
+  },
+  {
+   "name": "office-building",
+   "title": "Office building",
+   "upstream": "assets/Office building/3D/office_building_3d.png",
+   "sha256": "a7bb5b154e6ea40eb22c2221333d51522c65ae0021320801383fe50ae32b0649",
+   "size": 46438,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "building",
+    "office",
+    "work",
+    "job"
+   ]
+  },
+  {
+   "name": "school",
+   "title": "School",
+   "upstream": "assets/School/3D/school_3d.png",
+   "sha256": "fdbd89cc0e4e7a80b776fd12275bb1c7867e364b3017aee7e5a0b736e332ec24",
+   "size": 44388,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "school",
+    "study",
+    "education",
+    "madrasa"
+   ]
+  },
+  {
+   "name": "paper-page",
+   "title": "Page facing up",
+   "upstream": "assets/Page facing up/3D/page_facing_up_3d.png",
+   "sha256": "f212d11ed09cfef2ca9cfd3b6b35b29ad7a57eb677aa6611fe284763303a1c57",
+   "size": 24777,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "paper",
+    "page",
+    "document",
+    "note"
+   ]
+  },
+  {
+   "name": "memo",
+   "title": "Memo",
+   "upstream": "assets/Memo/3D/memo_3d.png",
+   "sha256": "bddf602ea6a0988a77ef51187a3ac8b526791a614a8bb7123705359319a81dcd",
+   "size": 30659,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "paper",
+    "note",
+    "memo",
+    "write",
+    "list"
+   ]
+  },
+  {
+   "name": "scroll",
+   "title": "Scroll",
+   "upstream": "assets/Scroll/3D/scroll_3d.png",
+   "sha256": "b977018478e81cfe8f05e46753c8c053f4380e58f0d548c27e212928c84bd27c",
+   "size": 23282,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "scroll",
+    "paper",
+    "letter",
+    "old"
+   ]
+  },
+  {
+   "name": "light-bulb",
+   "title": "Light bulb",
+   "upstream": "assets/Light bulb/3D/light_bulb_3d.png",
+   "sha256": "df7b09aa18301507e6fb8c279df66d9afa465b6fed3e63d2efa84dacebdbbf79",
+   "size": 22450,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "lamp",
+    "bulb",
+    "idea",
+    "light",
+    "think"
+   ]
+  },
+  {
+   "name": "flashlight",
+   "title": "Flashlight",
+   "upstream": "assets/Flashlight/3D/flashlight_3d.png",
+   "sha256": "47bb81ee673dd9f8d68eacd1dc92fd277cd9b8632d28b9f7491b6db0e66797f1",
+   "size": 22508,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "light",
+    "torch",
+    "lamp"
+   ]
+  },
+  {
+   "name": "wrapped-gift",
+   "title": "Wrapped gift",
+   "upstream": "assets/Wrapped gift/3D/wrapped_gift_3d.png",
+   "sha256": "fc9c446401c9fb347f4e9f47e6023247208126047d9ec32059d5e14e127fb562",
+   "size": 31757,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "gift",
+    "present",
+    "charity",
+    "eid",
+    "sadaqah"
+   ]
+  },
+  {
+   "name": "closed-book",
+   "title": "Closed book",
+   "upstream": "assets/Closed book/3D/closed_book_3d.png",
+   "sha256": "77ceecd9e23d277c145b70465287bb9cd9e119cb1352d53bfb10ed3e9fdcaf70",
+   "size": 18160,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "book",
+    "kitab",
+    "read"
+   ]
+  },
+  {
+   "name": "open-book",
+   "title": "Open book",
+   "upstream": "assets/Open book/3D/open_book_3d.png",
+   "sha256": "c6b7de9724d8ca47f900238d8cb34c2ac7346a12c8cea91c176b30f8a39d628d",
+   "size": 23903,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "book",
+    "open",
+    "kitab",
+    "read",
+    "study",
+    "knowledge",
+    "ilm"
+   ]
+  },
+  {
+   "name": "books",
+   "title": "Books",
+   "upstream": "assets/Books/3D/books_3d.png",
+   "sha256": "36f75eaa1e1a849fc950f43962b447c206d96244858468240a6a81beaa97f7be",
+   "size": 26332,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "books",
+    "kitab",
+    "study",
+    "knowledge",
+    "library"
+   ]
+  },
+  {
+   "name": "calendar",
+   "title": "Calendar",
+   "upstream": "assets/Calendar/3D/calendar_3d.png",
+   "sha256": "7c377466753d5c5062e60edec0258ac78c512df423add89b2dd359035592d8ef",
+   "size": 41180,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "calendar",
+    "date",
+    "day",
+    "schedule"
+   ]
+  },
+  {
+   "name": "spiral-calendar",
+   "title": "Spiral calendar",
+   "upstream": "assets/Spiral calendar/3D/spiral_calendar_3d.png",
+   "sha256": "bdb3fc64cb0faa458cc6830407ad2d6a1e875082b3eb262104eb0034f86e2725",
+   "size": 38248,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "calendar",
+    "date",
+    "plan",
+    "schedule"
+   ]
+  },
+  {
+   "name": "alarm-clock",
+   "title": "Alarm clock",
+   "upstream": "assets/Alarm clock/3D/alarm_clock_3d.png",
+   "sha256": "1aa6929e1baa440db535fd321868dc76ddd888bf3e4f4333d37800ff2ec41c74",
+   "size": 42751,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "clock",
+    "alarm",
+    "time",
+    "waqt",
+    "morning",
+    "fajr"
+   ]
+  },
+  {
+   "name": "stopwatch",
+   "title": "Stopwatch",
+   "upstream": "assets/Stopwatch/3D/stopwatch_3d.png",
+   "sha256": "8dc8f855072855723fde9ef8d6ce5b25db19102222b4a838bceea1e442bd78cf",
+   "size": 45094,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "stopwatch",
+    "timer",
+    "time",
+    "fast"
+   ]
+  },
+  {
+   "name": "hourglass",
+   "title": "Hourglass not done",
+   "upstream": "assets/Hourglass not done/3D/hourglass_not_done_3d.png",
+   "sha256": "ab4183328a0ec7a0440a6fb48113fdb9145f51235e960c7f17097ebb9f13af97",
+   "size": 34124,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "hourglass",
+    "time",
+    "patience",
+    "sabr",
+    "waiting"
+   ]
+  },
+  {
+   "name": "key",
+   "title": "Key",
+   "upstream": "assets/Key/3D/key_3d.png",
+   "sha256": "ae59ce2b8dcfaa1afcdfe91bde7cc88cf06a8493686a6676706d1c891bb349eb",
+   "size": 22458,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "key",
+    "unlock",
+    "secret"
+   ]
+  },
+  {
+   "name": "locked",
+   "title": "Locked",
+   "upstream": "assets/Locked/3D/locked_3d.png",
+   "sha256": "8c8e9209b8420ac7caf8c94fde6586044d9b91e85728aaaf4b98c2482761ea16",
+   "size": 30342,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "lock",
+    "locked",
+    "safe",
+    "secure"
+   ]
+  },
+  {
+   "name": "envelope",
+   "title": "Envelope",
+   "upstream": "assets/Envelope/3D/envelope_3d.png",
+   "sha256": "9671859aa64b65b6977b7ab6adc2e64220e75edf531a8e67c4b76e01ace04230",
+   "size": 27845,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "envelope",
+    "letter",
+    "message",
+    "mail"
+   ]
+  },
+  {
+   "name": "mobile-phone",
+   "title": "Mobile phone",
+   "upstream": "assets/Mobile phone/3D/mobile_phone_3d.png",
+   "sha256": "c72cf9f888cb74cb8852679184e0dac945ed0340839c98a86c653f51e1e3504d",
+   "size": 26886,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "phone",
+    "mobile",
+    "device",
+    "screen"
+   ]
+  },
+  {
+   "name": "laptop",
+   "title": "Laptop",
+   "upstream": "assets/Laptop/3D/laptop_3d.png",
+   "sha256": "3b8a267f6c3d2721af925782bdbc11c4e1bc9ae806c5c875557b100393665aab",
+   "size": 29028,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "laptop",
+    "computer",
+    "work",
+    "device"
+   ]
+  },
+  {
+   "name": "magnifying-glass",
+   "title": "Magnifying glass tilted left",
+   "upstream": "assets/Magnifying glass tilted left/3D/magnifying_glass_tilted_left_3d.png",
+   "sha256": "e8fea91e4652a36486aa9392a67873c987a13389afdae06bbcdae78ab30b4f4f",
+   "size": 35247,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "search",
+    "magnifier",
+    "find",
+    "look"
+   ]
+  },
+  {
+   "name": "trophy",
+   "title": "Trophy",
+   "upstream": "assets/Trophy/3D/trophy_3d.png",
+   "sha256": "7c4a9805f354eb2aec35063a95a4043306efc726324c0d128883f24497857bbc",
+   "size": 31910,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "trophy",
+    "win",
+    "success",
+    "reward",
+    "prize"
+   ]
+  },
+  {
+   "name": "bar-chart",
+   "title": "Bar chart",
+   "upstream": "assets/Bar chart/3D/bar_chart_3d.png",
+   "sha256": "0d83833e992b128aa00b85220fc2f777516bbdeb92e9e1e019a7b715ecc6ef97",
+   "size": 38652,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "chart",
+    "bars",
+    "data",
+    "stats"
+   ]
+  },
+  {
+   "name": "chart-increasing",
+   "title": "Chart increasing",
+   "upstream": "assets/Chart increasing/3D/chart_increasing_3d.png",
+   "sha256": "dd5e6b29aa4067c5a4d9e152119497832d70e094b380998e5f5b0c51abbb3a64",
+   "size": 42157,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "chart",
+    "growth",
+    "up",
+    "increase",
+    "progress"
+   ]
+  },
+  {
+   "name": "bell",
+   "title": "Bell",
+   "upstream": "assets/Bell/3D/bell_3d.png",
+   "sha256": "e1c9efed838326cb746462b824456ef382742237017871f4d0fe54c407a9d5bf",
+   "size": 25849,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "bell",
+    "notification",
+    "reminder",
+    "subscribe"
+   ]
+  },
+  {
+   "name": "pin",
+   "title": "Round pushpin",
+   "upstream": "assets/Round pushpin/3D/round_pushpin_3d.png",
+   "sha256": "f535f0c29d3f884cc0f5e48d038d46dc498dc68d84aa0df1ecb3a2b4eb20e84e",
+   "size": 18027,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "pin",
+    "location",
+    "place",
+    "map"
+   ]
+  },
+  {
+   "name": "rocket",
+   "title": "Rocket",
+   "upstream": "assets/Rocket/3D/rocket_3d.png",
+   "sha256": "4636925a1dfc76a45dc83c08b983699d39143a0978f794a4e2dfb6cbffdcd7ab",
+   "size": 36274,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "rocket",
+    "launch",
+    "fast",
+    "start",
+    "growth"
+   ]
+  },
+  {
+   "name": "shield",
+   "title": "Shield",
+   "upstream": "assets/Shield/3D/shield_3d.png",
+   "sha256": "3c1cc1b14f8dd43e8532f9fb751769cd68382a9f25c012b0549e352a8d953a94",
+   "size": 30024,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "shield",
+    "protect",
+    "safe",
+    "security"
+   ]
+  },
+  {
+   "name": "gear",
+   "title": "Gear",
+   "upstream": "assets/Gear/3D/gear_3d.png",
+   "sha256": "415296d4fadabc2e0f6593143ea632948fef20a1cd73fbbc3dbda571f0421988",
+   "size": 39892,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "gear",
+    "settings",
+    "system",
+    "work"
+   ]
+  },
+  {
+   "name": "clipboard",
+   "title": "Clipboard",
+   "upstream": "assets/Clipboard/3D/clipboard_3d.png",
+   "sha256": "cbe87f41d539362944c6a37aeb67387f118740eb1414377619dd8ed368a069a2",
+   "size": 30524,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "clipboard",
+    "list",
+    "checklist",
+    "plan"
+   ]
+  },
+  {
+   "name": "pencil",
+   "title": "Pencil",
+   "upstream": "assets/Pencil/3D/pencil_3d.png",
+   "sha256": "c33b52acc157fe010851709a6ba06ee7b9e107f9e421436c97fd4404c25dec3f",
+   "size": 21796,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "pencil",
+    "write",
+    "note"
+   ]
+  },
+  {
+   "name": "glowing-star",
+   "title": "Glowing star",
+   "upstream": "assets/Glowing star/3D/glowing_star_3d.png",
+   "sha256": "a8041e122bfebbc72ff85c294568561ae77dc97ae322f747292c082901a3bef7",
+   "size": 28165,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "star",
+    "glow",
+    "light",
+    "shine"
+   ]
+  },
+  {
+   "name": "sparkles",
+   "title": "Sparkles",
+   "upstream": "assets/Sparkles/3D/sparkles_3d.png",
+   "sha256": "e4490c9ff74a3fd73a8f99c760d65b6ed51b8a3e4ad28da137fec050b77e1058",
+   "size": 21948,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "sparkles",
+    "shine",
+    "magic",
+    "new"
+   ]
+  },
+  {
+   "name": "droplet",
+   "title": "Droplet",
+   "upstream": "assets/Droplet/3D/droplet_3d.png",
+   "sha256": "e5d71667f30307af984a42f204871b8eef0d3c3af7501e637b50472822c994da",
+   "size": 19579,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "droplet",
+    "water",
+    "pani",
+    "wudu"
+   ]
+  },
+  {
+   "name": "seedling",
+   "title": "Seedling",
+   "upstream": "assets/Seedling/3D/seedling_3d.png",
+   "sha256": "b16c51b1b36c68b87bc05b92841d3cbd25d93919911057bb0eb3648717615cc1",
+   "size": 25324,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "seedling",
+    "plant",
+    "grow",
+    "growth",
+    "start"
+   ]
+  },
+  {
+   "name": "potted-plant",
+   "title": "Potted plant",
+   "upstream": "assets/Potted plant/3D/potted_plant_3d.png",
+   "sha256": "c7356d6e738b2267ba1c6eb862ed4d46ddea9f5e786e07eb129b0cf9ad4e7516",
+   "size": 31501,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "plant",
+    "pot",
+    "grow",
+    "calm"
+   ]
+  },
+  {
+   "name": "crescent-moon",
+   "title": "Crescent moon",
+   "upstream": "assets/Crescent moon/3D/crescent_moon_3d.png",
+   "sha256": "0a5b5192390983789d430e37582dfda343be19bf8246feda73108484771ba09d",
+   "size": 23957,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "moon",
+    "crescent",
+    "night",
+    "ramadan",
+    "raat"
+   ]
+  },
+  {
+   "name": "sun",
+   "title": "Sun",
+   "upstream": "assets/Sun/3D/sun_3d.png",
+   "sha256": "c9bb15d03d4b1e6151d97e12119ac93bbd2bcb5e713a49c1fcfc11ece54caec1",
+   "size": 34812,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "sun",
+    "morning",
+    "light",
+    "day"
+   ]
+  },
+  {
+   "name": "cloud",
+   "title": "Cloud",
+   "upstream": "assets/Cloud/3D/cloud_3d.png",
+   "sha256": "a4d4629711661a80f6b6b0081c0f84e65352518b2bf23f4c1bec55e297a9fafc",
+   "size": 18854,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "cloud",
+    "sky",
+    "weather"
+   ]
+  },
+  {
+   "name": "compass",
+   "title": "Compass",
+   "upstream": "assets/Compass/3D/compass_3d.png",
+   "sha256": "146e39368bbeb95049ca200ba6fca3ded48f0883bc042230d9fa1939b6aec2e7",
+   "size": 58387,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "compass",
+    "direction",
+    "guide",
+    "way"
+   ]
+  },
+  {
+   "name": "coin",
+   "title": "Coin",
+   "upstream": "assets/Coin/3D/coin_3d.png",
+   "sha256": "17e2a0c226342fe2cdd2612c56f5dd188870d1435076f47600313c04876f843b",
+   "size": 35502,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "coin",
+    "money",
+    "charity",
+    "sadaqah"
+   ]
+  },
+  {
+   "name": "gem-stone",
+   "title": "Gem stone",
+   "upstream": "assets/Gem stone/3D/gem_stone_3d.png",
+   "sha256": "50dd4109b524203fc9e208e24498f6f468c54f104b4eb41e914dec203e841820",
+   "size": 18806,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "gem",
+    "diamond",
+    "precious",
+    "value"
+   ]
+  },
+  {
+   "name": "candle",
+   "title": "Candle",
+   "upstream": "assets/Candle/3D/candle_3d.png",
+   "sha256": "0fd39849742ab1528d4e5f1e4e1c9ff869f90f08da08c70123b3448685b844fc",
+   "size": 15756,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "candle",
+    "light"
+   ]
+  },
+  {
+   "name": "check-mark",
+   "title": "Check mark button",
+   "upstream": "assets/Check mark button/3D/check_mark_button_3d.png",
+   "sha256": "256e3dd950cf1705ab72511ab242472b4bd7db519aa402a6182c1aaf8c58def9",
+   "size": 34052,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "check",
+    "tick",
+    "done",
+    "yes",
+    "correct"
+   ]
+  },
+  {
+   "name": "x-mark",
+   "title": "Cross mark",
+   "upstream": "assets/Cross mark/3D/cross_mark_3d.png",
+   "sha256": "2753b89dcd790c7f25fa3c5fd5641821860257364163abd87a2f57bb268466b9",
+   "size": 23713,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "wrong",
+    "no",
+    "mistake",
+    "x"
+   ]
+  },
+  {
+   "name": "package",
+   "title": "Package",
+   "upstream": "assets/Package/3D/package_3d.png",
+   "sha256": "9c7c74bb551e7f0a3a088791ac715c4ece8c45b2d1910915bc34159f148dee0e",
+   "size": 31112,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "package",
+    "box",
+    "parcel",
+    "delivery"
+   ]
+  },
+  {
+   "name": "bread",
+   "title": "Bread",
+   "upstream": "assets/Bread/3D/bread_3d.png",
+   "sha256": "648d935809d028ce4b583a77a2206d11c54ff981d392703c7fb68dd5c90f0315",
+   "size": 33316,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "bread",
+    "food",
+    "rizq"
+   ]
+  },
+  {
+   "name": "graduation-cap",
+   "title": "Graduation cap",
+   "upstream": "assets/Graduation cap/3D/graduation_cap_3d.png",
+   "sha256": "af7b4d07c067b9cdb4fa7b717c1c2bcb716a893e6b134c0f33ddeefd86f0be55",
+   "size": 28922,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "graduation",
+    "study",
+    "degree",
+    "education"
+   ]
+  },
+  {
+   "name": "red-heart",
+   "title": "Red heart",
+   "upstream": "assets/Red heart/3D/red_heart_3d.png",
+   "sha256": "7218cb9f08ed1ef38fcd83fe699a1125d07f50725f4c87a68cb7c9f4efb3c32b",
+   "size": 29389,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "heart",
+    "love",
+    "dil",
+    "mohabbat"
+   ]
+  },
+  {
+   "name": "megaphone",
+   "title": "Megaphone",
+   "upstream": "assets/Megaphone/3D/megaphone_3d.png",
+   "sha256": "78fd3bd1d93600888d4b06e157672c2dfb8058aaeb0f924fc461ca6af6e44c29",
+   "size": 35931,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "megaphone",
+    "announce",
+    "shout"
+   ]
+  },
+  {
+   "name": "speech-balloon",
+   "title": "Speech balloon",
+   "upstream": "assets/Speech balloon/3D/speech_balloon_3d.png",
+   "sha256": "b9bdb19ef2e550923bc4f541de049f1633883619564b2aa140a968eaf1d69a0d",
+   "size": 19211,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "speech",
+    "talk",
+    "message",
+    "chat"
+   ]
+  },
+  {
+   "name": "warning",
+   "title": "Warning",
+   "upstream": "assets/Warning/3D/warning_3d.png",
+   "sha256": "318f534c5d93100443f6e48defc47d76140473d797087af5821587f0feb8003c",
+   "size": 22076,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "warning",
+    "alert",
+    "caution"
+   ]
+  },
+  {
+   "name": "balance-scale",
+   "title": "Balance scale",
+   "upstream": "assets/Balance scale/3D/balance_scale_3d.png",
+   "sha256": "442cfa3f13a9052484475e388e021f248fc39d20a8a7f36b30ea70adcad0d217",
+   "size": 31975,
+   "width": 256,
+   "height": 256,
+   "tags": [
+    "balance",
+    "scale",
+    "justice",
+    "fair"
+   ]
+  }
+ ]
+}

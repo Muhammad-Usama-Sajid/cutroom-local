@@ -1,0 +1,262 @@
+{
+ "id": "short-kindness-team",
+ "run": "2026-11-07 13:10:15",
+ "kind": "team",
+ "skill": "viral-shorts-hooks",
+ "skill_name": "Viral Shorts hooks",
+ "task": "short-kindness",
+ "goal": "daily_short",
+ "about": "The basic fixture as a 1080x1920 Short: two clips of an English talk to a camera, the strongest line at the start of the second, music, a placeholder title.",
+ "question": "Which edit is better (the same skills)?",
+ "order": {
+  "A": "single planner",
+  "B": "team"
+ },
+ "sides": {
+  "A": {
+   "variant": "single planner",
+   "skill_on": true,
+   "team": false,
+   "summary": "Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+   "steps": [
+    {
+     "cmd": "clip.reorder",
+     "reason": "The strongest line opens the second clip: it becomes the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.remove",
+     "reason": "A placeholder title card would sit over the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.framing",
+     "reason": "Clear the old slow zoom first.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Punch-in on the hook, the face centred above the captions.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Normal framing for the rest, the face centred.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "timeline.extract_many",
+     "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Word-pop captions, 2-4 words, below the face.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The hook is heard first",
+     "passed": true,
+     "detail": "first word: 'one'"
+    },
+    {
+     "name": "No title card over the hook",
+     "passed": true,
+     "detail": "0 title(s) in the first 3 s"
+    },
+    {
+     "name": "Every pause cut (none over 0.45 s)",
+     "passed": true,
+     "detail": "longest silence 300 ms"
+    },
+    {
+     "name": "Word-pop captions",
+     "passed": true,
+     "detail": "10 caption(s)"
+    },
+    {
+     "name": "A punch-in on emphasis",
+     "passed": true,
+     "detail": "scales [2.0, 2.3]"
+    },
+    {
+     "name": "A loop-friendly end (no dead air)",
+     "passed": true,
+     "detail": "150 ms after the last word"
+    },
+    {
+     "name": "Under 60 seconds",
+     "passed": true,
+     "detail": "16.2 s"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 9,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 2.9,
+    "requests": 1,
+    "prompt_characters": 20826,
+    "skill_loaded": true,
+    "skills_listed": [
+     "viral-shorts-hooks"
+    ],
+    "checks_passed": 7,
+    "checks_total": 7,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "team",
+   "skill_on": true,
+   "team": true,
+   "summary": "The members the approved plan needs. Editor: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end. Graphics: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end. Captions: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+   "steps": [
+    {
+     "cmd": "clip.reorder",
+     "reason": "The strongest line opens the second clip: it becomes the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.remove",
+     "reason": "A placeholder title card would sit over the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "timeline.extract_many",
+     "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Word-pop captions, 2-4 words, below the face.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.framing",
+     "reason": "Clear the old slow zoom first.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Punch-in on the hook, the face centred above the captions.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Normal framing for the rest, the face centred.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The hook is heard first",
+     "passed": true,
+     "detail": "first word: 'one'"
+    },
+    {
+     "name": "No title card over the hook",
+     "passed": true,
+     "detail": "0 title(s) in the first 3 s"
+    },
+    {
+     "name": "Every pause cut (none over 0.45 s)",
+     "passed": true,
+     "detail": "longest silence 300 ms"
+    },
+    {
+     "name": "Word-pop captions",
+     "passed": true,
+     "detail": "10 caption(s)"
+    },
+    {
+     "name": "A punch-in on emphasis",
+     "passed": true,
+     "detail": "scales [1.0, 2.0, 2.3]"
+    },
+    {
+     "name": "A loop-friendly end (no dead air)",
+     "passed": true,
+     "detail": "150 ms after the last word"
+    },
+    {
+     "name": "Under 60 seconds",
+     "passed": true,
+     "detail": "16.2 s"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 9,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 3.3,
+    "requests": 4,
+    "prompt_characters": 48535,
+    "skill_loaded": true,
+    "skills_listed": [
+     "viral-shorts-hooks"
+    ],
+    "checks_passed": 7,
+    "checks_total": 7,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": []
+  }
+ },
+ "proxy": "same",
+ "favoured": "team",
+ "favoured_side": "B"
+}

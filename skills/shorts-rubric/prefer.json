@@ -1,0 +1,4 @@
+{
+ "prefer": ["clip.remove", "timeline.extract_many"],
+ "avoid": ["clip.speed", "clip.speed_ramp"]
+}

@@ -1,0 +1,64 @@
+{
+ "goal": "captions",
+ "task": "captions-urdu",
+ "fixture": "basic",
+ "summary": "Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+ "steps": [
+  {
+   "cmd": "captions.insert_template",
+   "args": {
+    "payload": {
+     "graphic": {
+      "kind": "text",
+      "text": "Caption",
+      "x": 96,
+      "y": 822,
+      "width": 1728,
+      "height": 225,
+      "font_family": "Noto Nastaliq Urdu",
+      "font_size": 63,
+      "alignment": "center",
+      "stroke_width": 2,
+      "stroke_color": "#000000"
+     },
+     "effects": []
+    },
+    "cues": [
+     [
+      400,
+      2493,
+      "آج صبر کی بات کریں"
+     ],
+     [
+      3143,
+      6199,
+      "إِنَّ مَعَ الْعُسْرِ يُسْرًا"
+     ],
+     [
+      7099,
+      9579,
+      "مشکل کے ساتھ آسانی ہے"
+     ],
+     [
+      10400,
+      12783,
+      "اللہ قرآن میں فرماتا ہے"
+     ],
+     [
+      13433,
+      16426,
+      "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ"
+     ],
+     [
+      17326,
+      19758,
+      "اللہ صابروں کے ساتھ ہے"
+     ]
+    ]
+   },
+   "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+   "confidence": 0.85
+  }
+ ],
+ "notes": "Approved on the golden task 'captions-urdu' of benchmarks/phase_c_ab.py: The basic fixture as an Urdu talk to caption: two clips with a Quran verse in each; the transcript's segments mix Urdu and Arabic."
+}

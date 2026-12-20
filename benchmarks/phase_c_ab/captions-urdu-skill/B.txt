@@ -1,0 +1,13 @@
+captions on 'captions-urdu'
+
+Captions from the transcript in the channel's caption style.
+
+1. captions.insert_template
+   {"payload": "@caption_template", "cues": [[400, 5304, "آج صبر کی بات کریں إِنَّ مَعَ الْعُسْرِ"], [5769, 9579, "يُسْرًا مشکل کے ساتھ آسانی ہے"], [10400, 15585, "اللہ قرآن میں فرماتا ہے إِنَّ اللَّهَ مَعَ"], [16054, 19758, "الصَّابِرِينَ اللہ صابروں کے ساتھ ہے"]]}
+   One caption per transcript segment.
+2. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+3. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

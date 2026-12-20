@@ -1,0 +1,158 @@
+{
+ "id": "bayan-patience-skill",
+ "run": "2026-11-07 13:10:15",
+ "kind": "skill",
+ "skill": "bayan-etiquette",
+ "skill_name": "Bayan etiquette",
+ "task": "bayan-patience",
+ "goal": "clean_talk",
+ "about": "The basic fixture as an Urdu Bayan: two clips with a Quran verse in each, background music, a placeholder title.",
+ "question": "Which edit is better?",
+ "order": {
+  "A": "skill off",
+  "B": "skill on"
+ },
+ "sides": {
+  "A": {
+   "variant": "skill off",
+   "skill_on": false,
+   "team": false,
+   "summary": "Remove the pauses of 0.7 s or more (the rules-based pause cut).",
+   "steps": [
+    {
+     "cmd": "timeline.extract_many",
+     "reason": "Pauses of 0.7 s or more, 150 ms kept beside speech.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The pause after each verse kept (0.8 s or more)",
+     "passed": false,
+     "detail": "pauses after verses: [300, 300] ms"
+    },
+    {
+     "name": "Every verse whole",
+     "passed": true,
+     "detail": "8 of 8 Arabic words"
+    },
+    {
+     "name": "No music under a verse",
+     "passed": false,
+     "detail": "2 music clip(s) under verses"
+    },
+    {
+     "name": "No speed change on speech",
+     "passed": true,
+     "detail": "speeds [1.0]"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 3,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 2.5,
+    "requests": 1,
+    "prompt_characters": 11872,
+    "skill_loaded": false,
+    "skills_listed": [],
+    "checks_passed": 2,
+    "checks_total": 4,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "skill on",
+   "skill_on": true,
+   "team": false,
+   "summary": "Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.",
+   "steps": [
+    {
+     "cmd": "clip.remove",
+     "reason": "Background music would play under both Quran verses (removed before the cut splits it).",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "timeline.extract_many",
+     "reason": "Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The pause after each verse kept (0.8 s or more)",
+     "passed": true,
+     "detail": "pauses after verses: [900, 900] ms"
+    },
+    {
+     "name": "Every verse whole",
+     "passed": true,
+     "detail": "8 of 8 Arabic words"
+    },
+    {
+     "name": "No music under a verse",
+     "passed": true,
+     "detail": "0 music clip(s) under verses"
+    },
+    {
+     "name": "No speed change on speech",
+     "passed": true,
+     "detail": "speeds [1.0]"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 3,
+    "failed_steps": 0,
+    "own_fixes": 1,
+    "seconds": 2.4,
+    "requests": 1,
+    "prompt_characters": 15668,
+    "skill_loaded": true,
+    "skills_listed": [
+     "bayan-etiquette"
+    ],
+    "checks_passed": 4,
+    "checks_total": 4,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": []
+  }
+ },
+ "proxy": "B",
+ "favoured": "skill on",
+ "favoured_side": "B"
+}

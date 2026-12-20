@@ -1,0 +1,83 @@
+{
+ "id": "broll_media",
+ "title": "B-roll, media and assets",
+ "about": "Pictures that show what the words say: the owner's own footage first, then free licensed assets, then (Paid or Mixed only) a generated picture.",
+ "cost": "fast",
+ "commands": {
+  "broll.propose": {
+   "when": "A talk needs pictures of what is being said: proposals for the owner to tick.",
+   "not_when": "The speaker's face carries the moment (an emotional line, a joke, a verse); a short clip with no nouns to show.",
+   "why": "B-roll illustrates a noun, hides a jump cut or rests the eye in a long talk.",
+   "where": "2-5 s each, cut on the word, at least about 6 s apart.",
+   "by_kind": {
+    "bayan_long": "Modest shots that match the topic; keep the face for the important lines.",
+    "motion_explainer": "A picture for each named thing, product or place.",
+    "other": "Reviews and tutorials: close-ups of the product or the step; podcasts: a picture of what is named every 20-40 s."
+   },
+   "cost": "medium",
+   "pairs_with": ["broll.apply", "media.search_semantic"]
+  },
+  "broll.apply": {
+   "when": "The owner ticked B-roll proposals and they should be placed.",
+   "where": "2-4 s from the anchor word, starting in a pause, voice running over it (L cut).",
+   "by_kind": {"bayan_long": "Modest shots that match the topic; keep the speaker's face for the important lines."},
+   "limits": "Never over recitation; for a verse only things the verse literally names; no generated holy places."
+  },
+  "media.add": {
+   "when": "New footage, music or pictures the owner chose should enter the Media Bin."
+  },
+  "media.generate": {
+   "when": "No owner footage or free stock fits and a calm sky, sea, desert, pattern or texture is needed.",
+   "not_when": "A Local video; prophets, Companions, angels, the Hereafter, real holy places, people (blocked by the gate).",
+   "cost": "slow",
+   "needs": ["paid", "network"]
+  },
+  "media.search_semantic": {
+   "when": "A shot that shows something (a mosque, a river, hands writing) is needed from the owner's footage.",
+   "not_when": "The shot is not in the owner's footage at all (asset.search for free stock).",
+   "cost": "medium",
+   "pairs_with": ["broll.propose"]
+  },
+  "media.relink": {
+   "when": "A file was moved or renamed and shows as missing."
+  },
+  "media.set_range": {
+   "when": "Only part of a long source should be placed (the good take, one answer of an interview), before clip.insert or clip.overwrite.",
+   "where": "In in the pause before the first word, Out after the last word.",
+   "pairs_with": ["clip.insert", "clip.overwrite"]
+  },
+  "asset.search": {
+   "when": "The owner's footage has no shot of what is said: B-roll, an icon, a sound effect or a texture.",
+   "not_when": "The owner's footage (media.search_semantic) or the motion library (motion.assets_search) already has it.",
+   "where": "Search for the concrete thing said (a river, hands typing), not the idea (success).",
+   "limits": "Islamic video: no ordinary music; modest pictures only.",
+   "needs": ["network"],
+   "pairs_with": ["asset.fetch", "media.search_semantic", "motion.assets_search"]
+  },
+  "asset.fetch": {
+   "when": "A result of asset.search was chosen and should come into the project with its licence and credit (to the Media Bin, or to the timeline at the playhead).",
+   "not_when": "The licence does not allow a monetised video (Cutroom refuses it).",
+   "where": "to bin first, then place it on its spoken word; to timeline only when the playhead is already on the word.",
+   "pairs_with": ["asset.search", "asset.finish", "asset.credits"],
+   "needs": ["network"]
+  },
+  "asset.generate": {
+   "when": "No owner footage, free stock or library asset fits and a simple picture is wanted from a description: a background, a pattern, an object.",
+   "not_when": "A Local video (only a placeholder card with the words is made); real people; any words in the picture.",
+   "pairs_with": ["asset.finish"],
+   "limits": "Spends money only on a Paid or Mixed video, inside its budget. Islamic video: never prophets, Companions, angels or real holy places.",
+   "cost": "slow",
+   "needs": ["paid", "network"]
+  },
+  "asset.finish": {
+   "when": "A fetched or generated picture should match the video: the brand colour on an icon (recolor), the frame's shape (crop), the footage's colour (match_color), a person cut out, then a pop-in, a Ken Burns move or a spin.",
+   "not_when": "Recolouring a photo of real people or food (keep it natural); a spinning icon in a calm talk.",
+   "where": "ken-burns 3-6 s on photos (documentary, family); pop-in on icons at the spoken word.",
+   "by_kind": {
+    "bayan_long": "ken-burns on calm pictures only; no spin.",
+    "motion_explainer": "pop-in icons in the brand accent."
+   },
+   "pairs_with": ["asset.fetch", "clip.cue_on_word"]
+  }
+ }
+}

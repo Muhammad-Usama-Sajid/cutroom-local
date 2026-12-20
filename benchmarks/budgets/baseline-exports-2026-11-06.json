@@ -1,0 +1,54 @@
+{
+ "label": "baseline-exports-2026-11-06",
+ "time": "2026-11-06 06:23:52",
+ "quick": false,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "623f310",
+  "uncommitted_changes": false,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "True"
+ },
+ "runs_per_budget": {
+  "export": 1
+ },
+ "metrics": {
+  "export_talk_s": {
+   "median": 48.4796,
+   "runs": [
+    48.4796
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_short_s": {
+   "median": 22.085,
+   "runs": [
+    22.085
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_motion_s": {
+   "median": 136.2128,
+   "runs": [
+    136.2128
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_reference_short_s": {
+   "median": 204.7755,
+   "runs": [
+    204.7755
+   ],
+   "unit": "s",
+   "better": "lower"
+  }
+ },
+ "errors": []
+}

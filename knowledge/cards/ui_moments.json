@@ -1,0 +1,428 @@
+{
+ "id": "ui_moments",
+ "title": "UI moments (reusable motion pieces)",
+ "about": "Named, reusable motion pieces built like a pro Short's app-style graphics: a number in a ring, a video card whose numbers move, people linked to rows, a counting dot grid, a phone on a stage, message rows, a calendar that fills, a row of video cards, an inverted contrast word, a drawn selection line and word-by-word captions with a serif key word. Each one takes its own texts, numbers, counts, colours and timing (English or Urdu), so it fits any video kind.",
+ "cost": "fast",
+ "commands": {
+  "graphic.insert_ui_moment": {
+   "when": "One spoken idea needs one clear picture: a number (value_ring, count_grid), people or steps (link_rows), questions (notice_stack), a count of days (day_grid), a series (card_row), the turn word (inverted_word). Fill it from the talk's own words and numbers.",
+   "not_when": "Over the face; two moments at the same moment (captions plus ONE moment); a moment for a number or name nobody says; real apps' looks, logos or private names. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it), never an Arabic quotation in a moment, and calmer use in a Bayan (one moment every 4-6 s).",
+   "why": "Every claim gets a matching picture whose numbers move, so the viewer sees the point in one look (training video b1v03: a new picture about every 2 s, cards in the lower half, the face free).",
+   "where": "Cards and rows over the chest (y 0.72-0.82, size 0.45-0.8 of the width); a ring or big number behind the head (upper middle, with the speaker's cut-out above it); captions at chest height (y 0.6-0.66); the phone stage full screen, once, 2-3.5 s. In 250 ms, out 200 ms; each moment 1.5-3 s, timed to its spoken words.",
+   "by_kind": {
+    "motion_explainer": "All of them; a moment about every 2-3 s; one stage in the middle; the inverted word once or twice.",
+    "bayan_short": "value_ring (prayers 5/5, a countdown), day_grid (Ramadan's 30 days, a 40-day habit), notice_stack (viewer questions, dua requests), link_rows (steps of a deed), word_captions; one moment every 4-6 s; no paper_fall.",
+    "bayan_long": "Rare: a day_grid or value_ring at a key number; word_captions on clips.",
+    "family_moment": "word_captions and at most one card_row (days of a trip) or day_grid.",
+    "other": "Business, education, tech, finance, fitness, cooking, travel, podcasts, real estate, news, kids, motivation: pick the moment that matches the claim (see each moment's use cases in this file's moments)."
+   },
+   "pairs_with": [
+    "title.behind_subject",
+    "timeline.remove_pauses",
+    "clip.transform",
+    "graphic.insert_motion_overlay"
+   ],
+   "limits": "One look per video (the stage colour, ONE accent, white text, the cream serif); at most 3 graphics at once; the phone stage once; numbers always move (count up or fill in)."
+  }
+ },
+ "moments": {
+  "value_ring": {
+   "when": "A number is the point of the line: income, a goal reached, a score, a percentage, a countdown.",
+   "how": "size 0.6-0.75 of the width, upper middle (y 0.2-0.28), behind the head with a person cut-out above it; from -> to over count_ms 1500-2000; ring = the share reached; letters = days or steps round the ring; warn_ms turns it red for a 'bad' turn. In 250 ms, out 200 ms; 2-4 s on screen.",
+   "why": "A moving number with a ring makes a claim feel real and measurable in one look.",
+   "where": "Hook (first 2 s) or the line with the key number; Shorts, motion Shorts, long videos' intros.",
+   "not_when": "Over the face; two numbers at once; a number nobody says; calm, slow parts of a talk. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "title.behind_subject",
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Business: monthly income $163 -> $6,000, then red when the plan fails.",
+    "Fitness: a goal ring 0 -> 85 % with suffix %.",
+    "Islamic: prayers 0 -> 5 with suffix /5 and letters F Z A M I.",
+    "Education: a quiz score 0 -> 92 / 100.",
+    "Events: a countdown 10 -> 0 days (from > to counts down)."
+   ],
+   "example": {
+    "moment": "value_ring",
+    "start_ms": 0,
+    "duration_ms": 2800,
+    "params": {
+     "from": 163,
+     "to": 6000,
+     "prefix": "$",
+     "label": "Income",
+     "pill": "70 h",
+     "letters": [
+      "S",
+      "M",
+      "T",
+      "W",
+      "T",
+      "F",
+      "S"
+     ],
+     "ring": 0.8,
+     "warn_ms": 2000
+    }
+   }
+  },
+  "media_card": {
+   "when": "Time or effort is spent on something while the result stays the same (hours watched, money 0), or a lesson, course or video is named.",
+   "how": "size 0.7-0.8 of the width, lower middle over the chest (y 0.72-0.8); titles change at each step while the first number counts from count_start_ms over count_ms; the second number stays. Rises in 250 ms; 2-3 s.",
+   "why": "Shows the problem as a picture: the first number grows, the second does not move.",
+   "where": "Middle of a Short or a long video, on the line about wasted effort or a course; tech, education, finance, fitness.",
+   "not_when": "Over the face or the captions; a real app's screen or brand. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment paper_fall",
+    "graphic.insert_ui_moment value_ring"
+   ],
+   "use_cases": [
+    "Courses: 'watched 180 h, earned $0'.",
+    "Fitness: 'workouts 40, weight lost 0 kg'.",
+    "Cooking: a recipe video card with 'tried 12 times'.",
+    "Islamic: a lesson card 'Seerah class - part 3' with 'days 1 -> 30'.",
+    "Tech: an app tutorial card with 'hours 2 -> 20, bugs fixed 0'."
+   ],
+   "example": {
+    "moment": "media_card",
+    "start_ms": 3000,
+    "duration_ms": 2500,
+    "params": {
+     "kicker": "Autoplay",
+     "titles": [
+      "Advanced masking",
+      "Every transition"
+     ],
+     "subtitles": [
+      "Tutorial - 42:10"
+     ],
+     "stats": [
+      {
+       "label": "Watched",
+       "from": 12,
+       "to": 180,
+       "suffix": " h"
+      },
+      {
+       "label": "Earned",
+       "value": "$0"
+      }
+     ]
+    }
+   }
+  },
+  "paper_fall": {
+   "when": "A wipe from one point to the next with energy, or 'lots of paper' (notes, letters, bills).",
+   "how": "Full frame; 5-8 notes over 0.5-1 s, the last one fills the frame (wipe, 250-350 ms) right on the cut to the next line.",
+   "why": "The flying object itself becomes the transition, so the cut feels planned.",
+   "where": "Between two ideas in Shorts and motion Shorts; finance, business, education.",
+   "not_when": "Calm talks, sad news, more than once a minute; over a key word on screen. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment media_card"
+   ],
+   "use_cases": [
+    "Business: bills flying away after 'stop wasting money'.",
+    "Education: exam papers falling at 'too many notes'.",
+    "Family: letters falling for a memories video.",
+    "News: papers as a wipe to the next story.",
+    "Islamic: plain paper notes as a wipe between two parts of a lesson (no money)."
+   ],
+   "example": {
+    "moment": "paper_fall",
+    "start_ms": 4500,
+    "duration_ms": 900,
+    "params": {
+     "count": 6
+    }
+   }
+  },
+  "link_rows": {
+   "when": "One person (or thing) linked to several others: clients, team members, steps of a process, students, branches.",
+   "how": "size 0.38-0.46 of the width for the rows, lower half (y 0.7-0.8) beside the speaker; the node pops, the dotted line draws in line_ms 400-600, rows pop step_ms 250-400 apart. 2-3 s.",
+   "why": "Turns 'you and the people you serve' into a simple map the eye reads at once.",
+   "where": "Middle of a Short or explainer on the line naming the people or steps; business, education, real estate, podcasts.",
+   "not_when": "Over the face; more than 5 rows; real people's private details. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Business: 'You' -> three client names with 'Needs video edits'.",
+    "Process: 'Start' -> Plan, Film, Edit (rows as steps).",
+    "Real estate: 'Agent' -> buyer, seller, bank.",
+    "Islamic: 'Masjid' -> Quran class, food drive, youth circle.",
+    "Kids / school: 'Teacher' -> three classes."
+   ],
+   "example": {
+    "moment": "link_rows",
+    "start_ms": 7000,
+    "duration_ms": 2400,
+    "params": {
+     "node_label": "You",
+     "rows": [
+      {
+       "title": "Northfield Coffee",
+       "note": "Needs edits"
+      },
+      {
+       "title": "Loop Agency",
+       "note": "Needs edits"
+      }
+     ]
+    }
+   }
+  },
+  "count_grid": {
+   "when": "A count of people or things over time: students taught, members, meals served, days done.",
+   "how": "size 0.42-0.5 of the width, lower left beside the speaker (x 0.3-0.4, y 0.72-0.8); the number counts over count_ms 1200-1800 while the dot grid fills; axis labels = the time span. 2-3 s.",
+   "why": "Many dots make a big number feel big; the count gives the exact figure.",
+   "where": "Proof lines ('I've coached 1,500 editors'); business, education, charity, fitness.",
+   "not_when": "Small numbers (under 20 - use value_ring); over the face. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Education: 1,500+ students in two years.",
+    "Charity: 10,000 meals served.",
+    "Fitness: 365 workouts in a year (axis Jan - Dec).",
+    "Islamic: 600 hifz students (axis Year 1, Year 2).",
+    "Apps: 50K downloads."
+   ],
+   "example": {
+    "moment": "count_grid",
+    "start_ms": 10000,
+    "duration_ms": 2600,
+    "params": {
+     "to": 1500,
+     "suffix": "+",
+     "label": "editors coached",
+     "axis": [
+      "Year 1",
+      "Year 2"
+     ]
+    }
+   }
+  },
+  "phone_stage": {
+   "when": "The talk names a page, profile, brand or online presence; a full-screen break from the face.",
+   "how": "Full screen (a stage in one colour) for 2-3.5 s, entered by a hard cut and left by a zoom whip; the phone (size 0.5-0.58 of the width) slides in from the side in 320 ms; words above it build one by one (the newest grey), the last idea in the cream serif.",
+   "why": "One clear stage once a video resets attention and shows the idea as a real-looking page.",
+   "where": "The centre of a Short (about 45-60 % in), once; business, creators, tech, marketing.",
+   "not_when": "More than once a video or longer than 4 s; a real app's look, logo or name. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "clip.transform",
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Creators: 'a high-quality personal brand' with a profile page.",
+    "Business: a shop's page with its numbers.",
+    "Education: a course page.",
+    "Islamic: a masjid's or madrasa's page (generic, no real app).",
+    "Real estate: an agent's profile."
+   ],
+   "example": {
+    "moment": "phone_stage",
+    "start_ms": 14500,
+    "duration_ms": 3000,
+    "params": {
+     "lines": [
+      {
+       "text": "just a high quality",
+       "at_ms": 600
+      },
+      {
+       "text": "personal brand",
+       "at_ms": 2400,
+       "serif": true
+      }
+     ]
+    }
+   }
+  },
+  "notice_stack": {
+   "when": "People reach out or questions arrive: messages, enquiries, viewer questions, reminders, dua requests, orders.",
+   "how": "size 0.6-0.7 of the width, lower middle (y 0.7-0.8); the header first, rows step_ms 500-900 apart, sliding up 20 px with a fade. 2-3 s.",
+   "why": "Shows demand: the viewer sees the result (messages coming) instead of hearing about it.",
+   "where": "The 'they will find you' or 'people ask me' line; business, podcasts, education, Islamic Q&A.",
+   "not_when": "Real people's private messages or names; over the face; Quran text in a row. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment link_rows"
+   ],
+   "use_cases": [
+    "Business: client enquiries ('Loved your reels. Open to a monthly retainer?').",
+    "Podcasts: viewer questions for the next episode.",
+    "Islamic: viewer questions ('How do I pray on a plane?') or dua requests.",
+    "Shops: new orders.",
+    "Health: appointment reminders."
+   ],
+   "example": {
+    "moment": "notice_stack",
+    "start_ms": 19000,
+    "duration_ms": 2800,
+    "params": {
+     "header": "Inquiries",
+     "rows": [
+      {
+       "name": "Loop Agency",
+       "text": "Rates?",
+       "tag": "now"
+      }
+     ]
+    }
+   }
+  },
+  "day_grid": {
+   "when": "A number of days, a challenge, a streak or a plan: 30 days of posting, Ramadan's 30 days, a 40-day habit.",
+   "how": "size 0.45-0.5 of the width, lower middle (y 0.72-0.8); tiles fill over fill_ms 1500-2500 from fill_start_ms; the n/total count follows; 2.5-3.5 s.",
+   "why": "The filling grid makes a long effort feel doable, one day at a time.",
+   "where": "The promise or challenge line; motivation, fitness, education, Islamic (Ramadan, a hifz plan).",
+   "not_when": "Over the face; more than 60 days (use count_grid). In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Creators: 'post every day for 30 days'.",
+    "Islamic: Ramadan 30 days (title 'Ramadan').",
+    "Fitness: 'a 21-day plan' (days 21, columns 7).",
+    "Learning: '40 days of Urdu'.",
+    "Kids: a reading streak."
+   ],
+   "example": {
+    "moment": "day_grid",
+    "start_ms": 23000,
+    "duration_ms": 3000,
+    "params": {
+     "title": "Next 30 days",
+     "days": 30,
+     "filled": 24
+    }
+   }
+  },
+  "card_row": {
+   "when": "A series of videos, posts, lessons or episodes: a playlist, a course's parts, results of posting.",
+   "how": "size 0.6-0.7 of the width, lower middle (y 0.72-0.8); cards pop left to right step_ms 100-150 apart; captions under each (views, Part 1..5, a date); the label counts from -> to. 1.5-2.5 s.",
+   "why": "Shows the result of steady work as a row of things already made.",
+   "where": "The ending or the results line; creators, education, podcasts, Islamic series.",
+   "not_when": "Real thumbnails of other people's videos; over the face. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment day_grid"
+   ],
+   "use_cases": [
+    "Creators: five posts with view counts.",
+    "Courses: Part 1 - Part 5.",
+    "Podcasts: the last five episodes.",
+    "Islamic: a Seerah series, episode by episode.",
+    "Travel: five days of a trip."
+   ],
+   "example": {
+    "moment": "card_row",
+    "start_ms": 28000,
+    "duration_ms": 1800,
+    "params": {
+     "label": "Posts",
+     "from": 18,
+     "to": 22,
+     "captions": [
+      "644 views",
+      "332 views",
+      "778 views",
+      "1.2K views",
+      "778 views"
+     ]
+    }
+   }
+  },
+  "inverted_word": {
+   "when": "One contrast word turns the talk: BUT, LEKIN (لیکن), STOP, WAIT, NO, NOW.",
+   "how": "size 0.04-0.06 of the width (the caption line, y 0.6-0.66), on a jump cut; 300-600 ms; pops in 120 ms; nothing else new at the same moment.",
+   "why": "The inverted box is the loudest caption: it marks the turn without a sound effect.",
+   "where": "Once or twice a video, on the turn word; every kind of talk.",
+   "not_when": "More than twice a video; ordinary words. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "timeline.extract",
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Business: 'BUT' before the solution.",
+    "Urdu talks: 'لیکن' at the turn.",
+    "Safety / health: 'STOP' before a warning.",
+    "Motivation: 'NOW' on the call to act.",
+    "Kids: 'WAIT' before the surprise."
+   ],
+   "example": {
+    "moment": "inverted_word",
+    "start_ms": 22300,
+    "duration_ms": 450,
+    "params": {
+     "text": "BUT"
+    }
+   }
+  },
+  "select_line": {
+   "when": "Two or three words should be marked as THE topic (a job title, a product name) without a colour.",
+   "how": "size = the phrase's width (0.3-0.55 of the width), just under the caption line; draws in draw_ms 250-400; holds until the caption changes.",
+   "why": "A drawn line points the eye at the words like a pen would.",
+   "where": "The hook's second second, or a named term; education, tech, business.",
+   "not_when": "Under every caption; under Quran or hadith text. In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment word_captions"
+   ],
+   "use_cases": [
+    "Tech: under 'video editor'.",
+    "Education: under a new term.",
+    "Islamic: under 'sabr' in an Urdu talk (direction rtl).",
+    "Cooking: under the dish's name.",
+    "News: under a place name."
+   ],
+   "example": {
+    "moment": "select_line",
+    "start_ms": 1500,
+    "duration_ms": 900,
+    "params": {
+     "size": 0.42
+    }
+   }
+  },
+  "word_captions": {
+   "when": "Every talking video: captions that build word by word, with one key word per line in a calm serif.",
+   "how": "size 0.04-0.05 of the width (small bold sans) at chest height (y 0.58-0.66); 1-3 words a card; the key word key_size 0.09-0.12 in cream italic serif under (or over) the line; words fade up 100 ms on their spoken time.",
+   "why": "Small captions keep the face free; the serif key word gives each line one thing to remember.",
+   "where": "The whole talk; Shorts, Reels, podcasts' clips, long videos' best parts.",
+   "not_when": "Over Quran verses (use Quran captions); a key word on every card (one in two or three). In an Islamic video: never over recitation, a verse, a hadith or a dua (the command refuses it).",
+   "pairs_with": [
+    "graphic.insert_ui_moment inverted_word"
+   ],
+   "use_cases": [
+    "Business and creators: Shorts captions.",
+    "Education: lesson clips.",
+    "Islamic: Bayan clips in English or Urdu (Urdu keeps Nastaliq).",
+    "Podcasts: best moments.",
+    "Family and travel: a few soft words."
+   ],
+   "example": {
+    "moment": "word_captions",
+    "start_ms": 0,
+    "duration_ms": 3000,
+    "params": {
+     "cards": [
+      {
+       "start_ms": 0,
+       "end_ms": 1500,
+       "words": [
+        [
+         "make",
+         0
+        ],
+        [
+         "money",
+         400
+        ]
+       ],
+       "key": 1
+      }
+     ]
+    }
+   }
+  }
+ }
+}

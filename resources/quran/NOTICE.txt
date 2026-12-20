@@ -1,0 +1,37 @@
+Quran text: Tanzil Project - https://tanzil.net
+
+The file quran-uthmani.xml in this folder is the Tanzil Quran Text (Uthmani, Version 1.1), downloaded unchanged
+from https://tanzil.net/download/ on 13 November 2026. It is NOT part of Cutroom Local's GPL-licensed code and is
+not under the GPL: it is a separate data file shipped beside the program under Tanzil's own terms below. Cutroom
+never changes it; a test checks its SHA-256 (docs/research/QURAN_TEXT.md).
+
+Tanzil's notice, as it appears in the file:
+
+# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK
+#====================================================================
+#
+#  Tanzil Quran Text (Uthmani, Version 1.1)
+#  Copyright (C) 2007-2026 Tanzil Project
+#  License: Creative Commons Attribution 3.0
+#
+#  This copy of the Quran text is carefully produced, highly 
+#  verified and continuously monitored by a group of specialists 
+#  at Tanzil Project.
+#
+#  TERMS OF USE:
+#
+#  - Permission is granted to copy and distribute verbatim copies 
+#    of this text, but CHANGING IT IS NOT ALLOWED.
+#
+#  - This Quran text can be used in any website or application, 
+#    provided that its source (Tanzil Project) is clearly indicated, 
+#    and a link is made to tanzil.net to enable users to keep
+#    track of changes.
+#
+#  - This copyright notice shall be included in all verbatim copies 
+#    of the text, and shall be reproduced appropriately in all files 
+#    derived from or containing substantial portion of this text.
+#
+#  Please check updates at: http://tanzil.net/updates/
+#
+#====================================================================

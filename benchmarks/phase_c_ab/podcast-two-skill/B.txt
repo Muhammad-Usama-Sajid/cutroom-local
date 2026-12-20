@@ -1,0 +1,25 @@
+podcast on 'podcast-two'
+
+Show whoever speaks.
+
+1. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 0}
+   The host speaks.
+2. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 8000}
+   The guest speaks.
+3. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 20500}
+   The host speaks.
+4. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 26500}
+   The guest speaks.
+5. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 41000}
+   The host speaks.
+6. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 43000}
+   The guest speaks.
+7. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 52000}
+   The host speaks.

@@ -1,0 +1,439 @@
+{
+ "what": "Export of the owner's 21 s family clip (copy of fam.mp4: 4K vertical 2160x4096 H.264, 30 fps) at 1080x2048 with h264_nvenc through main_window.export_work (content check included). 'plain': the clip alone; 'full': the edit brain's project live2-1803 (4 motion-title compositions, 6 ThorVG overlays, a punch-in Transform). 'old' = the engine at HEAD d9738ab, 'new' = with EXPORTFAST's changes; run alternately, both at normal priority, each started when the graphics card was idle.",
+ "pc": "i7-9750H 6 cores / 12 threads, 32 GB, RTX 2060 (driver 621.24), FFmpeg 9.0.2",
+ "load": "NOT quiet: a full test suite (D:/projects/check-speed), helper BRAIN's Ollama runs and EXPORTFAST's own test modules ran at the same time; the processor was at about 100 % for every run.",
+ "summary": {
+  "old plain": {
+   "export_s": [
+    61.39,
+    34.7,
+    37.73
+   ],
+   "median_export_s": 37.73,
+   "ffmpeg_cpu_s": [
+    160.4,
+    138.0,
+    140.1
+   ],
+   "cpu_load_mean_percent": [
+    100,
+    100,
+    100
+   ],
+   "gpu_use_mean_percent": [
+    2,
+    2,
+    3
+   ]
+  },
+  "old full": {
+   "export_s": [
+    261.58,
+    214.53,
+    235.55
+   ],
+   "median_export_s": 235.55,
+   "ffmpeg_cpu_s": [
+    974.5,
+    944.3,
+    955.3
+   ],
+   "cpu_load_mean_percent": [
+    100,
+    100,
+    100
+   ],
+   "gpu_use_mean_percent": [
+    6,
+    2,
+    3
+   ]
+  },
+  "new plain": {
+   "export_s": [
+    59.31,
+    47.74,
+    26.36
+   ],
+   "median_export_s": 47.74,
+   "ffmpeg_cpu_s": [
+    108.1,
+    105.7,
+    90.4
+   ],
+   "cpu_load_mean_percent": [
+    100,
+    100,
+    100
+   ],
+   "gpu_use_mean_percent": [
+    20,
+    6,
+    2
+   ]
+  },
+  "new full": {
+   "export_s": [
+    182.32,
+    131.23,
+    104.22
+   ],
+   "median_export_s": 131.23,
+   "ffmpeg_cpu_s": [
+    233.9,
+    249.4,
+    235.2
+   ],
+   "cpu_load_mean_percent": [
+    100,
+    100,
+    100
+   ],
+   "gpu_use_mean_percent": [
+    12,
+    12,
+    12
+   ]
+  }
+ },
+ "rows": [
+  {
+   "engine": "new",
+   "mode": "plain",
+   "round": 0,
+   "export_s": 59.31,
+   "ffmpeg_cpu_s": 108.1,
+   "priority": "normal",
+   "wall_s": 86.3,
+   "waited_for_idle_gpu_s": 9,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 20,
+   "other_gpu_apps": [
+    "llama-server.exe"
+   ],
+   "runs": [
+    0.34,
+    26.58,
+    27.38,
+    27.93,
+    12.51,
+    12.42,
+    17.61,
+    0.85
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "new",
+   "mode": "full",
+   "round": 0,
+   "export_s": 182.32,
+   "ffmpeg_cpu_s": 233.9,
+   "priority": "normal",
+   "wall_s": 193.8,
+   "waited_for_idle_gpu_s": 22,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 12,
+   "other_gpu_apps": [
+    "llama-server.exe",
+    "msedge.exe"
+   ],
+   "runs": [
+    1.17,
+    47.89,
+    48.21,
+    55.39,
+    57.93,
+    95.45,
+    104.97,
+    1.89
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "plain",
+   "round": 0,
+   "export_s": 61.39,
+   "ffmpeg_cpu_s": 160.4,
+   "priority": "normal",
+   "wall_s": 98.5,
+   "waited_for_idle_gpu_s": 9,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 2,
+   "other_gpu_apps": [
+    "llama-server.exe",
+    "msedge.exe"
+   ],
+   "runs": [
+    0.29,
+    31.63,
+    32.25,
+    32.35,
+    20.93,
+    22.63,
+    23.44,
+    0.68
+   ],
+   "hw": false,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "full",
+   "round": 0,
+   "export_s": 261.58,
+   "ffmpeg_cpu_s": 974.5,
+   "priority": "normal",
+   "wall_s": 268.9,
+   "waited_for_idle_gpu_s": 7,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 6,
+   "other_gpu_apps": [
+    "msedge.exe"
+   ],
+   "runs": [
+    0.88,
+    35.94,
+    51.79,
+    122.53,
+    89.67,
+    104.7,
+    130.17,
+    0.76
+   ],
+   "hw": false,
+   "error": null
+  },
+  {
+   "engine": "new",
+   "mode": "plain",
+   "round": 1,
+   "export_s": 47.74,
+   "ffmpeg_cpu_s": 105.7,
+   "priority": "normal",
+   "wall_s": 56.9,
+   "waited_for_idle_gpu_s": 35,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 6,
+   "other_gpu_apps": [
+    "msedge.exe",
+    "whisper-cli.exe"
+   ],
+   "runs": [
+    0.34,
+    15.89,
+    16.92,
+    18.85,
+    9.98,
+    18.92,
+    16.47,
+    1.5
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "new",
+   "mode": "full",
+   "round": 1,
+   "export_s": 131.23,
+   "ffmpeg_cpu_s": 249.4,
+   "priority": "normal",
+   "wall_s": 141.4,
+   "waited_for_idle_gpu_s": 32,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 12,
+   "other_gpu_apps": [
+    "msedge.exe"
+   ],
+   "runs": [
+    0.3,
+    54.99,
+    62.54,
+    96.47,
+    34.51,
+    56.46,
+    21.39,
+    0.64
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "plain",
+   "round": 1,
+   "export_s": 34.7,
+   "ffmpeg_cpu_s": 138.0,
+   "priority": "normal",
+   "wall_s": 46.3,
+   "waited_for_idle_gpu_s": 7,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 2,
+   "other_gpu_apps": [
+    "msedge.exe"
+   ],
+   "runs": [
+    0.56,
+    14.0,
+    14.04,
+    14.4,
+    10.72,
+    10.98,
+    13.29,
+    0.78
+   ],
+   "hw": false,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "full",
+   "round": 1,
+   "export_s": 214.53,
+   "ffmpeg_cpu_s": 944.3,
+   "priority": "normal",
+   "wall_s": 225.4,
+   "waited_for_idle_gpu_s": 7,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 2,
+   "other_gpu_apps": [
+    "copilotapp.exe",
+    "msedge.exe"
+   ],
+   "runs": [
+    0.72,
+    37.64,
+    49.24,
+    62.38,
+    103.67,
+    68.91,
+    106.8,
+    0.91
+   ],
+   "hw": false,
+   "error": null
+  },
+  {
+   "engine": "new",
+   "mode": "plain",
+   "round": 2,
+   "export_s": 26.36,
+   "ffmpeg_cpu_s": 90.4,
+   "priority": "normal",
+   "wall_s": 35.3,
+   "waited_for_idle_gpu_s": 17,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 2,
+   "other_gpu_apps": [],
+   "runs": [
+    0.23,
+    9.61,
+    9.69,
+    9.9,
+    9.96,
+    10.26,
+    10.48,
+    0.8
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "new",
+   "mode": "full",
+   "round": 2,
+   "export_s": 104.22,
+   "ffmpeg_cpu_s": 235.2,
+   "priority": "normal",
+   "wall_s": 110.6,
+   "waited_for_idle_gpu_s": 7,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 12,
+   "other_gpu_apps": [],
+   "runs": [
+    0.83,
+    33.28,
+    41.3,
+    61.81,
+    43.0,
+    37.53,
+    30.66,
+    0.74
+   ],
+   "hw": true,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "plain",
+   "round": 2,
+   "export_s": 37.73,
+   "ffmpeg_cpu_s": 140.1,
+   "priority": "normal",
+   "wall_s": 50.9,
+   "waited_for_idle_gpu_s": 8,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 3,
+   "other_gpu_apps": [
+    "whisper-cli.exe"
+   ],
+   "runs": [
+    0.46,
+    15.47,
+    16.63,
+    22.5,
+    12.21,
+    16.29,
+    9.95,
+    1.49
+   ],
+   "hw": false,
+   "error": null
+  },
+  {
+   "engine": "old",
+   "mode": "full",
+   "round": 2,
+   "export_s": 235.55,
+   "ffmpeg_cpu_s": 955.3,
+   "priority": "normal",
+   "wall_s": 245.9,
+   "waited_for_idle_gpu_s": 38,
+   "cpu_load_mean": 100,
+   "gpu_use_mean": 3,
+   "other_gpu_apps": [
+    "whisper-cli.exe"
+   ],
+   "runs": [
+    0.35,
+    37.99,
+    46.52,
+    72.23,
+    124.95,
+    81.36,
+    117.81,
+    0.67
+   ],
+   "hw": false,
+   "error": null
+  }
+ ],
+ "profile_before": {
+  "plain": "6 parts side by side, each decoding the 4K H.264 on the processor (about 45 s of CPU for 21 s of video); parts at below-normal priority wait for every other program (19-25 s vs 3.5-4.3 s for the same 4 s FFmpeg job on a busy PC)",
+  "full": "the punch-in Transform counts frames, so every part decoded, fitted and warped the clip from its In point: part times grew 38, 49, 65, 83, 200, 202 s; title-card layers whose Transform only fades but has a moved anchor kept the whole 1080x2048 canvas, so their Draw On / typed reveal ran per pixel on every frame (the last parts: 400-450 s of CPU each alone); the warp ran on every frame although the punch-in rests at scale 1 most of the clip",
+  "not_engine": "ThorVG overlays are piped at 2160x4096 RGBA and shrunk in FFmpeg (motion_overlay.py, not this helper's file); the content check after the export took 1.5-5 s"
+ },
+ "after_changes": [
+  "sprite boxes for anchor-only Transforms (sprite_layers, fast_effects.still_identity)",
+  "keyed Transform warp gated off on identity frames (fast_effects.moving_frames)",
+  "render parts drop earlier frames of a frame-counted clip after the CFR step (media_engine._counted_skip)",
+  "NVDEC decode of large 8-bit H.264/H.265 after a framemd5 decode test, not when the card is busy, retry without it (hardware.decode_test, card_busy, media_engine._hardware_decodable)",
+  "Export Media renders at normal priority (render_project foreground=True from main_window.export_work)",
+  "export parts cut by estimated cost and the costliest started first (media_engine._balanced_windows)"
+ ],
+ "identity_checks": "framemd5 of the footage graph with and without each change: identical for all 697 frames (gate), 120/120 (part skip), 697/697 and 120/120 (NVDEC)"
+}

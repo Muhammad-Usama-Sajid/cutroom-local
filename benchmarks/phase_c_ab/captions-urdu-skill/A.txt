@@ -1,0 +1,13 @@
+captions on 'captions-urdu'
+
+Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.
+
+1. captions.insert_template
+   {"payload": {"graphic": {"kind": "text", "text": "Caption", "x": 96, "y": 822, "width": 1728, "height": 225, "font_family": "Noto Nastaliq Urdu", "font_size": 63, "alignment": "center", "stroke_width": 2, "stroke_color": "#000000"}, "effects": []}, "cues": [[400, 2493, "آج صبر کی بات کریں"], [3143, 6199, "إِنَّ مَعَ الْعُسْرِ يُسْرًا"], [7099, 9579, "مشکل کے ساتھ آسانی ہے"], [10400, 12783, "اللہ ق ...}
+   Phrase-long Urdu captions; the Arabic verses stand alone.
+2. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+3. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

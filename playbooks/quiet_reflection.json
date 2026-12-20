@@ -1,0 +1,39 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "quiet_reflection",
+  "title": "Quiet Reflection",
+  "best_for": "A calm reminder, a recitation clip or quiet home footage: slow pictures, one idea on screen, nothing that bounces or flashes.",
+  "kinds": ["recitation", "family_moment", "other"],
+  "beats": [
+    {"id": "hook", "seconds": [0, 3], "say": "A calm, beautiful image or the first words."},
+    {"id": "build", "seconds": [5, 60], "say": "Slow pictures, one idea at a time."},
+    {"id": "close", "seconds": [2, 4], "say": "A quiet last image; a silent end."}
+  ],
+  "families": ["framing", "overlays", "look", "sound"],
+  "moves": ["keep", "slow_push", "title", "closing_line", "nasheed_bed"],
+  "budgets": {
+    "visual_changes_per_min": 12,
+    "overlays_at_once": 1,
+    "graphics_per_min": 3,
+    "punch_ins_per_min": 0,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 4000,
+    "max_quiet_ms": 0
+  },
+  "timing": {"title_ms": 3500, "emphasis_ms": 3000, "icon_ms": 2400, "lower_third_ms": 3000, "closing_ms": 3500,
+             "punch_ms": 0, "cold_open_ms": 0, "pause_max_ms": 0, "pause_keep_ms": 0, "weak_min_ms": 1500},
+  "placement": {"anchor": ["key_moment", "shot_change"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "first", "emphasis": "none", "icon": "none", "words": "phrase_bank"},
+  "look": {"zoom_to": 1.03, "punch_to": 1.0, "sparkles": "none"},
+  "crafts": {"fillers": false, "audio_clean": "none",
+             "colour": {"balance": true, "look": {"saturation": 0.95, "contrast": 0.97}},
+             "transitions": {"kinds": ["cross_dissolve"], "duration_ms": 800, "per_min": 3, "min_gap_ms": 8000},
+             "sfx": {"per_min": 0},
+             "music": {"nasheed": "auto", "music": "asked", "under_speech_db": -20, "mood": "calm"}},
+  "phrases": {
+    "title": {"en": "A quiet moment", "ur": "سکون کے لمحے"},
+    "closing": {"en": "Alhamdulillah", "ur": "الحمدللہ"}
+  }
+}

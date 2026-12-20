@@ -1,0 +1,31 @@
+podcast on 'podcast-two'
+
+The members the approved plan needs. Editor: Wide to open and close, the speaker's close-up before each turn, both voices level. Audio: Wide to open and close, the speaker's close-up before each turn, both voices level.
+
+1. multicam.cut_to_angle
+   {"track_id": "bfd51c6293cd450ca53db29cff20c91d", "at_ms": 0}
+   Open on the wide shot for the host's welcome.
+2. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 7950}
+   The guest starts speaking.
+3. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 20450}
+   The host starts speaking.
+4. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 26450}
+   The guest starts speaking.
+5. multicam.cut_to_angle
+   {"track_id": "bfd51c6293cd450ca53db29cff20c91d", "at_ms": 40339}
+   The host's short reply stays on the wide shot (a close-up would be under 2 s).
+6. multicam.cut_to_angle
+   {"track_id": "v2", "at_ms": 42950}
+   The guest starts speaking.
+7. multicam.cut_to_angle
+   {"track_id": "v1", "at_ms": 51950}
+   The host starts speaking.
+8. multicam.cut_to_angle
+   {"track_id": "bfd51c6293cd450ca53db29cff20c91d", "at_ms": 57997}
+   End on the wide shot after the last word.
+9. audio.clip
+   {"clip_id": "edc130ba300742fc96cb77d3a51d31e7", "gain_db": 6.0}
+   The guest's microphone is 6 dB under the host's: matched.

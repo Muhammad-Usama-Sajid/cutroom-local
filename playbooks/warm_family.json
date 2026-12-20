@@ -1,0 +1,44 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "warm_family",
+  "title": "Warm Family",
+  "best_for": "A family or home moment with little or no talk: a meal, a visit, Eid at home. The pictures and the natural sound tell the story.",
+  "kinds": ["family_moment"],
+  "beats": [
+    {"id": "hook", "seconds": [1.5, 3], "say": "Open on the best image (a smile, steam, a child), not on the setup."},
+    {"id": "setup", "seconds": [2, 5], "say": "Where we are: the table, the room, the light."},
+    {"id": "build", "seconds": [4, 12], "say": "Details and the human moment, one after another."},
+    {"id": "payoff", "seconds": [2.5, 4], "say": "Everyone together: hold it longest."},
+    {"id": "close", "seconds": [1, 3], "say": "A warm last image; one short line at most."}
+  ],
+  "families": ["structure", "framing", "overlays", "icons", "look", "sound"],
+  "moves": ["keep", "trim_weak", "hook_first", "slow_push", "title", "icon_accent", "lower_third", "closing_line",
+            "sparkles", "nasheed_bed"],
+  "budgets": {
+    "visual_changes_per_min": 30,
+    "overlays_at_once": 1,
+    "graphics_per_min": 9,
+    "punch_ins_per_min": 0,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 1200,
+    "max_quiet_ms": 5000
+  },
+  "timing": {"title_ms": 3000, "emphasis_ms": 2600, "icon_ms": 2000, "lower_third_ms": 3000, "closing_ms": 3000,
+             "punch_ms": 1800, "cold_open_ms": 2200, "pause_max_ms": 0, "pause_keep_ms": 0, "weak_min_ms": 1000,
+             "sparkles_ms": 3500},
+  "placement": {"anchor": ["key_moment", "shot_change"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "best_moment", "emphasis": "top_moments", "icon": "keyword", "words": "phrase_bank"},
+  "look": {"zoom_to": 1.05, "punch_to": 1.0, "sparkles": "payoff"},
+  "crafts": {"fillers": false, "audio_clean": "none",
+             "colour": {"balance": true, "look": {"temperature": 0.05, "saturation": 1.05}},
+             "transitions": {"kinds": ["cross_dissolve"], "duration_ms": 500, "per_min": 4, "min_gap_ms": 6000},
+             "sfx": {"per_min": 0},
+             "music": {"nasheed": "auto", "music": "asked", "under_speech_db": -18, "mood": "emotional"}},
+  "phrases": {
+    "title": {"en": "Family time", "ur": "گھر کی رونق"},
+    "label": {"en": "Together", "ur": "سب ساتھ"},
+    "closing": {"en": "Alhamdulillah", "ur": "الحمدللہ"}
+  }
+}

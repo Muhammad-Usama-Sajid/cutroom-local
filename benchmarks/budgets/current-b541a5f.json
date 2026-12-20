@@ -1,0 +1,317 @@
+{
+ "label": "current-b541a5f",
+ "time": "2026-11-06 04:24:51",
+ "quick": false,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "b541a5f",
+  "uncommitted_changes": false,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "True"
+ },
+ "runs_per_budget": {
+  "startup": 5,
+  "open_hour": 3,
+  "paused": 3,
+  "live": 2,
+  "scrub": 3,
+  "drag": 3,
+  "memory": 1
+ },
+ "metrics": {
+  "startup_s": {
+   "median": 0.8576,
+   "runs": [
+    0.9389,
+    1.0119,
+    0.797,
+    0.7531,
+    0.8576
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "open_hour_s": {
+   "median": 0.3811,
+   "runs": [
+    0.4279,
+    0.378,
+    0.3811
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "open_hour_first_frame_s": {
+   "median": 1.1097,
+   "runs": [
+    1.2571,
+    1.1097,
+    1.0881
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "paused_cold_ms": {
+   "median": 648.309,
+   "runs": [
+    648.309,
+    505.9201,
+    650.4084
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "paused_new_frame_ms": {
+   "median": 812.7778,
+   "runs": [
+    1055.2947,
+    677.8831,
+    812.7778
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "paused_cached_ms": {
+   "median": 22.3826,
+   "runs": [
+    23.444,
+    18.6056,
+    22.3826
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "live_540p_fps": {
+   "median": 29.4707,
+   "runs": [
+    29.6762,
+    29.2652
+   ],
+   "unit": "fps",
+   "better": "higher"
+  },
+  "live_540p_first_frame_ms": {
+   "median": 1018.6892,
+   "runs": [
+    1088.1991,
+    949.1793
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "live_1080p_fps": {
+   "median": 12.2648,
+   "runs": [
+    14.1727,
+    10.357
+   ],
+   "unit": "fps",
+   "better": "higher"
+  },
+  "live_1080p_first_frame_ms": {
+   "median": 1969.2978,
+   "runs": [
+    1704.434,
+    2234.1615
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "scrub_settle_ms": {
+   "median": 706.3767,
+   "runs": [
+    888.6342,
+    706.3767,
+    675.4981
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "scrub_frames_shown": {
+   "median": 3.0,
+   "runs": [
+    3.0,
+    3.0,
+    3.0
+   ],
+   "unit": "frames",
+   "better": "higher"
+  },
+  "clip_drag_ms": {
+   "median": 53.4664,
+   "runs": [
+    50.4537,
+    62.5895,
+    53.4664
+   ],
+   "unit": "ms",
+   "better": "lower"
+  },
+  "memory_idle_mb": {
+   "median": 109.9102,
+   "runs": [
+    109.9102
+   ],
+   "unit": "MB",
+   "better": "lower"
+  },
+  "memory_playback_peak_mb": {
+   "median": 455.5078,
+   "runs": [
+    455.5078
+   ],
+   "unit": "MB",
+   "better": "lower"
+  },
+  "memory_playback_frames": {
+   "median": 170.0,
+   "runs": [
+    170.0
+   ],
+   "unit": "frames",
+   "better": "higher"
+  }
+ },
+ "errors": [],
+ "comparison": {
+  "baseline": "baseline-2026-11-06-interactive",
+  "threshold_percent": 5.0,
+  "rows": [
+   {
+    "metric": "startup_s",
+    "unit": "s",
+    "baseline": 1.032,
+    "current": 0.8576,
+    "worse_percent": -16.9,
+    "status": "ok"
+   },
+   {
+    "metric": "open_hour_s",
+    "unit": "s",
+    "baseline": 0.4009,
+    "current": 0.3811,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "open_hour_first_frame_s",
+    "unit": "s",
+    "baseline": 1.4185,
+    "current": 1.1097,
+    "worse_percent": -21.8,
+    "status": "ok"
+   },
+   {
+    "metric": "paused_cold_ms",
+    "unit": "ms",
+    "baseline": 424.9904,
+    "current": 488.931,
+    "worse_percent": 52.5,
+    "status": "REGRESSION"
+   },
+   {
+    "metric": "paused_new_frame_ms",
+    "unit": "ms",
+    "baseline": 864.3347,
+    "current": 812.7778,
+    "worse_percent": -6.0,
+    "status": "ok"
+   },
+   {
+    "metric": "paused_cached_ms",
+    "unit": "ms",
+    "baseline": 25.0661,
+    "current": 22.3826,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "live_540p_fps",
+    "unit": "fps",
+    "baseline": 28.8148,
+    "current": 29.4707,
+    "worse_percent": -2.3,
+    "status": "ok"
+   },
+   {
+    "metric": "live_540p_first_frame_ms",
+    "unit": "ms",
+    "baseline": 2078.2413,
+    "current": 1018.6892,
+    "worse_percent": -51.0,
+    "status": "ok"
+   },
+   {
+    "metric": "live_1080p_fps",
+    "unit": "fps",
+    "baseline": 10.0771,
+    "current": 12.2648,
+    "worse_percent": -21.7,
+    "status": "ok"
+   },
+   {
+    "metric": "live_1080p_first_frame_ms",
+    "unit": "ms",
+    "baseline": 6873.9533,
+    "current": 1969.2978,
+    "worse_percent": -71.4,
+    "status": "ok"
+   },
+   {
+    "metric": "scrub_settle_ms",
+    "unit": "ms",
+    "baseline": 759.5419,
+    "current": 706.3767,
+    "worse_percent": -7.0,
+    "status": "ok"
+   },
+   {
+    "metric": "scrub_frames_shown",
+    "unit": "frames",
+    "baseline": 4.0,
+    "current": 3.0,
+    "worse_percent": 25.0,
+    "status": "ok (not confirmed)"
+   },
+   {
+    "metric": "clip_drag_ms",
+    "unit": "ms",
+    "baseline": 53.3173,
+    "current": 53.4664,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "memory_idle_mb",
+    "unit": "MB",
+    "baseline": 111.8164,
+    "current": 109.9102,
+    "worse_percent": 0.0,
+    "status": "ok"
+   },
+   {
+    "metric": "memory_playback_peak_mb",
+    "unit": "MB",
+    "baseline": 444.4922,
+    "current": 455.5078,
+    "worse_percent": 2.5,
+    "status": "ok"
+   },
+   {
+    "metric": "memory_playback_frames",
+    "unit": "frames",
+    "baseline": 180.0,
+    "current": 170.0,
+    "worse_percent": 5.6,
+    "status": "ok (not confirmed)"
+   }
+  ],
+  "regressions": [
+   "paused_cold_ms"
+  ]
+ }
+}

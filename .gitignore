@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Installer build outputs (build_installer.py)
+/build/
+/dist/
+
+# OS artifacts
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor/app temporary artifacts (previews, frames, temp exports)
+*.tmp
+*.log
+.cutroom-*
+*.cutroom-*
+
+# User-supplied real footage stays local and must not be committed.
+/test_media/
+
+# Generated/synthetic media produced by test runs are written to the system
+# temp directory and are not expected in the repo; review any media added
+# here manually before staging.

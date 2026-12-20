@@ -1,0 +1,12 @@
+{
+ "id": "viral-shorts-hooks",
+ "name": "Viral Shorts hooks",
+ "description": "Makes a vertical Short hold attention: the most surprising line first, every pause cut, word-pop captions, punch-in zooms on emphasis, under 60 s, an ending that loops back into the hook.",
+ "goals": ["daily_short"],
+ "languages": ["en", "ur", "hi"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["clip.remove", "clip.reorder", "timeline.extract_many", "captions.insert_template", "clip.transform"],
+ "use_when": "A vertical Short, Reel or TikTok (under 60 seconds) cut from a talk, a Bayan or a podcast.",
+ "author": "Cutroom Local (first-party)"
+}

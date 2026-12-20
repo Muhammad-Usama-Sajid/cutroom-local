@@ -1,0 +1,4 @@
+{
+ "prefer": ["timeline.extract_many", "clip.reorder", "clip.remove", "captions.insert_template", "clip.transform"],
+ "avoid": ["transition.add", "clip.speed_ramp"]
+}

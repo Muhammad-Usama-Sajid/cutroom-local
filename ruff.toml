@@ -1,0 +1,19 @@
+# Ruff (a fast Python linter; development only, never shipped). docs/TESTING.md says how to run it.
+# A narrow rule set on purpose: only mistakes that are bugs (syntax errors, undefined names, misused comparisons).
+# The code is not reformatted with Ruff. Unused imports (F401) are a report only:
+#   ruff check --select F401 --exit-zero .
+line-length = 120
+target-version = "py313"
+extend-exclude = ["build", "dist", "test_media", "screenshots", "__pycache__"]
+
+[lint]
+select = [
+    "E9",    # syntax errors, code Python cannot read
+    "F63",   # comparisons that are always wrong (is with a literal, == None in an assert ...)
+    "F7",    # statements in the wrong place (break outside a loop, return outside a function ...)
+    "F82",   # undefined names (F821), undefined names in __all__ (F822), a local used before it is set (F823)
+]
+
+[lint.per-file-ignores]
+# The PDF content files are run by make_plan.py / make_report.py with their drawing functions already defined.
+"reports/source/*content.py" = ["F821"]

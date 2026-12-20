@@ -1,0 +1,111 @@
+{
+  "method": "Same existing UI test; only QTest.qWait polling substituted with time.sleep between app.processEvents calls. Offscreen; not a visible-app benchmark or proof of all historical outlier causes.",
+  "qtest_wait_before": [
+    [
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.6780999829061329,
+        "queue_ms": 75.98660001531243,
+        "worker_ms": 3081.2867000349797,
+        "delivery_ms": 1.6768999630585313,
+        "thread_start_ms": 17.238999949768186,
+        "render_ready_ms": 3176.196899963543,
+        "presented_ms": 3178.525199997239
+      },
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.4675000091083348,
+        "queue_ms": 98.01880002487451,
+        "worker_ms": 3065.461400023196,
+        "delivery_ms": 1.5171999693848193,
+        "thread_start_ms": 15.683199977502227,
+        "render_ready_ms": 3180.68960000528,
+        "presented_ms": 3183.4759999765083
+      }
+    ]
+  ],
+  "python_yield_after": [
+    [
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.630799971986562,
+        "queue_ms": 77.0011999993585,
+        "worker_ms": 165.52290000254288,
+        "delivery_ms": 3.7811999791301787,
+        "thread_start_ms": 1.137999992351979,
+        "render_ready_ms": 247.44730000384152,
+        "presented_ms": 255.17129997024313
+      },
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.4996000207029283,
+        "queue_ms": 80.17500001005828,
+        "worker_ms": 168.63079997710884,
+        "delivery_ms": 5.985499999951571,
+        "thread_start_ms": 1.0553000029176474,
+        "render_ready_ms": 255.8506000204943,
+        "presented_ms": 263.8658999931067
+      }
+    ],
+    [
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.6127000087872148,
+        "queue_ms": 93.669600028079,
+        "worker_ms": 165.0507000158541,
+        "delivery_ms": 3.9815999916754663,
+        "thread_start_ms": 1.21779995970428,
+        "render_ready_ms": 263.9239000272937,
+        "presented_ms": 271.33439999306574
+      },
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.6567999953404069,
+        "queue_ms": 70.65900001907721,
+        "worker_ms": 166.38399998191744,
+        "delivery_ms": 3.434700018260628,
+        "thread_start_ms": 0.9017999982461333,
+        "render_ready_ms": 241.3831000449136,
+        "presented_ms": 249.06410003313795
+      }
+    ],
+    [
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.6513000116683543,
+        "queue_ms": 72.44169997284189,
+        "worker_ms": 166.00989998551086,
+        "delivery_ms": 3.772399970330298,
+        "thread_start_ms": 0.99280005088076,
+        "render_ready_ms": 243.22130001382902,
+        "presented_ms": 250.577200029511
+      },
+      {
+        "position_ms": 0,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 0.7220999686978757,
+        "queue_ms": 85.95959999365732,
+        "worker_ms": 165.90800002450123,
+        "delivery_ms": 3.9751000003889203,
+        "thread_start_ms": 1.0044999653473496,
+        "render_ready_ms": 256.8514999584295,
+        "presented_ms": 264.457399956882
+      }
+    ]
+  ]
+}

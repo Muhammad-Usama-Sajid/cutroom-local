@@ -1,0 +1,223 @@
+{
+  "workers": 4,
+  "started": "2026-11-04 19:37:47",
+  "runs": [
+    {
+      "ms": 13063.5,
+      "battery": {
+        "BatteryStatus": 1,
+        "EstimatedChargeRemaining": 38
+      },
+      "cpu": {
+        "samples": 13,
+        "processor_performance_pct": {
+          "n": 13,
+          "median": 101.59,
+          "min": 85.84,
+          "max": 106.27,
+          "p50": 101.59,
+          "p95": 104.77
+        },
+        "frequency_mhz": {
+          "n": 13,
+          "median": 1759.0,
+          "min": 1608.0,
+          "max": 1910.0,
+          "p50": 1759.0,
+          "p95": 1910.0
+        },
+        "total_cpu_busy_pct": {
+          "n": 13,
+          "median": 74.68,
+          "min": 50.28,
+          "max": 97.11,
+          "p50": 74.68,
+          "p95": 94.78
+        }
+      },
+      "other_processes_cpu": [
+        {
+          "process": "Code",
+          "pid": 17716,
+          "cpu_s": 3.12,
+          "avg_cores": 0.2
+        },
+        {
+          "process": "Code",
+          "pid": 25848,
+          "cpu_s": 3.11,
+          "avg_cores": 0.2
+        },
+        {
+          "process": "Code",
+          "pid": 4212,
+          "cpu_s": 2.55,
+          "avg_cores": 0.17
+        },
+        {
+          "process": "Code",
+          "pid": 20640,
+          "cpu_s": 2.55,
+          "avg_cores": 0.17
+        },
+        {
+          "process": "chrome",
+          "pid": 8424,
+          "cpu_s": 1.62,
+          "avg_cores": 0.11
+        },
+        {
+          "process": "chrome",
+          "pid": 5420,
+          "cpu_s": 1.61,
+          "avg_cores": 0.1
+        }
+      ]
+    },
+    {
+      "ms": 14969.22,
+      "battery": {
+        "BatteryStatus": 1,
+        "EstimatedChargeRemaining": 38
+      },
+      "cpu": {
+        "samples": 15,
+        "processor_performance_pct": {
+          "n": 15,
+          "median": 98.94,
+          "min": 75.43,
+          "max": 103.33,
+          "p50": 98.94,
+          "p95": 100.52
+        },
+        "frequency_mhz": {
+          "n": 15,
+          "median": 1709.0,
+          "min": 1608.0,
+          "max": 1910.0,
+          "p50": 1709.0,
+          "p95": 1859.0
+        },
+        "total_cpu_busy_pct": {
+          "n": 15,
+          "median": 80.8,
+          "min": 51.1,
+          "max": 98.86,
+          "p50": 80.8,
+          "p95": 94.71
+        }
+      },
+      "other_processes_cpu": [
+        {
+          "process": "chrome",
+          "pid": 14012,
+          "cpu_s": 14.89,
+          "avg_cores": 0.86
+        },
+        {
+          "process": "chrome",
+          "pid": 11256,
+          "cpu_s": 4.31,
+          "avg_cores": 0.25
+        },
+        {
+          "process": "chrome",
+          "pid": 5420,
+          "cpu_s": 4.17,
+          "avg_cores": 0.24
+        },
+        {
+          "process": "Code",
+          "pid": 20640,
+          "cpu_s": 3.89,
+          "avg_cores": 0.23
+        },
+        {
+          "process": "Code",
+          "pid": 17716,
+          "cpu_s": 3.55,
+          "avg_cores": 0.21
+        },
+        {
+          "process": "chrome",
+          "pid": 14780,
+          "cpu_s": 1.55,
+          "avg_cores": 0.09
+        }
+      ]
+    },
+    {
+      "ms": 13843.18,
+      "battery": {
+        "BatteryStatus": 1,
+        "EstimatedChargeRemaining": 38
+      },
+      "cpu": {
+        "samples": 14,
+        "processor_performance_pct": {
+          "n": 14,
+          "median": 94.0,
+          "min": 73.22,
+          "max": 103.68,
+          "p50": 93.75,
+          "p95": 100.98
+        },
+        "frequency_mhz": {
+          "n": 14,
+          "median": 1658.5,
+          "min": 1508.0,
+          "max": 1910.0,
+          "p50": 1608.0,
+          "p95": 1910.0
+        },
+        "total_cpu_busy_pct": {
+          "n": 14,
+          "median": 72.7,
+          "min": 55.26,
+          "max": 90.73,
+          "p50": 67.98,
+          "p95": 84.86
+        }
+      },
+      "other_processes_cpu": [
+        {
+          "process": "chrome",
+          "pid": 14012,
+          "cpu_s": 6.88,
+          "avg_cores": 0.43
+        },
+        {
+          "process": "chrome",
+          "pid": 13548,
+          "cpu_s": 5.28,
+          "avg_cores": 0.33
+        },
+        {
+          "process": "chrome",
+          "pid": 5420,
+          "cpu_s": 3.11,
+          "avg_cores": 0.19
+        },
+        {
+          "process": "Code",
+          "pid": 17716,
+          "cpu_s": 2.83,
+          "avg_cores": 0.18
+        },
+        {
+          "process": "Code",
+          "pid": 20640,
+          "cpu_s": 2.11,
+          "avg_cores": 0.13
+        },
+        {
+          "process": "chrome",
+          "pid": 11256,
+          "cpu_s": 1.52,
+          "avg_cores": 0.09
+        }
+      ]
+    }
+  ],
+  "source_unchanged": true
+}

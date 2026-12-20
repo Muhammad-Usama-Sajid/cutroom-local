@@ -1,0 +1,228 @@
+{
+ "id": "podcast-two-skill",
+ "run": "2026-11-07 13:10:15",
+ "kind": "skill",
+ "skill": "podcast-multicam",
+ "skill_name": "Podcast multicam",
+ "task": "podcast-two",
+ "goal": "podcast",
+ "about": "The podcast fixture: host and guest, three synced cameras (host, guest, wide on top), a microphone each, the guest's 6 dB quieter.",
+ "question": "Which edit is better?",
+ "order": {
+  "A": "skill on",
+  "B": "skill off"
+ },
+ "sides": {
+  "A": {
+   "variant": "skill on",
+   "skill_on": true,
+   "team": false,
+   "summary": "Wide to open and close, the speaker's close-up before each turn, both voices level.",
+   "steps": [
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "Open on the wide shot for the host's welcome.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest starts speaking.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host starts speaking.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest starts speaking.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host's short reply stays on the wide shot (a close-up would be under 2 s).",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest starts speaking.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host starts speaking.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "End on the wide shot after the last word.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.clip",
+     "reason": "The guest's microphone is 6 dB under the host's: matched.",
+     "error": "",
+     "own_fix": false
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "Opens on the wide shot",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "A wide shot at least once a minute",
+     "passed": true,
+     "detail": "longest without it 32400 ms"
+    },
+    {
+     "name": "No shot shorter than 2 s",
+     "passed": true,
+     "detail": "shortest 2600 ms"
+    },
+    {
+     "name": "The speaker (or the wide shot) on screen",
+     "passed": true,
+     "detail": "100% of the speech"
+    },
+    {
+     "name": "Both voices at the same level (1.5 dB)",
+     "passed": true,
+     "detail": "host -20.0 dBFS, guest -20.0 dBFS"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 9,
+    "failed_steps": 0,
+    "own_fixes": 0,
+    "seconds": 4.7,
+    "requests": 1,
+    "prompt_characters": 18210,
+    "skill_loaded": true,
+    "skills_listed": [
+     "podcast-multicam"
+    ],
+    "checks_passed": 5,
+    "checks_total": 5,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 0
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "skill off",
+   "skill_on": false,
+   "team": false,
+   "summary": "Show whoever speaks.",
+   "steps": [
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The guest speaks.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "multicam.cut_to_angle",
+     "reason": "The host speaks.",
+     "error": "",
+     "own_fix": false
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "Opens on the wide shot",
+     "passed": false,
+     "detail": ""
+    },
+    {
+     "name": "A wide shot at least once a minute",
+     "passed": false,
+     "detail": "longest without it 60000 ms"
+    },
+    {
+     "name": "No shot shorter than 2 s",
+     "passed": true,
+     "detail": "shortest 2000 ms"
+    },
+    {
+     "name": "The speaker (or the wide shot) on screen",
+     "passed": true,
+     "detail": "100% of the speech"
+    },
+    {
+     "name": "Both voices at the same level (1.5 dB)",
+     "passed": false,
+     "detail": "host -20.0 dBFS, guest -26.0 dBFS"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 7,
+    "failed_steps": 0,
+    "own_fixes": 0,
+    "seconds": 3.1,
+    "requests": 1,
+    "prompt_characters": 14104,
+    "skill_loaded": false,
+    "skills_listed": [],
+    "checks_passed": 2,
+    "checks_total": 5,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 0
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": []
+  }
+ },
+ "proxy": "A",
+ "favoured": "skill on",
+ "favoured_side": "A"
+}

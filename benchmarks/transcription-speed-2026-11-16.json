@@ -1,0 +1,478 @@
+{
+  "date": "2026-11-16",
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+    "logical_cpus": 12,
+    "python": "3.13.17",
+    "gpu": "NVIDIA GeForce RTX 2060, 621.24"
+  },
+  "whisper_device": "graphics card when found",
+  "note": "Transcription speed on the owner's kind of media (owner's request 109; capability register rows 46 and 47).",
+  "how_made": "The 30-minute run stopped when the PC switched off (05:17) before it saved its file; its measured steps come from its log. The 5-minute talk (base) and the phone footage are their own finished runs. Every run on a busy PC (CPU load 100 % from other work), so times are upper limits.",
+  "row_46_long_talk": {
+    "talk_5_min_base": {
+      "media": {
+        "minutes": 4.8,
+        "copies": [
+          [
+            0,
+            "ia_maqsood_hasni_sawal_ka_jawab_urdu.mp3",
+            287178
+          ]
+        ],
+        "video": "720x1280 30 fps H.264, AAC 48 kHz stereo"
+      },
+      "steps": [
+        {
+          "step": "import (probe)",
+          "seconds": 0.58,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        },
+        {
+          "step": "import (add to project)",
+          "seconds": 0.0,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100
+        },
+        {
+          "step": "transcribe base",
+          "seconds": 93.74,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 20.3,
+          "gpu_use_max_pct": 42,
+          "gpu_clock_max_mhz": 1065,
+          "model": "base",
+          "round": 1,
+          "x_realtime": 3.08
+        },
+        {
+          "step": "speech map",
+          "seconds": 5.48,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 1.4,
+          "gpu_use_max_pct": 8,
+          "gpu_clock_max_mhz": 960,
+          "x_realtime": 52.62
+        },
+        {
+          "step": "captions",
+          "seconds": 0.58,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100
+        }
+      ],
+      "models": {
+        "base": {
+          "role": "Draft (base)",
+          "words": 524,
+          "lines": 66,
+          "left_out": 1,
+          "copies_in_time": {
+            "later_copy_lines": 0,
+            "found_in_time_share": null,
+            "median_time_error_ms": null
+          }
+        }
+      },
+      "captions": {
+        "captions": 66,
+        "in_order_no_overlap": true,
+        "inside_video": true
+      }
+    },
+    "talk_30_min": {
+      "media_minutes": 30.0,
+      "models": {
+        "base": "ggml-base.bin",
+        "small": "ggml-small.bin",
+        "turbo": "ggml-large-v3-turbo-q5_0.bin"
+      },
+      "steps": [
+        {
+          "step": "import (probe)",
+          "seconds": 0.22,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        },
+        {
+          "step": "import (add to project)",
+          "seconds": 0.0,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100
+        },
+        {
+          "step": "transcribe base",
+          "seconds": 324.2,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 22.9,
+          "gpu_use_max_pct": 49,
+          "gpu_clock_max_mhz": 1365,
+          "model": "base",
+          "round": 1
+        },
+        {
+          "step": "transcribe small",
+          "seconds": 360.97,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 29.6,
+          "gpu_use_max_pct": 100,
+          "gpu_clock_max_mhz": 1815,
+          "model": "small",
+          "round": 1
+        },
+        {
+          "step": "transcribe turbo",
+          "seconds": 191.57,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 18.8,
+          "gpu_use_max_pct": 51,
+          "gpu_clock_max_mhz": 1845,
+          "model": "turbo",
+          "round": 1
+        },
+        {
+          "step": "speech map",
+          "seconds": 24.87,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        },
+        {
+          "step": "captions",
+          "seconds": 0.41,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        }
+      ],
+      "x_realtime": {
+        "base": 5.6,
+        "small": 5.0,
+        "turbo": 9.4
+      }
+    },
+    "old_vs_new_1_min_excerpt": {
+      "steps": [
+        {
+          "step": "old code, transcribe base",
+          "seconds": 1316.62,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 1.6,
+          "gpu_use_max_pct": 38,
+          "gpu_clock_max_mhz": 960,
+          "model": "base",
+          "code": "old"
+        },
+        {
+          "step": "new code, transcribe base",
+          "seconds": 15.21,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 14.6,
+          "gpu_use_max_pct": 42,
+          "gpu_clock_max_mhz": 960,
+          "model": "base",
+          "code": "new"
+        },
+        {
+          "step": "new code, transcribe small",
+          "seconds": 16.43,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 12.1,
+          "gpu_use_max_pct": 43,
+          "gpu_clock_max_mhz": 960,
+          "model": "small",
+          "code": "new"
+        },
+        {
+          "step": "old code, transcribe small",
+          "seconds": 1769.02,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 7.0,
+          "gpu_use_max_pct": 91,
+          "gpu_clock_max_mhz": 1845,
+          "model": "small",
+          "code": "old"
+        },
+        {
+          "step": "old code, transcribe turbo",
+          "seconds": 1551.14,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.5,
+          "gpu_use_max_pct": 55,
+          "gpu_clock_max_mhz": 1860,
+          "model": "turbo",
+          "code": "old"
+        },
+        {
+          "step": "new code, transcribe turbo",
+          "seconds": 11.0,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 15.4,
+          "gpu_use_max_pct": 57,
+          "gpu_clock_max_mhz": 1845,
+          "model": "turbo",
+          "code": "new"
+        }
+      ],
+      "seconds": {
+        "base": {
+          "old": 1316.62,
+          "new": 15.21,
+          "times_faster": 86.6
+        },
+        "small": {
+          "new": 16.43,
+          "old": 1769.02,
+          "times_faster": 107.7
+        },
+        "turbo": {
+          "old": 1551.14,
+          "new": 11.0,
+          "times_faster": 141.0
+        }
+      },
+      "old": "HEAD transcription.py (whisper filter with its voice-activity pass)"
+    }
+  },
+  "row_47_phone_footage": {
+    "portrait-30fps-48k": {
+      "note": "portrait phone video",
+      "size": [
+        1080,
+        1920
+      ],
+      "fps": 30.0,
+      "audio_rate": 48000,
+      "steps": [
+        {
+          "step": "portrait-30fps-48k: import",
+          "seconds": 1.52,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 24.0,
+          "gpu_use_max_pct": 24,
+          "gpu_clock_max_mhz": 840
+        },
+        {
+          "step": "portrait-30fps-48k: transcribe base",
+          "seconds": 17.92,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 14.0,
+          "gpu_use_max_pct": 48,
+          "gpu_clock_max_mhz": 1485
+        },
+        {
+          "step": "portrait-30fps-48k: export",
+          "seconds": 59.93,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 6.1,
+          "gpu_use_max_pct": 26,
+          "gpu_clock_max_mhz": 1125
+        }
+      ],
+      "first_word_ms": 0,
+      "first_word_in_time": false,
+      "text": "Good morning everyone, this is a short test.",
+      "export_flash_s": 2.0,
+      "export_beep_s": 2.0,
+      "in_sync": true
+    },
+    "landscape-60fps-44k": {
+      "note": "60 fps, 44.1 kHz",
+      "size": [
+        1920,
+        1080
+      ],
+      "fps": 60.0,
+      "audio_rate": 44100,
+      "steps": [
+        {
+          "step": "landscape-60fps-44k: import",
+          "seconds": 0.37,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        },
+        {
+          "step": "landscape-60fps-44k: transcribe base",
+          "seconds": 3.49,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 1.7,
+          "gpu_use_max_pct": 6,
+          "gpu_clock_max_mhz": 960
+        },
+        {
+          "step": "landscape-60fps-44k: export",
+          "seconds": 210.53,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 1.3,
+          "gpu_use_max_pct": 8,
+          "gpu_clock_max_mhz": 960
+        }
+      ],
+      "first_word_ms": 0,
+      "first_word_in_time": false,
+      "text": "Good morning everyone, this is a short test.",
+      "export_flash_s": 2.0,
+      "export_beep_s": 2.0,
+      "in_sync": true
+    },
+    "vfr-24-30fps-drops": {
+      "note": "variable frame rate: 24 then 30 fps, dropped frames",
+      "size": [
+        1280,
+        720
+      ],
+      "fps": 25.20618556701031,
+      "audio_rate": 48000,
+      "steps": [
+        {
+          "step": "vfr-24-30fps-drops: import",
+          "seconds": 0.13,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 300
+        },
+        {
+          "step": "vfr-24-30fps-drops: transcribe base",
+          "seconds": 3.27,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 3.1,
+          "gpu_use_max_pct": 9,
+          "gpu_clock_max_mhz": 960
+        },
+        {
+          "step": "vfr-24-30fps-drops: export",
+          "seconds": 13.95,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 4.4,
+          "gpu_use_max_pct": 27,
+          "gpu_clock_max_mhz": 1050
+        }
+      ],
+      "first_word_ms": 0,
+      "first_word_in_time": false,
+      "text": "Good morning everyone, this is a short test.",
+      "export_flash_s": 2.0,
+      "export_beep_s": 2.0,
+      "in_sync": true
+    },
+    "rotated-90-44k-mono": {
+      "note": "stored landscape, shown portrait (rotation)",
+      "size": [
+        1080,
+        1920
+      ],
+      "fps": 30.0,
+      "audio_rate": 44100,
+      "steps": [
+        {
+          "step": "rotated-90-44k-mono: import",
+          "seconds": 0.48,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100
+        },
+        {
+          "step": "rotated-90-44k-mono: transcribe base",
+          "seconds": 18.26,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 19.4,
+          "gpu_use_max_pct": 36,
+          "gpu_clock_max_mhz": 1185
+        },
+        {
+          "step": "rotated-90-44k-mono: export",
+          "seconds": 129.66,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 9.1,
+          "gpu_use_max_pct": 53,
+          "gpu_clock_max_mhz": 1845
+        }
+      ],
+      "first_word_ms": 20,
+      "first_word_in_time": false,
+      "text": "Good morning everyone, this is a short test.",
+      "export_flash_s": 2.0,
+      "export_beep_s": 2.0,
+      "in_sync": true
+    },
+    "ntsc-29.97fps-48k": {
+      "note": "29.97 fps",
+      "size": [
+        720,
+        1280
+      ],
+      "fps": 29.97002997002997,
+      "audio_rate": 48000,
+      "steps": [
+        {
+          "step": "ntsc-29.97fps-48k: import",
+          "seconds": 0.39,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 0.0,
+          "gpu_use_max_pct": 0,
+          "gpu_clock_max_mhz": 960
+        },
+        {
+          "step": "ntsc-29.97fps-48k: transcribe base",
+          "seconds": 6.25,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 9.7,
+          "gpu_use_max_pct": 32,
+          "gpu_clock_max_mhz": 1290
+        },
+        {
+          "step": "ntsc-29.97fps-48k: export",
+          "seconds": 197.23,
+          "cpu_load_before_pct": 100,
+          "cpu_load_after_pct": 100,
+          "gpu_use_mean_pct": 1.1,
+          "gpu_use_max_pct": 7,
+          "gpu_clock_max_mhz": 960
+        }
+      ],
+      "first_word_ms": 0,
+      "first_word_in_time": false,
+      "text": "Good morning everyone, this is a short test.",
+      "export_flash_s": 2.0,
+      "export_beep_s": 2.0,
+      "in_sync": true
+    }
+  }
+}

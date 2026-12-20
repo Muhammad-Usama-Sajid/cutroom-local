@@ -1,0 +1,195 @@
+{
+ "label": "before-2026-11-13",
+ "time": "2026-11-13 02:37:50",
+ "runs": 3,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "c4fcc43",
+  "uncommitted_changes": true,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "False"
+ },
+ "cases": {
+  "decode_seek": {
+   "gop2s": {
+    "decode_ms_per_frame": 2.3,
+    "decoder": {
+     "jump": 284.4,
+     "next_frame": 88.4,
+     "back_frame": 81.7,
+     "back_half_s": 231.1,
+     "scrub_back_median": 92.1,
+     "scrub_back_max": 193.2,
+     "scrub_forward_median": 91.2,
+     "scrub_forward_max": 165.6,
+     "decoder_alone": {
+      "jump": {
+       "ms": 161.5,
+       "seeks": 1
+      },
+      "next_frame": {
+       "ms": 0.4,
+       "seeks": 0
+      },
+      "back_frame": {
+       "ms": 0.0,
+       "seeks": 0
+      },
+      "back_half_s": {
+       "ms": 133.8,
+       "seeks": 1
+      },
+      "scrub_back_median": {
+       "ms": 0.0,
+       "seeks_in_8_steps": 1
+      },
+      "scrub_forward_median": {
+       "ms": 0.95,
+       "seeks_in_8_steps": 0
+      }
+     }
+    },
+    "ffmpeg": {
+     "jump": 468.7,
+     "next_frame": 425.1,
+     "back_frame": 458.2,
+     "back_half_s": 345.2,
+     "scrub_back_median": 332.6,
+     "scrub_back_max": 395.0,
+     "scrub_forward_median": 265.9,
+     "scrub_forward_max": 502.1
+    }
+   },
+   "gop8s": {
+    "decode_ms_per_frame": 2.0,
+    "decoder": {
+     "jump": 834.3,
+     "next_frame": 70.3,
+     "back_frame": 76.7,
+     "back_half_s": 507.9,
+     "scrub_back_median": 68.2,
+     "scrub_back_max": 489.7,
+     "scrub_forward_median": 88.6,
+     "scrub_forward_max": 138.7,
+     "decoder_alone": {
+      "jump": {
+       "ms": 598.9,
+       "seeks": 1
+      },
+      "next_frame": {
+       "ms": 0.3,
+       "seeks": 0
+      },
+      "back_frame": {
+       "ms": 0.0,
+       "seeks": 0
+      },
+      "back_half_s": {
+       "ms": 428.3,
+       "seeks": 1
+      },
+      "scrub_back_median": {
+       "ms": 0.0,
+       "seeks_in_8_steps": 1
+      },
+      "scrub_forward_median": {
+       "ms": 0.8500000000000001,
+       "seeks_in_8_steps": 0
+      }
+     }
+    },
+    "ffmpeg": {
+     "jump": 1610.4,
+     "next_frame": 1360.6,
+     "back_frame": 1187.0,
+     "back_half_s": 1343.6,
+     "scrub_back_median": 1046.0,
+     "scrub_back_max": 1608.6,
+     "scrub_forward_median": 252.4,
+     "scrub_forward_max": 1191.4
+    }
+   },
+   "case_seconds": 102.8
+  },
+  "layers": {
+   "1_layers": {
+    "paused_exact_ms": 523.7,
+    "paused_fast_ms": 361.5,
+    "export_fast_2s_s": 4.6,
+    "export_fast_ms_per_frame": 76.7
+   },
+   "2_layers": {
+    "paused_exact_ms": 1336.4,
+    "paused_fast_ms": 603.1,
+    "export_fast_2s_s": 9.57,
+    "export_fast_ms_per_frame": 159.6
+   },
+   "4_layers": {
+    "paused_exact_ms": 1919.4,
+    "paused_fast_ms": 1206.7,
+    "export_fast_2s_s": 29.86,
+    "export_fast_ms_per_frame": 497.7
+   },
+   "case_seconds": 126.6
+  },
+  "title": {
+   "glow_shadow": {
+    "export_fast_4s_s": 25.77,
+    "ms_per_frame": 214.8,
+    "paused_exact_ms": 462.3
+   },
+   "plain_title": {
+    "export_fast_4s_s": 9.63,
+    "ms_per_frame": 80.3,
+    "paused_exact_ms": 256.6
+   },
+   "none": {
+    "export_fast_4s_s": 6.68,
+    "ms_per_frame": 55.7,
+    "paused_exact_ms": 174.8
+   },
+   "title_effects_ms_per_frame": 134.5,
+   "case_seconds": 87.4
+  },
+  "long": {
+   "100_cuts": {
+    "clips": 200,
+    "validate_ms": 23.2,
+    "paused_snapshot_ms": 3.4,
+    "playback_snapshot_ms": 18.9,
+    "export_graph_ms": 39.9,
+    "live_prepare_cold_ms": 1131.9,
+    "live_prepare_warm_ms": 69.2,
+    "live_video_windows": 1,
+    "paused_frame_ms": 228.9
+   },
+   "400_cuts": {
+    "clips": 800,
+    "validate_ms": 44.8,
+    "paused_snapshot_ms": 5.9,
+    "playback_snapshot_ms": 39.5,
+    "export_graph_ms": 224.5,
+    "live_prepare_cold_ms": 4627.1,
+    "live_prepare_warm_ms": 777.0,
+    "live_video_windows": 2,
+    "paused_frame_ms": 312.2
+   },
+   "1600_cuts": {
+    "clips": 3200,
+    "validate_ms": 207.2,
+    "paused_snapshot_ms": 20.3,
+    "playback_snapshot_ms": 236.5,
+    "export_graph_ms": 4457.2,
+    "live_prepare_cold_ms": 25505.9,
+    "live_prepare_warm_ms": 14552.3,
+    "live_video_windows": 7,
+    "paused_frame_ms": 452.7
+   },
+   "case_seconds": 66.7
+  }
+ }
+}

@@ -1,0 +1,1197 @@
+{
+ "date": "2026-11-07 11:41",
+ "gate_rule": "found >= 90 %, fixed >= 90 %, no run over budget",
+ "summary": {
+  "tasks": 10,
+  "defects": 50,
+  "seeded_confirmed": 50,
+  "found": 50,
+  "fixed": 50,
+  "found_share": 1.0,
+  "fixed_share": 1.0,
+  "by_kind": {
+   "faces": {
+    "defects": 8,
+    "found": 8,
+    "fixed": 8,
+    "seeded": 8
+   },
+   "black_under_title": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   },
+   "overlapping_graphics": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   },
+   "cut_inside_word": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   },
+   "safe_zones": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   },
+   "music_over_speech": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   },
+   "quote_cut": {
+    "defects": 7,
+    "found": 7,
+    "fixed": 7,
+    "seeded": 7
+   }
+  },
+  "seconds": 58.1,
+  "gate": {
+   "found": true,
+   "fixed": true,
+   "budget": true,
+   "passed": true
+  }
+ },
+ "runs": [
+  {
+   "task": "talk-en-a",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 9.2,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Never cut inside a word': the cut moves to the nearest gap between words (the cut at 00:15.69)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:21.82)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    },
+    {
+     "cmd": "audio.clip",
+     "error": "",
+     "reason": "Rule 'Music stays under speech': the music at 00:00.00 goes 17 dB down, 10 dB under the speech."
+    }
+   ],
+   "observed": {
+    "times": 16,
+    "faces": 16,
+    "graphics": 3,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "cut_inside_word",
+     "clip": "b913de36e73043ef9244df33cfefd79a",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "quote_cut",
+     "clip": "ea52462a6e8e4d5bb745e8cb01a0f87d",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "5b404aa137b44175ab72ebc93de2a976",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "e530a228f36b477bb33f6ba628142ee2",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "63a56bc2ddd44150b6dec8a9308e9d52",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "talk-en-b",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 10.1,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Never cut inside a word': the cut moves to the nearest gap between words (the cut at 00:16.72)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Never cut inside a word': the cut moves to the nearest gap between words (the cut at 00:16.72)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    }
+   ],
+   "observed": {
+    "times": 16,
+    "faces": 16,
+    "graphics": 18,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "cut_inside_word",
+     "clip": "39b612d7e5074da69afcb632e8e4bedb",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "cut_inside_word",
+     "clip": "76569d585ccf43cc8472fdf9dcdad67e",
+     "side": "in",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "f73b4b3d082d41f6a3a7af49593a1c83",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "1220af1e602b4879adaf3dd4e7fa257b",
+     "other": "9139c022667140bab70c281a70d45b98",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "4d5b1255bb494c2ca961194ce0d2572c",
+     "other": "09c902dade754a0193dce45dc97ade1c",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "talk-ur-a",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 2.0,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:11.50)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:14.25)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:14.25)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    }
+   ],
+   "observed": {
+    "times": 11,
+    "faces": 11,
+    "graphics": 2,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "quote_cut",
+     "clip": "23d62e2c682a4cacb6731c8fda2a940d",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "cut_inside_word",
+     "clip": "50f93222a9774563a4486232675aa5d7",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "quote_cut",
+     "clip": "c3369357fee6480e85c1f02f67387ae3",
+     "side": "in",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "c547272d59ad49faa6d510540d3a0a9f",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "bf75744b77c143debc442b17f650dc5d",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "talk-ur-b",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 5.5,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:36.99)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:43.04)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    }
+   ],
+   "observed": {
+    "times": 18,
+    "faces": 18,
+    "graphics": 5,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "quote_cut",
+     "clip": "d32e363be24249f6af04b871e232d3cf",
+     "side": "in",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "quote_cut",
+     "clip": "d32e363be24249f6af04b871e232d3cf",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "cut_inside_word",
+     "clip": "4a6c8e4307434797ae1803e7b084026b",
+     "side": "in",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "0d5264c88efd4e8cacfb88be1f284fb7",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "fdf7d67a22b0489993049595b22f6b33",
+     "other": "e3a23dc4eb01446ea14956d8d325ac85",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "short-a",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 8.4,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    }
+   ],
+   "observed": {
+    "times": 16,
+    "faces": 16,
+    "graphics": 12,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "safe_zones",
+     "clip": "b7be71ec4a794c1084ceed2f7988f1f1",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "0df8fdacb46c4d3daa81cabae155454f",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "d54e6b653eae4a8cb7b40fdfd6ace453",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "e45a067fe4be478f8147050b9db8ad74",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "ab7879a2ce694d04953732f031a7a87e",
+     "other": "3f20c5904d7349e0849f6fe1ba3bd7e4",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "short-b",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 7.6,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:25.57)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    },
+    {
+     "cmd": "audio.clip",
+     "error": "",
+     "reason": "Rule 'Music stays under speech': the music at 00:00.00 goes 16 dB down, 10 dB under the speech."
+    }
+   ],
+   "observed": {
+    "times": 16,
+    "faces": 16,
+    "graphics": 5,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "quote_cut",
+     "clip": "da9b43b6009e4bc88cf2d917eb2b4bce",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "d40d6c095fab4cf6bb059d12e39b1a7f",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "9e15a98097124d12878b86b8bc003312",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "d36f226fae174b6f8c25602937574dd2",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "6d3f5790209e478589ad4207db76647f",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "short-c",
+   "family": "talk",
+   "faces": "YuNet (test_media)",
+   "seconds": 6.9,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Keep out of the platform buttons': moved out of the platform's button area."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Never cut inside a word': the cut moves to the nearest gap between words (the cut at 00:08.49)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Never cut inside a word': the cut moves to the nearest gap between words (the cut at 00:06.77)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    }
+   ],
+   "observed": {
+    "times": 15,
+    "faces": 15,
+    "graphics": 10,
+    "black_titles": 0
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "cut_inside_word",
+     "clip": "d3c720777f694277a07fb106ee85b3fb",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "cut_inside_word",
+     "clip": "abe7edfdc7074134ab58b266ff336de4",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "f3f708e7da8a410798823853dc3207b7",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "safe_zones",
+     "clip": "81aa724109564baa94d255fd1a9a18de",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "faces",
+     "clip": "e6fe4d48cce94a0cbbb0069a8d39b736",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "doc-a",
+   "family": "documentary",
+   "faces": "YuNet (test_media)",
+   "seconds": 3.0,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:02.50)."
+    },
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:13.51)."
+    },
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:24.01)."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    },
+    {
+     "cmd": "audio.clip",
+     "error": "",
+     "reason": "Rule 'Music stays under speech': the music at 00:03.00 goes 14 dB down, 10 dB under the speech."
+    }
+   ],
+   "observed": {
+    "times": 11,
+    "faces": 0,
+    "graphics": 4,
+    "black_titles": 3
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "black_under_title",
+     "clip": "20b76a2e23724813888ffd62f20dc3dd",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "black_under_title",
+     "clip": "5a10c25df6ee480493da5112f2cdc0f3",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "black_under_title",
+     "clip": "fcd314ce25df40f29bf2ac95ecd79584",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "2e1114f2d279493dbceb9881ddf1a4f0",
+     "other": "3cc5f700fdaa4048924854e9c581f5c1",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "ea00bbf1cfa84cec8d2b3fba09ffc8ed",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "doc-b",
+   "family": "documentary",
+   "faces": "YuNet (test_media)",
+   "seconds": 3.3,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:13.51)."
+    },
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:24.01)."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "graphic.update",
+     "error": "",
+     "reason": "Rule 'Graphics do not cover each other': moved off the other graphic to the nearest free place."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    }
+   ],
+   "observed": {
+    "times": 15,
+    "faces": 0,
+    "graphics": 11,
+    "black_titles": 2
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "black_under_title",
+     "clip": "2c4506cc4038425ebf2a5035725ca590",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "black_under_title",
+     "clip": "446975559092495baea8533c64360b2b",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "532f8005e6b84fb78e161b508216e130",
+     "other": "d3a4704c0917461692ff9a3c10df11e8",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "overlapping_graphics",
+     "clip": "68ad773b335445bcbfd176b52906bdad",
+     "other": "e757d24281434ec583354b69dacc22e3",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "affd0af47bee41c1a16ed5ae3ec6fedd",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  },
+  {
+   "task": "doc-c",
+   "family": "documentary",
+   "faces": "YuNet (test_media)",
+   "seconds": 2.1,
+   "rounds": 0,
+   "own_rounds": 1,
+   "outcome": "ready",
+   "limits": {
+    "fix_rounds": 1,
+    "time_s": 300.0,
+    "tokens": 2000000,
+    "own_rounds": 3
+   },
+   "over_budget": [],
+   "steps": [
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:02.51)."
+    },
+    {
+     "cmd": "clip.move",
+     "error": "",
+     "reason": "Rule 'Titles do not sit on black': the title starts with the first picture after the black (00:24.02)."
+    },
+    {
+     "cmd": "clip.ripple_trim",
+     "error": "",
+     "reason": "Rule 'Arabic quotations stay whole': the cut part of the quotation comes back (the cut at 00:15.05)."
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut."
+    },
+    {
+     "cmd": "track.state",
+     "error": "",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks."
+    },
+    {
+     "cmd": "audio.clip",
+     "error": "",
+     "reason": "Rule 'Music stays under speech': the music at 00:03.00 goes 15 dB down, 10 dB under the speech."
+    }
+   ],
+   "observed": {
+    "times": 10,
+    "faces": 0,
+    "graphics": 0,
+    "black_titles": 2
+   },
+   "notes": [],
+   "defects": [
+    {
+     "kind": "black_under_title",
+     "clip": "44faec57d82948f1a792e6855101ed31",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "black_under_title",
+     "clip": "b78efdead56e4802ab7268cd84208498",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "quote_cut",
+     "clip": "5e688156a8aa43978d718fa2273adce7",
+     "side": "out",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "66beb1ea5eac43699aa1db298eeeb84f",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    },
+    {
+     "kind": "music_over_speech",
+     "clip": "e2806a3327344011ad9c1b657085725b",
+     "seeded": true,
+     "found": true,
+     "gone_by_checks": true,
+     "gone_by_gate": true,
+     "fixed": true
+    }
+   ],
+   "rules_engine_checks": [
+    "black_under_title",
+    "cut_inside_word",
+    "faces",
+    "music_over_speech",
+    "overlapping_graphics",
+    "quote_cut",
+    "safe_zones"
+   ]
+  }
+ ]
+}

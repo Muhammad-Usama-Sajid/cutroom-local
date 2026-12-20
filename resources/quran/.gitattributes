@@ -1,0 +1,2 @@
+# The Quran text must stay byte for byte as Tanzil published it (its SHA-256 is checked): no line-end conversion.
+* -text

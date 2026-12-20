@@ -1,0 +1,116 @@
+{
+ "id": "animation",
+ "title": "Animation and keyframes",
+ "about": "How layers move: keyframes, eased presets, springs, staggered entrances, one motion personality per video, parents and groups.",
+ "cost": "fast",
+ "commands": {
+  "keyframe.clear_animation": {
+   "when": "A value should be still again: a zoom, a drift or a fade that is not wanted any more.",
+   "where": "Give time_ms where the value looks right; that value stays for the whole clip.",
+   "pairs_with": ["keyframe.set"]
+  },
+  "keyframe.motion_personality": {
+   "when": "Every title and graphic of a video should move in one consistent way.",
+   "why": "Different entrance styles in one video are the loudest amateur sign.",
+   "by_kind": {
+    "bayan_long": "Calm or Documentary.",
+    "bayan_short": "Calm or Premium.",
+    "family_moment": "Calm.",
+    "motion_explainer": "Premium (or Energetic when the owner asks for energy)."
+   },
+   "where": "Last, after every graphic is placed."
+  },
+  "keyframe.motion_preset": {
+   "when": "A title or layer should enter, leave or glide naturally without hand-made keys.",
+   "by_kind": {"bayan_long": "A slow push-in (scale 100 to 106-108 % over 4-10 s) on an emotional passage."}
+  },
+  "keyframe.move": {
+   "when": "An animation key lands early or late: a title should arrive on its spoken word, a zoom should finish on the key line.",
+   "where": "On the word's first sound or 100-200 ms before it; on a cut or a beat of the music.",
+   "pairs_with": ["clip.cue_on_word", "keyframe.set"]
+  },
+  "keyframe.remove": {
+   "when": "One key of an animation is wrong or makes a bump; the other keys stay.",
+   "not_when": "The whole animation should go (keyframe.clear_animation).",
+   "pairs_with": ["keyframe.clear_animation"]
+  },
+  "keyframe.replace": {
+   "when": "Tracking data or a generator made a whole list of keys (a box that follows a face or an object).",
+   "limits": "Owner tools and trackers only; plans use keyframe.set or the motion presets."
+  },
+  "keyframe.set": {
+   "when": "A value should change over time and no preset fits: a slow push-in, a fade, a move, a blur that clears.",
+   "not_when": "A named move fits (keyframe.motion_preset, keyframe.spring); many values at once (effect.set_values).",
+   "where": "Two keys for a simple move, eased (curve), never a hard start and stop. A push-in: scale 100 to 105-110 % over 4-10 s.",
+   "by_kind": {
+    "bayan_long": "Only slow, calm moves: a push-in on an emotional passage, fades.",
+    "bayan_short": "Fast entrances (200-400 ms) and small punch-ins on key lines.",
+    "motion_explainer": "Ease every move; in 200-400 ms, out 150-300 ms."
+   },
+   "pairs_with": ["keyframe.motion_preset", "keyframe.move"],
+   "limits": "Islamic video: no zoom, shake or move on the picture during recitation."
+  },
+  "keyframe.spring": {
+   "when": "A pop or a natural landing is wanted (an icon pops in, a counter snaps to its value).",
+   "not_when": "Religious text: keep it still and calm."
+  },
+  "keyframe.stagger": {
+   "when": "Words, list items or shapes should enter one after another.",
+   "pairs_with": ["kinetic.insert", "template.insert"]
+  },
+  "layer.group": {
+   "when": "Several layers should move as one: a title and its box, an icon and its label, a card and its shadow.",
+   "not_when": "The layers should move or enter on their own (keyframe.stagger for one after another).",
+   "pairs_with": ["keyframe.motion_preset", "layer.ungroup"]
+  },
+  "layer.parent": {
+   "when": "One layer should follow another's motion: a label stuck to a moving card, a pointer that rides with a zooming picture.",
+   "where": "keep_world true keeps the layer where it is on screen when it is attached.",
+   "pairs_with": ["layer.group", "effect.link_parameter"]
+  },
+  "layer.ungroup": {
+   "when": "A group should become separate layers again, so one part can move or be timed on its own.",
+   "pairs_with": ["layer.group"]
+  },
+  "effect.link_parameter": {
+   "when": "One value should follow another: a bar or a ring that moves with the voice (source audio), a label that rides with its card, a shadow that follows its shape.",
+   "not_when": "A fixed move (plain keys are simpler); text opacity that jumps with every syllable (hard to read).",
+   "where": "A small follow (scale about 0.1-0.3 for sound) and delay_frames 1-3 for a natural lag.",
+   "by_kind": {"motion_explainer": "A sound bar or speaker ring that moves with the voice (podcasts, interviews)."},
+   "pairs_with": ["effect.rebake", "layer.parent"],
+   "limits": "Islamic video: nothing moves with the sound of recitation."
+  },
+  "effect.bake_expression": {
+   "when": "A value should pulse, float, drift or flicker by a rule: a soft pulse on a glow, a slow drift on a background card, a gentle float on an icon.",
+   "not_when": "A plain move from one value to another (keyframe.motion_preset or keyframe.spring is simpler); text that must be read (a wobble makes it hard to read).",
+   "why": "One formula gives an even motion that dozens of hand keys rarely do.",
+   "where": "Keep it small: a float of a few pixels, a pulse of 3-8 % in scale or opacity, about 0.5-2 cycles a second.",
+   "by_kind": {
+    "motion_explainer": "A slow background drift and a soft icon pulse; the text stays still.",
+    "bayan_long": "Rarely: at most a very slow drift on a background card."
+   },
+   "pairs_with": ["effect.rebake", "effect.link_parameter"],
+   "limits": "Islamic video: Quran text and verse captions stay still."
+  },
+  "effect.rebake": {
+   "when": "A linked value, the sound or a clip's length changed, and the followers and expressions should catch up.",
+   "not_when": "Nothing on the clip is linked or written as an expression (nothing to do).",
+   "where": "Last in the motion pass, after trims and level changes.",
+   "pairs_with": ["effect.link_parameter", "effect.bake_expression"]
+  },
+  "effect.set_values": {
+   "when": "Several values of one effect should change at once at the playhead, with keys added where the value is already animated (like moving the Inspector's sliders).",
+   "not_when": "A new move from one value to another (keyframe.set or keyframe.motion_preset); a still effect with no keys (effect.update is simpler).",
+   "pairs_with": ["keyframe.set", "effect.update"]
+  },
+  "sequence.motion_blur": {
+   "when": "Fast animated titles, slides, pops or whip moves look jerky (stroboscopic), mostly at 24-30 fps.",
+   "not_when": "Slow, calm moves or still graphics (nothing gained, slower renders); small text that must stay sharp while it moves.",
+   "where": "Once for the sequence: shutter angle 180 (the film look) and about 4-8 samples.",
+   "by_kind": {
+    "motion_explainer": "On, for fast pops, slides and whips.",
+    "bayan_long": "Usually off: the graphics move slowly."
+   }
+  }
+ }
+}

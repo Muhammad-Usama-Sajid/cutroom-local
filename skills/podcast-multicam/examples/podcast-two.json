@@ -1,0 +1,90 @@
+{
+ "goal": "podcast",
+ "task": "podcast-two",
+ "fixture": "podcast",
+ "summary": "Wide to open and close, the speaker's close-up before each turn, both voices level.",
+ "steps": [
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@wide_track",
+    "at_ms": 0
+   },
+   "reason": "Open on the wide shot for the host's welcome.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@guest_track",
+    "at_ms": 7950
+   },
+   "reason": "The guest starts speaking.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@host_track",
+    "at_ms": 20450
+   },
+   "reason": "The host starts speaking.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@guest_track",
+    "at_ms": 26450
+   },
+   "reason": "The guest starts speaking.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@wide_track",
+    "at_ms": 40339
+   },
+   "reason": "The host's short reply stays on the wide shot (a close-up would be under 2 s).",
+   "confidence": 0.8
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@guest_track",
+    "at_ms": 42950
+   },
+   "reason": "The guest starts speaking.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@host_track",
+    "at_ms": 51950
+   },
+   "reason": "The host starts speaking.",
+   "confidence": 0.9
+  },
+  {
+   "cmd": "multicam.cut_to_angle",
+   "args": {
+    "track_id": "@wide_track",
+    "at_ms": 57997
+   },
+   "reason": "End on the wide shot after the last word.",
+   "confidence": 0.85
+  },
+  {
+   "cmd": "audio.clip",
+   "args": {
+    "clip_id": "@guest_audio",
+    "gain_db": 6.0
+   },
+   "reason": "The guest's microphone is 6 dB under the host's: matched.",
+   "confidence": 0.85
+  }
+ ],
+ "notes": "Approved on the golden task 'podcast-two' of benchmarks/phase_c_ab.py: The podcast fixture: host and guest, three synced cameras (host, guest, wide on top), a microphone each, the guest's 6 dB quieter."
+}

@@ -1,0 +1,4 @@
+{
+ "prefer": ["captions.insert_template"],
+ "avoid": ["text.replace_font"]
+}

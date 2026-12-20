@@ -1,0 +1,8 @@
+# Cutroom Local - development tools only (never shipped, never imported by Cutroom itself). docs/TESTING.md.
+#   .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+# Versions installed and checked on 13 November 2026 (plan v2 B1). All MIT (the packages they bring: MIT, BSD, Apache).
+pytest==9.2.0            # a second test runner over the same unittest tests
+pytest-timeout==2.4.0    # a time limit per test (pytest.ini: 300 s)
+pytest-xdist==3.8.0      # parallel workers (-n 2); a hung worker ends alone and the run goes on
+pytest-qt==4.5.0         # an error inside a Qt slot fails the test instead of passing unseen
+ruff==0.17.5             # a narrow lint for real bugs (ruff.toml); the code is not reformatted with it

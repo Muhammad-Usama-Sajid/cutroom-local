@@ -1,0 +1,4 @@
+{
+ "prefer": ["multicam.cut_to_angle", "audio.clip", "audio.processing"],
+ "avoid": ["transition.add", "clip.speed"]
+}

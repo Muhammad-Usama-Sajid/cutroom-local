@@ -1,0 +1,232 @@
+{
+ "label": "current-exports-2026-11-06",
+ "time": "2026-11-06 11:37:13",
+ "quick": false,
+ "environment": {
+  "python": "3.13.17",
+  "machine": "AMD64",
+  "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+  "cores": 8,
+  "ram_gb": 8.0,
+  "commit": "332cd55",
+  "uncommitted_changes": true,
+  "gpu": "Intel(R) UHD Graphics 620",
+  "on_ac_power": "True"
+ },
+ "runs_per_budget": {
+  "export": 1
+ },
+ "metrics": {
+  "export_check_talk_s": {
+   "median": 1.4781,
+   "runs": [
+    1.4781
+   ],
+   "unit": "",
+   "better": "lower"
+  },
+  "export_talk_s": {
+   "median": 127.692,
+   "runs": [
+    127.692
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_check_short_s": {
+   "median": 2.2726,
+   "runs": [
+    2.2726
+   ],
+   "unit": "",
+   "better": "lower"
+  },
+  "export_short_s": {
+   "median": 31.8189,
+   "runs": [
+    31.8189
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_check_motion_s": {
+   "median": 0.5839,
+   "runs": [
+    0.5839
+   ],
+   "unit": "",
+   "better": "lower"
+  },
+  "export_motion_s": {
+   "median": 147.5428,
+   "runs": [
+    147.5428
+   ],
+   "unit": "s",
+   "better": "lower"
+  },
+  "export_check_reference_short_s": {
+   "median": 1.2891,
+   "runs": [
+    1.2891
+   ],
+   "unit": "",
+   "better": "lower"
+  },
+  "export_reference_short_s": {
+   "median": 311.0854,
+   "runs": [
+    311.0854
+   ],
+   "unit": "s",
+   "better": "lower"
+  }
+ },
+ "errors": [],
+ "comparison": {
+  "baseline": "baseline-exports-2026-11-06",
+  "threshold_percent": 5.0,
+  "rows": [
+   {
+    "metric": "export_talk_s",
+    "unit": "s",
+    "baseline": 48.4796,
+    "current": 127.692,
+    "worse_percent": 163.4,
+    "status": "ok (not confirmed by alternating runs)"
+   },
+   {
+    "metric": "export_short_s",
+    "unit": "s",
+    "baseline": 24.9864,
+    "current": 26.5664,
+    "worse_percent": 44.1,
+    "status": "REGRESSION"
+   },
+   {
+    "metric": "export_motion_s",
+    "unit": "s",
+    "baseline": 136.2128,
+    "current": 147.5428,
+    "worse_percent": 8.3,
+    "status": "ok (not confirmed by alternating runs)"
+   },
+   {
+    "metric": "export_reference_short_s",
+    "unit": "s",
+    "baseline": 267.3466,
+    "current": 332.4387,
+    "worse_percent": 51.9,
+    "status": "REGRESSION"
+   }
+  ],
+  "regressions": [
+   "export_short_s",
+   "export_reference_short_s"
+  ],
+  "alternating": {
+   "export": {
+    "old": {
+     "export_talk_s": {
+      "median": 89.2579,
+      "runs": [
+       99.2487,
+       55.2867,
+       89.2579
+      ]
+     },
+     "export_short_s": {
+      "median": 24.9864,
+      "runs": [
+       68.3418,
+       24.9864,
+       23.5566
+      ]
+     },
+     "export_motion_s": {
+      "median": 155.9958,
+      "runs": [
+       155.2738,
+       282.6938,
+       155.9958
+      ]
+     },
+     "export_reference_short_s": {
+      "median": 267.3466,
+      "runs": [
+       267.3466,
+       315.3643,
+       198.9124
+      ]
+     }
+    },
+    "new": {
+     "export_check_talk_s": {
+      "median": 1.1878,
+      "runs": [
+       3.2332,
+       1.1878,
+       1.1811
+      ]
+     },
+     "export_talk_s": {
+      "median": 77.6818,
+      "runs": [
+       125.8484,
+       77.6818,
+       62.8907
+      ]
+     },
+     "export_check_short_s": {
+      "median": 0.7371,
+      "runs": [
+       0.8514,
+       0.691,
+       0.7371
+      ]
+     },
+     "export_short_s": {
+      "median": 26.5664,
+      "runs": [
+       29.6016,
+       26.5664,
+       24.2406
+      ]
+     },
+     "export_check_motion_s": {
+      "median": 0.5147,
+      "runs": [
+       0.5036,
+       1.2224,
+       0.5147
+      ]
+     },
+     "export_motion_s": {
+      "median": 134.8589,
+      "runs": [
+       152.075,
+       130.3131,
+       134.8589
+      ]
+     },
+     "export_check_reference_short_s": {
+      "median": 1.0033,
+      "runs": [
+       1.1227,
+       1.0033,
+       0.9051
+      ]
+     },
+     "export_reference_short_s": {
+      "median": 332.4387,
+      "runs": [
+       418.271,
+       332.4387,
+       236.5824
+      ]
+     }
+    }
+   }
+  }
+ }
+}

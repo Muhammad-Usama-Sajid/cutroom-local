@@ -1,0 +1,1475 @@
+{
+ "format": "cutroom-training-videos",
+ "version": 1,
+ "batch": "batch1",
+ "videos": [
+  {
+   "id": "b1v01",
+   "layout": "a",
+   "duration_s": 16.7,
+   "edited_box_px": [
+    294,
+    318,
+    678,
+    998
+   ],
+   "cuts_per_s": 0.48,
+   "visual_change_every_s": 1.4,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.45,
+   "events": 20,
+   "top_techniques": [
+    "keyword_colour",
+    "background_stage",
+    "face_circle",
+    "orbit_icons"
+   ],
+   "topic": "why a service business puts its clients first",
+   "hook": "the face in a small circle on a black stage with rings; avatars pop onto the rings and a 'client first' headline types on by 1.5 s",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, left) and Edit (large, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v02",
+   "layout": "a",
+   "duration_s": 32.4,
+   "edited_box_px": [
+    294,
+    318,
+    678,
+    998
+   ],
+   "cuts_per_s": 0.74,
+   "visual_change_every_s": 1.2,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.46,
+   "events": 40,
+   "top_techniques": [
+    "background_stage",
+    "label_tag",
+    "keyword_colour",
+    "icon_badge"
+   ],
+   "topic": "three steps to get a job through recruiters instead of mass applying",
+   "hook": "an empty room, a white glowing silhouette of the speaker flickers twice and she appears talking at 0.3 s; at 2.1 s a full-screen blue stage with three numbered podiums and a '3 step' headline",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, left) and Edit (large, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v03",
+   "layout": "plain",
+   "duration_s": 29.8,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.369,
+   "visual_change_every_s": 2.0,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.1,
+   "events": 33,
+   "top_techniques": [
+    "keyword_serif_mix",
+    "counter_roll",
+    "ui_card",
+    "jump_cut"
+   ],
+   "topic": "how a beginner video editor stops watching tutorials and gets paying clients",
+   "hook": "a round income counter with a ring of weekday letters sits behind the head and rolls up from a few hundred to a few thousand; at 1.5 s a 2-word job title gets an underline drawn under it",
+   "same_talk_as": [
+    "b1v43"
+   ],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v04",
+   "layout": "a",
+   "duration_s": 23.0,
+   "edited_box_px": [
+    294,
+    322,
+    674,
+    998
+   ],
+   "cuts_per_s": 0.566,
+   "visual_change_every_s": 1.1,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.42,
+   "events": 27,
+   "top_techniques": [
+    "keyword_colour",
+    "background_stage",
+    "keyword_serif_mix",
+    "grid_background"
+   ],
+   "topic": "busy modern life needs smarter home products (a talk leading to a product category)",
+   "hook": "the speaker sits in a small rounded card on a peach stage while four puzzled cartoon faces float in the corners; at 1.6 s the card opens to the full shot",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, black and white, left) and Edit (large, colour, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v05",
+   "layout": "plain",
+   "duration_s": 26.0,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.461,
+   "visual_change_every_s": 2.2,
+   "graphics_at_once_max": 1,
+   "share_full_screen_graphics": 0.0,
+   "events": 21,
+   "top_techniques": [
+    "broll_inset",
+    "split_screen",
+    "letterbox_band",
+    "image_card"
+   ],
+   "topic": "why surprising, hard-to-guess stories keep viewers watching short videos",
+   "hook": "starts already split: the speaker on top and a well-known viral clip below, while the caption names a random video and its big view count by 2.5 s",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; inside it the video switches between a top/bottom split (speaker top, white half with a clip card below) and a centred letterbox band on black"
+  },
+  {
+   "id": "b1v06",
+   "layout": "plain",
+   "duration_s": 30.8,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.551,
+   "visual_change_every_s": 2.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.49,
+   "events": 23,
+   "top_techniques": [
+    "image_card",
+    "flash_transition",
+    "jump_cut",
+    "background_stage"
+   ],
+   "topic": "a list of background songs that make short videos feel viral",
+   "hook": "from the first frame a heavy 2-line caps headline sits over the chest (top line pink-red, second white) with a small moving audio-wave strip under it; it stays 5 s while he talks",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; it alternates between the talking head and full-screen 'now playing' song stages"
+  },
+  {
+   "id": "b1v07",
+   "layout": "a",
+   "duration_s": 14.9,
+   "edited_box_px": [
+    294,
+    318,
+    678,
+    998
+   ],
+   "cuts_per_s": 0.804,
+   "visual_change_every_s": 0.7,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.7,
+   "events": 26,
+   "top_techniques": [
+    "keyword_colour",
+    "background_stage",
+    "label_tag",
+    "image_card"
+   ],
+   "topic": "the difference between a home inspection and a home appraisal when buying a house",
+   "hook": "the speaker asks a question; the key word appears big in blue italic; at 0.7 s a white flash opens a bright blue stage with two labelled pills and cut-out people for the two jobs being compared",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, black and white, left) and Edit (large, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v08",
+   "layout": "a",
+   "duration_s": 38.3,
+   "edited_box_px": [
+    230,
+    170,
+    630,
+    862
+   ],
+   "cuts_per_s": 0.391,
+   "visual_change_every_s": 1.5,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 29,
+   "top_techniques": [
+    "flash_transition",
+    "broll_full",
+    "kinetic_words",
+    "keyword_serif_mix"
+   ],
+   "topic": "a motivational talk: three qualities that help you create the life you want",
+   "hook": "the picture opens blurred and snaps sharp while the first words glow amber; a place name and a waving flag appear, then a drone shot of the harbour with a 'magical place' line",
+   "same_talk_as": [],
+   "layout_note": "white page: small 'Raw' panel at left, large 'Final' panel right with a dark tab label on top, a purple glowing slogan of four editing words printed under both"
+  },
+  {
+   "id": "b1v09",
+   "layout": "c",
+   "duration_s": 15.1,
+   "edited_box_px": [
+    174,
+    226,
+    542,
+    878
+   ],
+   "cuts_per_s": 0.861,
+   "visual_change_every_s": 0.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.52,
+   "events": 22,
+   "top_techniques": [
+    "jump_cut",
+    "label_tag",
+    "arrow_pointer",
+    "morph_dissolve"
+   ],
+   "topic": "a hook built around three sales skills you can use everywhere in life",
+   "hook": "the first 5 s show the raw flat grey cut (the 'before' stage of the demo); at 4.97 s colour and a tighter frame switch on and a terracotta label pops with a click cursor",
+   "same_talk_as": [
+    "b1v37"
+   ],
+   "layout_note": "one phone-shaped card on a grey cloth page, a question headline above it and a moving timeline strip below (raw -> colour + motion -> final) with a playhead"
+  },
+  {
+   "id": "b1v10",
+   "layout": "plain",
+   "duration_s": 20.9,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.096,
+   "visual_change_every_s": 5.2,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 7,
+   "top_techniques": [
+    "jump_cut",
+    "persistent_title_bar",
+    "word_wall",
+    "numbered_step"
+   ],
+   "topic": "a quick list of twenty short-video formats that tend to go viral",
+   "hook": "from the first frame a red title box with a number + topic sits at the top and an empty numbered list 01-20 sits on his chest, so the viewer sees the promise and the empty slots at once",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; one locked webcam-style shot for the whole video"
+  },
+  {
+   "id": "b1v11",
+   "layout": "a",
+   "duration_s": 26.1,
+   "edited_box_px": [
+    265,
+    221,
+    630,
+    902
+   ],
+   "cuts_per_s": 0.612,
+   "visual_change_every_s": 1.0,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.25,
+   "events": 31,
+   "top_techniques": [
+    "background_stage",
+    "keyword_colour",
+    "broll_full",
+    "image_card"
+   ],
+   "topic": "a pay-per-estimate lead service for home remodelling businesses",
+   "hook": "two cut-out workmen rise in front of the speaker, then a full-screen dark stage with a huge red 3D 2-word warning headline sliding in behind the two men",
+   "same_talk_as": [],
+   "layout_note": "white page: a small 'cheap edit' panel left and the large 'pro edit' panel right, each with a black price tag on top; a 'comment a word' call to action printed under both"
+  },
+  {
+   "id": "b1v12",
+   "layout": "b",
+   "duration_s": 44.9,
+   "edited_box_px": [
+    142,
+    306,
+    578,
+    1078
+   ],
+   "cuts_per_s": 0.044,
+   "visual_change_every_s": 2.0,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 16,
+   "top_techniques": [
+    "progress_timeline",
+    "ui_card",
+    "image_card",
+    "jump_cut"
+   ],
+   "topic": "three skills that make video scenes look professional: direction, design and post-production",
+   "hook": "while he says his work looks nothing like what he sees online, a small white app card pops in front of his chest, then a colourful post card joins it",
+   "same_talk_as": [],
+   "layout_note": "one phone-shaped panel on a light grey page, a price headline and a 'what would you pay' question above, the creator's handle below; a small round creator badge sits at the bottom centre inside the panel all video"
+  },
+  {
+   "id": "b1v13",
+   "layout": "plain",
+   "duration_s": 24.7,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.526,
+   "visual_change_every_s": 1.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 30,
+   "top_techniques": [
+    "keyword_colour",
+    "flash_transition",
+    "grade_shift",
+    "label_tag"
+   ],
+   "topic": "one word that makes short-video hooks weak, and what to say instead",
+   "hook": "a red-tinted first frame clears to colour under a heavy 2-line caps headline (pink-red line + white line) promising one harmful word; a white flash at 3.0 s, then the word is teased with a blurred caption",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; one locked talking-head shot, all design is text, colour grades and white flashes"
+  },
+  {
+   "id": "b1v14",
+   "layout": "a",
+   "duration_s": 35.4,
+   "edited_box_px": [
+    265,
+    245,
+    634,
+    906
+   ],
+   "cuts_per_s": 1.357,
+   "visual_change_every_s": 1.0,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.0,
+   "events": 43,
+   "top_techniques": [
+    "light_effect",
+    "headline_behind_person",
+    "counter_roll",
+    "keyword_colour"
+   ],
+   "topic": "an estate agent on fast, clear communication with clients and his sales record",
+   "hook": "a glowing empty violet bar, a one-frame colour-negative flash with a light arc, then words drop into the pill and a huge condensed word slams in behind them by 0.4 s; a second huge word sits behind the head by 0.8 s",
+   "same_talk_as": [],
+   "layout_note": "cheap edit small on the left, pro edit large on the right on a white page; price tags above each, a comment-to-get-the-raw call to action printed below"
+  },
+  {
+   "id": "b1v15",
+   "layout": "plain",
+   "duration_s": 15.7,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.381,
+   "visual_change_every_s": 1.6,
+   "graphics_at_once_max": 5,
+   "share_full_screen_graphics": 0.0,
+   "events": 17,
+   "top_techniques": [
+    "broll_inset",
+    "flash_transition",
+    "focus_pull_open",
+    "vignette_dim"
+   ],
+   "topic": "which short-video formats to drop and which to post",
+   "hook": "the first frame is blurred and sharpens; two glowing column labels (drop / keep) are already on screen and the first example card rises into the middle by 0.3 s",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; the lower 40 % of the shot fades to black and becomes a stage for a two-column sorting board"
+  },
+  {
+   "id": "b1v16",
+   "layout": "c",
+   "duration_s": 15.0,
+   "edited_box_px": [
+    174,
+    226,
+    542,
+    878
+   ],
+   "cuts_per_s": 0.266,
+   "visual_change_every_s": 1.4,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.18,
+   "events": 15,
+   "top_techniques": [
+    "keyword_colour",
+    "kinetic_words",
+    "grade_shift",
+    "slow_push"
+   ],
+   "topic": "how a hook is built in three steps; the line is about time being a better measure of wealth than money",
+   "hook": "the first 5 s are the flat raw clip (the page timeline explains it); the hook is the hard switch to the graded picture with script captions",
+   "same_talk_as": [
+    "b1v39"
+   ],
+   "layout_note": "one phone-shaped card on a grey page with a question headline above and a moving timeline strip below naming the three build stages (raw, then captions + zoom, then motion graphics + final)"
+  },
+  {
+   "id": "b1v17",
+   "layout": "a",
+   "duration_s": 73.6,
+   "edited_box_px": [
+    278,
+    334,
+    654,
+    1002
+   ],
+   "cuts_per_s": 1.1,
+   "visual_change_every_s": 1.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.55,
+   "events": 49,
+   "top_techniques": [
+    "broll_full",
+    "keyword_colour",
+    "letterbox_band",
+    "image_card"
+   ],
+   "topic": "investment funds buying well-known British shops with borrowed money, and what it did to those shops",
+   "hook": "a full-frame printed page of text with a red marker circle, then a red arrow and box on a country name, then a red scribble round a short question; the page is re-framed on each cut and the key word grows big",
+   "same_talk_as": [],
+   "layout_note": "cheap edit (a plain beige card with only a sound wave) small on the left, pro edit large on the right, on a blue gradient page with price labels above and a channel badge below"
+  },
+  {
+   "id": "b1v18",
+   "layout": "a",
+   "duration_s": 15.2,
+   "edited_box_px": [
+    302,
+    314,
+    654,
+    938
+   ],
+   "cuts_per_s": 0.658,
+   "visual_change_every_s": 0.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 21,
+   "top_techniques": [
+    "headline_behind_person",
+    "light_effect",
+    "punch_in",
+    "headline_hook"
+   ],
+   "topic": "why perfectionism is often just procrastination",
+   "hook": "a 'nine out of ten' style number claim in huge black caps behind the head, the linking words in a tan pill, an orange light leak sweeps across at 0.8 s",
+   "same_talk_as": [],
+   "layout_note": "before (small, left) and after (large, right) cards on a warm beige page with small tags above; a comment-to-get-the-raw call to action printed below"
+  },
+  {
+   "id": "b1v19",
+   "layout": "a",
+   "duration_s": 35.6,
+   "edited_box_px": [
+    268,
+    249,
+    626,
+    898
+   ],
+   "cuts_per_s": 0.59,
+   "visual_change_every_s": 1.5,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.05,
+   "events": 31,
+   "top_techniques": [
+    "object_3d",
+    "callout_box",
+    "keyword_colour",
+    "headline_hook"
+   ],
+   "topic": "a sales coach on how she learned to sell anything, with three simple rules",
+   "hook": "a pink 3D brain pops in front of her chest and a gold 'how I learned to sell' style headline builds around it by 1.3 s, with a warm gold glow from the bottom",
+   "same_talk_as": [],
+   "layout_note": "cheap edit small on the left, pro edit large on the right on a white page; price tags above, a comment-to-get-the-raw call to action printed below"
+  },
+  {
+   "id": "b1v20",
+   "layout": "a",
+   "duration_s": 19.7,
+   "edited_box_px": [
+    265,
+    225,
+    630,
+    902
+   ],
+   "cuts_per_s": 0.661,
+   "visual_change_every_s": 0.9,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.22,
+   "events": 27,
+   "top_techniques": [
+    "keyword_colour",
+    "grade_shift",
+    "ui_card",
+    "callout_box"
+   ],
+   "topic": "social media has changed: even a small account can now reach many viewers",
+   "hook": "a two-word topic in big glowing lime bold sits over her chest from 0.3 s, a small white line joins under it at 1.5 s",
+   "same_talk_as": [
+    "b1v25"
+   ],
+   "layout_note": "cheap edit small on the left, pro edit large on the right on a white page; price tags above, a comment-to-get-the-raw call to action printed below"
+  },
+  {
+   "id": "b1v21",
+   "layout": "a",
+   "duration_s": 22.1,
+   "edited_box_px": [
+    265,
+    221,
+    634,
+    906
+   ],
+   "cuts_per_s": 0.723,
+   "visual_change_every_s": 1.3,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 23,
+   "top_techniques": [
+    "keyword_colour",
+    "kinetic_words",
+    "broll_full",
+    "punch_in"
+   ],
+   "topic": "a small video studio pitching short ads for brands that bring real sales",
+   "hook": "a selected-text style caption, then a key word in a white box at 0.5 s; at 0.8 s a cut to hands scrolling a phone under a big peach 2-word headline that builds word by word",
+   "same_talk_as": [],
+   "layout_note": "cheap edit small on the left, pro edit large on the right on a white page; price tags above, a comment-to-get-the-raw call to action printed below"
+  },
+  {
+   "id": "b1v22",
+   "layout": "plain",
+   "duration_s": 12.1,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.663,
+   "visual_change_every_s": 1.2,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.41,
+   "events": 22,
+   "top_techniques": [
+    "grid_background",
+    "label_tag",
+    "headline_hook",
+    "pip_inset"
+   ],
+   "topic": "why some people get interrupted when they speak, and the two kinds of presence that fix it",
+   "hook": "a cut to a tight face shot with thin dashed guide lines; a dark glass bar with glowing orange corner dots types a 3-word question in serif caps by 0.6 s",
+   "same_talk_as": [
+    "b1v40",
+    "b1v28",
+    "b1v23"
+   ],
+   "layout_note": "the edited video fills the whole frame; podcast clip that changes look every 1-2 s (framed card, black-and-white cutout, black text stage, white grid stage)"
+  },
+  {
+   "id": "b1v23",
+   "layout": "b",
+   "duration_s": 11.9,
+   "edited_box_px": [
+    374,
+    326,
+    630,
+    714
+   ],
+   "cuts_per_s": 0.421,
+   "visual_change_every_s": 1.0,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.5,
+   "events": 16,
+   "top_techniques": [
+    "icon_badge",
+    "callout_box",
+    "grade_shift",
+    "underline_draw"
+   ],
+   "topic": "whether AI will replace real-estate agents",
+   "hook": "the face sits in a black-and-white selection box with red corner handles while the first caption gets a red underline; at 1.6 s an orange stage slides up over everything",
+   "same_talk_as": [
+    "b1v22"
+   ],
+   "layout_note": "collage of three edited phone frames on a grey page with a follow-and-comment line above; this is the top-right frame (the top-left one is b1v22's video); the clip in this frame runs 9.3 s, goes black, then loops"
+  },
+  {
+   "id": "b1v24",
+   "layout": "b",
+   "duration_s": 21.1,
+   "edited_box_px": [
+    150,
+    314,
+    566,
+    1082
+   ],
+   "cuts_per_s": 0.331,
+   "visual_change_every_s": 1.1,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.15,
+   "events": 29,
+   "top_techniques": [
+    "keyword_colour",
+    "progress_timeline",
+    "ui_card",
+    "background_stage"
+   ],
+   "topic": "a young founder asking himself why he works so hard and chases money",
+   "hook": "plain talk with small captions; a tiny player slider and a loading ring appear at the top, a gold key word lands at 2.3 s and at 2.8 s the speaker shrinks into a card under a huge one-word question",
+   "same_talk_as": [],
+   "layout_note": "one phone frame on a bright blue gradient page; a guess-the-price question and a small subtitle above, a creator handle below"
+  },
+  {
+   "id": "b1v25",
+   "layout": "b",
+   "duration_s": 19.6,
+   "edited_box_px": [
+    109,
+    109,
+    603,
+    965
+   ],
+   "cuts_per_s": 0.662,
+   "visual_change_every_s": 0.8,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.35,
+   "events": 32,
+   "top_techniques": [
+    "counter_roll",
+    "callout_box",
+    "keyword_colour",
+    "kinetic_words"
+   ],
+   "topic": "how reach on social media changed: small accounts can now go viral",
+   "hook": "a big glowing lime 2-word topic headline sits over her chest from the first frame; at 2.6 s a one-frame colour-inverted flash leads to a green duotone shot with a floating 3D profile card",
+   "same_talk_as": [
+    "b1v20"
+   ],
+   "layout_note": "one rounded phone card on a dark page with a lime glow; a small creator tag with an avatar overlaps the top-left corner and a comment-for-tutorial box with a list of what is included overlaps the bottom (same talk as b1v20)"
+  },
+  {
+   "id": "b1v26",
+   "layout": "b",
+   "duration_s": 31.3,
+   "edited_box_px": [
+    113,
+    113,
+    599,
+    965
+   ],
+   "cuts_per_s": 0.959,
+   "visual_change_every_s": 0.7,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.31,
+   "events": 28,
+   "top_techniques": [
+    "label_tag",
+    "counter_roll",
+    "callout_box",
+    "particles_objects"
+   ],
+   "topic": "a trading-challenge company that pays back the entry fee when you pass",
+   "hook": "four green corner dots frame the face while the company line types on with a block cursor; green banknotes fly across the lens and a huge green 2-word pay claim slams in at 0.9 s",
+   "same_talk_as": [],
+   "layout_note": "one rounded phone card on a dark page with a green glow; a small creator tag overlaps the top-left corner and a comment-for-tutorial box with a list of what is included overlaps the bottom"
+  },
+  {
+   "id": "b1v27",
+   "layout": "a",
+   "duration_s": 40.1,
+   "edited_box_px": [
+    294,
+    318,
+    674,
+    998
+   ],
+   "cuts_per_s": 0.449,
+   "visual_change_every_s": 1.3,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.49,
+   "events": 42,
+   "top_techniques": [
+    "keyword_colour",
+    "flash_transition",
+    "image_card",
+    "background_stage"
+   ],
+   "topic": "low mood of new mothers after giving birth: what it is, how long it lasts, when to see a doctor",
+   "hook": "a pink stage with a photo of a mother holding a baby on the right; a question headline with the topic word in big pink types on at the left",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, left) and Edit (large, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v28",
+   "layout": "b",
+   "duration_s": 6.0,
+   "edited_box_px": [
+    26,
+    0,
+    358,
+    590
+   ],
+   "cuts_per_s": 0.67,
+   "visual_change_every_s": 0.6,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.0,
+   "events": 13,
+   "top_techniques": [
+    "punch_in",
+    "focus_pull_open",
+    "headline_hook",
+    "grid_background"
+   ],
+   "topic": "why people interrupt others in a conversation (communication advice)",
+   "hook": "opens on a blurred extreme close-up that zooms out and snaps sharp in 0.3 s, while a 3-word question title in cream serif caps builds word by word in a dark glowing box",
+   "same_talk_as": [
+    "b1v22"
+   ],
+   "layout_note": "2x2 collage of four different edited clips with a dark 'message me for edits' box in the middle; only the top-left clip is annotated (same talk as b1v22)"
+  },
+  {
+   "id": "b1v29",
+   "layout": "a",
+   "duration_s": 13.1,
+   "edited_box_px": [
+    261,
+    245,
+    634,
+    906
+   ],
+   "cuts_per_s": 0.914,
+   "visual_change_every_s": 0.6,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.14,
+   "events": 22,
+   "top_techniques": [
+    "kinetic_words",
+    "headline_behind_person",
+    "label_tag",
+    "ui_card"
+   ],
+   "topic": "fixing a bad credit score after missed payments",
+   "hook": "a huge shiny gold word sits behind the speaker's head with a small green pill line above it; at 0.9 s loan cards start popping in",
+   "same_talk_as": [
+    "b1v52"
+   ],
+   "layout_note": "cheap edit small left, pro edit large right on a light grey grid page; small dark price pills above each, a comment-to-get-the-raw-video CTA printed below"
+  },
+  {
+   "id": "b1v30",
+   "layout": "a",
+   "duration_s": 10.0,
+   "edited_box_px": [
+    246,
+    234,
+    630,
+    914
+   ],
+   "cuts_per_s": 0.301,
+   "visual_change_every_s": 0.7,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.47,
+   "events": 18,
+   "top_techniques": [
+    "background_stage",
+    "icon_badge",
+    "grade_shift",
+    "callout_box"
+   ],
+   "topic": "why AI chat answers will not replace a local estate agent",
+   "hook": "the opening is black and white with a red-cornered tracking square around the face and a caption underlined in red; at 1.2 s the square fills with red",
+   "same_talk_as": [
+    "b1v51"
+   ],
+   "layout_note": "a 'Before' card tilted behind on the left, the 'After' edit large on the right, light grey page; a comment-to-get-the-raw-video CTA printed below"
+  },
+  {
+   "id": "b1v31",
+   "layout": "plain",
+   "duration_s": 43.5,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.322,
+   "visual_change_every_s": 1.1,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.17,
+   "events": 39,
+   "top_techniques": [
+    "keyword_colour",
+    "ui_card",
+    "icon_badge",
+    "background_stage"
+   ],
+   "topic": "three things a short-form video editor must know to get hired and paid",
+   "hook": "the shot opens with a red tint that clears over 1.6 s while a view number behind the head ticks up inside a drawing ring and a dark settings card with toggles sits on the chest; a 'number + things' headline in orange caps lands at 1.3 s",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v32",
+   "layout": "plain",
+   "duration_s": 25.9,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.848,
+   "visual_change_every_s": 1.1,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 19,
+   "top_techniques": [
+    "broll_full",
+    "flash_transition",
+    "headline_hook",
+    "arrow_pointer"
+   ],
+   "topic": "a tap-to-review and tap-to-book phone stand shown in a barber shop",
+   "hook": "a 2-line yellow and white caps product claim with a tapping-hand cursor appears at the top over a barber preparing her tools; the second line pops in at 1.2 s",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v33",
+   "layout": "plain",
+   "duration_s": 39.3,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.28,
+   "visual_change_every_s": 1.3,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.22,
+   "events": 35,
+   "top_techniques": [
+    "keyword_colour",
+    "icon_row",
+    "icon_badge",
+    "grade_shift"
+   ],
+   "topic": "a reels growth trick: what the analytics of one viral reel showed",
+   "hook": "a faint grid over the room, a keypad of dark tiles over the chest with one lit tile, and the topic phrase in glowing neon orange by 1.3 s; at 2.9 s the whole room turns red for a 'break the internet' line",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v34",
+   "layout": "b",
+   "duration_s": 59.0,
+   "edited_box_px": [
+    174,
+    294,
+    542,
+    966
+   ],
+   "cuts_per_s": 0.423,
+   "visual_change_every_s": 1.6,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.12,
+   "events": 35,
+   "top_techniques": [
+    "image_card",
+    "headline_hook",
+    "keyword_colour",
+    "ui_card"
+   ],
+   "topic": "fixing a low credit score before applying for premium cards",
+   "hook": "the edit opens out of focus with a red-and-yellow caps warning headline and a dark bank card flying up over the chest; the score card that counts down follows at 15 s",
+   "same_talk_as": [],
+   "layout_note": "0-12.9 s the page owner talks full frame (his own captions, a before / after clip inset); from 12.9 s the edited video sits in a rounded card with a purple 'final edit' pill on a white page, a handle under it"
+  },
+  {
+   "id": "b1v35",
+   "layout": "a",
+   "duration_s": 35.6,
+   "edited_box_px": [
+    265,
+    245,
+    630,
+    902
+   ],
+   "cuts_per_s": 0.758,
+   "visual_change_every_s": 1.0,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.1,
+   "events": 43,
+   "top_techniques": [
+    "headline_behind_person",
+    "background_swap",
+    "keyword_colour",
+    "kinetic_words"
+   ],
+   "topic": "estate agents should show up online because buyers now ask AI chat apps for agents",
+   "hook": "a huge orange condensed word for the profession stands behind her head from the first frame; at 1.5 s the shot jumps into a phone-style AI chat screen with message bubbles popping around it",
+   "same_talk_as": [],
+   "layout_note": "cheap edit small left, pro edit large right on a light grey grid page; small dark price pills above each, a comment-to-get-the-raw-video CTA printed below; same speaker and topic as b1v30, a different edit"
+  },
+  {
+   "id": "b1v36",
+   "layout": "a",
+   "duration_s": 13.9,
+   "edited_box_px": [
+    294,
+    318,
+    678,
+    998
+   ],
+   "cuts_per_s": 0.721,
+   "visual_change_every_s": 0.5,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.36,
+   "events": 27,
+   "top_techniques": [
+    "kinetic_words",
+    "object_3d",
+    "ui_card",
+    "headline_hook"
+   ],
+   "topic": "a new free AI speech-to-text model means paid transcription services are no longer needed",
+   "hook": "opens on a tight close-up, cuts wider at 0.33 s while a 'the days of paying ...' phrase builds in glowing gold over large outline money signs on the chest",
+   "same_talk_as": [],
+   "layout_note": "Raw (small, tilted, left) and Edit (large, right) on a warm yellow page; labels 'Raw' and 'Edit' above"
+  },
+  {
+   "id": "b1v37",
+   "layout": "a",
+   "duration_s": 21.0,
+   "edited_box_px": [
+    246,
+    234,
+    630,
+    914
+   ],
+   "cuts_per_s": 0.524,
+   "visual_change_every_s": 1.4,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.51,
+   "events": 21,
+   "top_techniques": [
+    "kinetic_words",
+    "keyword_colour",
+    "background_stage",
+    "numbered_step"
+   ],
+   "topic": "three people skills (giving value, asking) that mean you will always earn a living",
+   "hook": "a small rust square grows into a pill with a 3-word 'three skills' title over the first speaker's chest, a small hand cursor taps it; at 1.1 s a cut to a cream stage where a big '3' tile pops",
+   "same_talk_as": [
+    "b1v09"
+   ],
+   "layout_note": "a 'Before' card tilted behind on the left, the 'After' edit large on the right, light grey page; a comment-to-get-the-raw-video CTA printed below"
+  },
+  {
+   "id": "b1v38",
+   "layout": "plain",
+   "duration_s": 24.5,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.98,
+   "visual_change_every_s": 0.7,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.2,
+   "events": 23,
+   "top_techniques": [
+    "broll_full",
+    "keyword_serif_mix",
+    "background_stage",
+    "keyword_colour"
+   ],
+   "topic": "a video editor showing how he turns a dull talking-head video into one people watch to the end",
+   "hook": "a question caption builds with one big yellow italic word and small scattered words around it, then at 2.2 s the raw black-and-white example clip is chopped into 9 fast cuts",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v39",
+   "layout": "a",
+   "duration_s": 14.7,
+   "edited_box_px": [
+    246,
+    234,
+    630,
+    914
+   ],
+   "cuts_per_s": 0.408,
+   "visual_change_every_s": 0.9,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.58,
+   "events": 25,
+   "top_techniques": [
+    "keyword_serif_mix",
+    "object_3d",
+    "punch_in",
+    "kinetic_words"
+   ],
+   "topic": "how you spend your days shows your future wealth better than your bank balance",
+   "hook": "a short clip of a guest saying a strong opinion; the caption builds word by word with a script word, a big glowing orange keyword and a small orange arrow cursor beside it; at 2.2 s a hard cut to a dark amber stage",
+   "same_talk_as": [
+    "b1v16"
+   ],
+   "layout_note": "a small tilted Before card behind on the left, the edit large on the right on a grey page, a comment-to-get-the-raw CTA printed below; a small 'After' tag on the top-left corner of the edit"
+  },
+  {
+   "id": "b1v40",
+   "layout": "a",
+   "duration_s": 12.1,
+   "edited_box_px": [
+    246,
+    234,
+    630,
+    914
+   ],
+   "cuts_per_s": 0.497,
+   "visual_change_every_s": 0.6,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.41,
+   "events": 22,
+   "top_techniques": [
+    "grid_background",
+    "label_tag",
+    "headline_hook",
+    "punch_in"
+   ],
+   "topic": "why some people get interrupted when they speak, and the two kinds of presence that fix it",
+   "hook": "a tight face shot with thin dashed guide lines; a dark glass bar with orange corner dots types a short question in serif caps; at 1.4 s two quick cuts open to a wider shot with a big question caption",
+   "same_talk_as": [
+    "b1v22"
+   ],
+   "layout_note": "a small tilted Before card behind on the left, the edit large on the right on a grey page, a comment-to-get-the-raw CTA printed below; same talk and nearly the same edit as b1v22"
+  },
+  {
+   "id": "b1v41",
+   "layout": "plain",
+   "duration_s": 23.6,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.254,
+   "visual_change_every_s": 1.8,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.0,
+   "events": 22,
+   "top_techniques": [
+    "keyword_colour",
+    "ui_card",
+    "punch_in",
+    "jump_cut"
+   ],
+   "topic": "editing tip: put sound effects (riser, whoosh, impact) on the cuts instead of only cutting to music",
+   "hook": "the speaker crosses his hands in a 'stop' sign with a one-word caption, then a short line with an orange glowing keyword; at 1.9 s an editing timeline panel slides down from the top",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v42",
+   "layout": "a",
+   "duration_s": 48.6,
+   "edited_box_px": [
+    230,
+    226,
+    630,
+    942
+   ],
+   "cuts_per_s": 0.412,
+   "visual_change_every_s": 1.9,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.24,
+   "events": 31,
+   "top_techniques": [
+    "checklist_card",
+    "jump_cut",
+    "broll_full",
+    "kinetic_words"
+   ],
+   "topic": "a business owner must learn to hire and build systems instead of doing everything alone",
+   "hook": "the first frame is blurred and snaps sharp in 0.5 s while a big 2-line caps headline (orange outline top line, white bottom line) sits over the chest until 4.4 s",
+   "same_talk_as": [],
+   "layout_note": "a small black-and-white RAW card on the left, the FINAL edit large on the right, each with a small dark price pill above, on a white page; a purple slogan strip printed below"
+  },
+  {
+   "id": "b1v43",
+   "layout": "b",
+   "duration_s": 29.8,
+   "edited_box_px": [
+    138,
+    306,
+    574,
+    1078
+   ],
+   "cuts_per_s": 0.369,
+   "visual_change_every_s": 1.5,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.1,
+   "events": 33,
+   "top_techniques": [
+    "keyword_serif_mix",
+    "counter_roll",
+    "ui_card",
+    "jump_cut"
+   ],
+   "topic": "how a beginner video editor stops watching tutorials and gets paying clients",
+   "hook": "a round income counter with a ring of weekday letters sits behind the head and rolls up from a few hundred to a few thousand; at 1.5 s a 2-word job title gets an underline drawn under it",
+   "same_talk_as": [
+    "b1v03"
+   ],
+   "layout_note": "one rounded phone frame in the middle of a grey page, a short price question printed above it and a creator handle below; the video inside is the same edit as b1v03 (same times)"
+  },
+  {
+   "id": "b1v44",
+   "layout": "b",
+   "duration_s": 10.5,
+   "edited_box_px": [
+    423,
+    4,
+    843,
+    709
+   ],
+   "cuts_per_s": 0.478,
+   "visual_change_every_s": 1.5,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.28,
+   "events": 13,
+   "top_techniques": [
+    "keyword_colour",
+    "broll_full",
+    "jump_cut",
+    "icon_badge"
+   ],
+   "topic": "why now is a good time to buy a home: many homes for sale, sellers ready to deal, buyers in control",
+   "hook": "a question caption builds word by word, a big gold glowing 2-word key phrase at 1.2 s, then a house icon tile pops over the chest at 1.8 s",
+   "same_talk_as": [],
+   "layout_note": "a landscape page with three vertical edits side by side (a man by a coastal town on the left, a woman in a white top on the right); only the middle one is annotated"
+  },
+  {
+   "id": "b1v45",
+   "layout": "a",
+   "duration_s": 14.8,
+   "edited_box_px": [
+    294,
+    322,
+    674,
+    998
+   ],
+   "cuts_per_s": 0.541,
+   "visual_change_every_s": 0.9,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.67,
+   "events": 21,
+   "top_techniques": [
+    "headline_full_screen",
+    "background_stage",
+    "object_3d",
+    "keyword_serif_mix"
+   ],
+   "topic": "putting things off is often fear of not being perfect; only a few people use high standards to their advantage",
+   "hook": "the speaker in a purple-white duotone with thin grid lines; a black bar holds a small sans line and a big italic serif number phrase; at 1.0 s a cut to a lavender grid stage",
+   "same_talk_as": [],
+   "layout_note": "a small Raw card on the left, the Edit on the right on a yellow page"
+  },
+  {
+   "id": "b1v46",
+   "layout": "c",
+   "duration_s": 14.1,
+   "edited_box_px": [
+    126,
+    72,
+    618,
+    934
+   ],
+   "cuts_per_s": 1.777,
+   "visual_change_every_s": 0.5,
+   "graphics_at_once_max": 1,
+   "share_full_screen_graphics": 0.0,
+   "events": 14,
+   "top_techniques": [
+    "broll_full",
+    "clone_echo",
+    "silhouette_flash",
+    "grade_shift"
+   ],
+   "topic": "a men's fashion look: one model walking and posing outside a glass-front building",
+   "hook": "a slow-motion back-to-front turn of the model in close-up; at 1.3 s a small cut-out copy of him walking appears at the left edge, and at 1.67 s the cuts start on the beat",
+   "same_talk_as": [],
+   "layout_note": "the edited video in a rounded frame in the upper middle of a yellow page; the editor's timeline (adjustment layer, clips, audio wave) fills the lower third"
+  },
+  {
+   "id": "b1v47",
+   "layout": "b",
+   "duration_s": 18.0,
+   "edited_box_px": [
+    142,
+    310,
+    574,
+    1074
+   ],
+   "cuts_per_s": 0.334,
+   "visual_change_every_s": 0.9,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.13,
+   "events": 31,
+   "top_techniques": [
+    "keyword_colour",
+    "ui_card",
+    "icon_row",
+    "background_stage"
+   ],
+   "topic": "why a good local trade business still needs people to know about it",
+   "hook": "from the first frame a big gold 2-word praise phrase sits on the chest with a dark star-rating card under it",
+   "same_talk_as": [],
+   "layout_note": "the edited video in one rounded phone-style frame on a light grey page; a price question headline above it and the editor's handle below"
+  },
+  {
+   "id": "b1v48",
+   "layout": "plain",
+   "duration_s": 56.8,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.0,
+   "visual_change_every_s": 3.8,
+   "graphics_at_once_max": 1,
+   "share_full_screen_graphics": 0.0,
+   "events": 16,
+   "top_techniques": [
+    "broll_full",
+    "cross_dissolve",
+    "headline_hook",
+    "speed_ramp"
+   ],
+   "topic": "a promo of a holiday home resort on a green hillside: chalets with pools, a sports court, a grill pavilion, the valley view",
+   "hook": "the drone starts inside a room by a hot tub and flies out through the open sliding door; the property's name in white serif caps appears as it passes the door frame, then the camera rises over the pool",
+   "same_talk_as": [],
+   "layout_note": "the edited video fills the whole frame; nothing around it"
+  },
+  {
+   "id": "b1v49",
+   "layout": "c",
+   "duration_s": 27.2,
+   "edited_box_px": [
+    58,
+    170,
+    366,
+    722
+   ],
+   "cuts_per_s": 0.698,
+   "visual_change_every_s": 0.8,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.48,
+   "events": 37,
+   "top_techniques": [
+    "headline_behind_person",
+    "background_stage",
+    "particles_objects",
+    "ui_card"
+   ],
+   "topic": "home-service businesses wasting money on lead platforms, and a free online class about a better system",
+   "hook": "banknotes fly across the speaker, a quick zoom blur, and a huge amount word lands behind his head by 1.2 s; at 1.5 s a hard cut to a dark stage where three platform cards pop in",
+   "same_talk_as": [],
+   "layout_note": "the final video small at top left (a 'Final Video' tag over it), its script text in a light card at top right, the editor's multi-track timeline across the lower half, on a white page"
+  },
+  {
+   "id": "b1v50",
+   "layout": "a",
+   "duration_s": 76.7,
+   "edited_box_px": [
+    278,
+    334,
+    654,
+    1002
+   ],
+   "cuts_per_s": 1.708,
+   "visual_change_every_s": 0.5,
+   "graphics_at_once_max": 3,
+   "share_full_screen_graphics": 0.47,
+   "events": 36,
+   "top_techniques": [
+    "broll_full",
+    "image_card",
+    "headline_full_screen",
+    "numbered_step"
+   ],
+   "topic": "how a teen clothing brand fell out of fashion and came back",
+   "hook": "crumpled-paper news clippings flicker every 0.1 s while one question phrase stays highlighted in yellow in the same spot; the caption builds a 2-word key phrase by 1.9 s",
+   "same_talk_as": [],
+   "layout_note": "a cheap version (only a sound wave on a tan card) small on the left, the pro edit in a tall rounded card on the right, on a blue gradient page with price labels above each and a handle under them"
+  },
+  {
+   "id": "b1v51",
+   "layout": "plain",
+   "duration_s": 15.8,
+   "edited_box_px": [
+    0,
+    0,
+    720,
+    1280
+   ],
+   "cuts_per_s": 0.316,
+   "visual_change_every_s": 0.7,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.67,
+   "events": 28,
+   "top_techniques": [
+    "background_stage",
+    "chat_bubble",
+    "morph_dissolve",
+    "icon_badge"
+   ],
+   "topic": "estate agents being found through AI chat answers, and why they should get ready for it",
+   "hook": "a mock phone chat: a blue message asks for the clip to be edited to go viral, the raw clip is sent as a thumbnail, typing dots, then a reply with the finished video and a tap on play",
+   "same_talk_as": [
+    "b1v30"
+   ],
+   "layout_note": "the edited video fills the whole frame; it opens with a mock chat where someone sends a raw clip and asks for an edit, then plays the edit"
+  },
+  {
+   "id": "b1v52",
+   "layout": "b",
+   "duration_s": 13.1,
+   "edited_box_px": [
+    10,
+    14,
+    356,
+    583
+   ],
+   "cuts_per_s": 0.914,
+   "visual_change_every_s": 0.5,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.14,
+   "events": 27,
+   "top_techniques": [
+    "label_tag",
+    "image_card",
+    "headline_behind_person",
+    "broll_inset"
+   ],
+   "topic": "a bad credit score blocking a car, a home and new credit, and an offer to help fix it",
+   "hook": "a huge gold 3D word for being turned down sits behind the head with a small dark tag above it and two upset face stickers; at 0.9 s the speaker blurs and a car card pops in",
+   "same_talk_as": [
+    "b1v29"
+   ],
+   "layout_note": "a 2x2 collage of four edited versions of the same talk with a dark comment-for-a-tutorial call-to-action box over the middle; only the top-left video is annotated (same talk as b1v29)"
+  },
+  {
+   "id": "b1v53",
+   "layout": "a",
+   "duration_s": 24.2,
+   "edited_box_px": [
+    230,
+    170,
+    630,
+    942
+   ],
+   "cuts_per_s": 0.248,
+   "visual_change_every_s": 1.9,
+   "graphics_at_once_max": 2,
+   "share_full_screen_graphics": 0.19,
+   "events": 17,
+   "top_techniques": [
+    "kinetic_words",
+    "punch_in",
+    "slow_push",
+    "headline_behind_person"
+   ],
+   "topic": "big decisions: you will never feel fully ready, take the first step",
+   "hook": "the shot eases out from a close framing while captions start; at 1.9 s a blue blurred block turns into a tall white 2-word caps headline behind her head",
+   "same_talk_as": [],
+   "layout_note": "a small black-and-white RAW clip on the left and the large FINAL edit on the right (dark 'final' pill on top), on a white page; a purple slogan strip with a 4-part formula below"
+  },
+  {
+   "id": "b1v54",
+   "layout": "b",
+   "duration_s": 14.5,
+   "edited_box_px": [
+    374,
+    262,
+    626,
+    714
+   ],
+   "cuts_per_s": 1.034,
+   "visual_change_every_s": 0.8,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.57,
+   "events": 21,
+   "top_techniques": [
+    "background_stage",
+    "kinetic_words",
+    "label_tag",
+    "face_circle"
+   ],
+   "topic": "a tech founder on how people will use many AI tools",
+   "hook": "the guest at the mic with a 2-word line whose key word sits in a blue box, then at 0.6 s a hard cut to the host framed by thick blue bands with the question in the top band",
+   "same_talk_as": [
+    "b1v55"
+   ],
+   "layout_note": "a collage of five edited phone-shaped clips on a light grey page under a two-line 'comment to get the project file' caption; the top-right clip (a podcast edit) is measured"
+  },
+  {
+   "id": "b1v55",
+   "layout": "a",
+   "duration_s": 18.0,
+   "edited_box_px": [
+    246,
+    234,
+    630,
+    914
+   ],
+   "cuts_per_s": 0.611,
+   "visual_change_every_s": 0.9,
+   "graphics_at_once_max": 4,
+   "share_full_screen_graphics": 0.49,
+   "events": 25,
+   "top_techniques": [
+    "label_tag",
+    "morph_dissolve",
+    "background_stage",
+    "kinetic_words"
+   ],
+   "topic": "a tech founder on how people will use many AI tools (same podcast edit as b1v54, longer cut)",
+   "hook": "the guest at the mic with a key word in a blue box, then at 0.6 s the host framed by thick blue bands with the question split between the top and bottom bands",
+   "same_talk_as": [
+    "b1v54"
+   ],
+   "layout_note": "a tilted 'Before' card behind on the left, the edit (small 'After' tag) large on the right, on a light grey page; a comment-to-get-the-raw-video call to action printed below"
+  }
+ ]
+}

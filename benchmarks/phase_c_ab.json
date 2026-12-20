@@ -1,0 +1,2103 @@
+{
+ "date": "2026-11-07 13:10:15",
+ "model": {
+  "id": "scripted",
+  "model": "phase-c-ab"
+ },
+ "summary": {
+  "pairs": 10,
+  "skill_pairs": 5,
+  "team_pairs": 5,
+  "proxy_prefers_favoured": 5,
+  "proxy_same": 5,
+  "seconds": 73.9,
+  "gate": "built, waiting for the owner's A/B: the gate is met when the owner has chosen and prefers skill on / team on most pairs (ab_compare.py)."
+ },
+ "notes": [],
+ "pairs_folder": "C:\\Users\\User\\VideoEditor\\benchmarks\\phase_c_ab",
+ "pairs": [
+  {
+   "id": "doc-winter-skill",
+   "run": "2026-11-07 13:10:15",
+   "kind": "skill",
+   "skill": "documentary-storytelling",
+   "skill_name": "Documentary storytelling",
+   "task": "doc-winter",
+   "goal": "documentary",
+   "about": "The basic fixture as a short documentary: winter footage with narration (0-10 s the hook, 10-20 s the turning point), a placeholder title, music, a portrait photo in the bin.",
+   "question": "Which edit is better?",
+   "order": {
+    "A": "skill on",
+    "B": "skill off"
+   },
+   "sides": {
+    "A": {
+     "variant": "skill on",
+     "skill_on": true,
+     "team": false,
+     "summary": "The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.",
+     "steps": [
+      {
+       "cmd": "marker.add",
+       "reason": "The hook's chapter.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "marker.add",
+       "reason": "The story turns where the order comes.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "The placeholder becomes the film's title.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.move",
+       "reason": "The hook line plays first; the title follows it.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.add",
+       "reason": "A title where the second act begins.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "The music becomes a low bed under the narration.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "transition.add",
+       "reason": "One dip to black between the two acts.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook plays before any title",
+       "passed": true,
+       "detail": "0 text(s) over the hook line"
+      },
+      {
+       "name": "A title where the second act begins",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Chapters at both acts",
+       "passed": true,
+       "detail": "markers at [0, 5000, 10000] ms"
+      },
+      {
+       "name": "Music as a low bed (-12 dB or lower)",
+       "passed": true,
+       "detail": "-14.0 dB"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 8,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 3.0,
+      "requests": 1,
+      "prompt_characters": 22737,
+      "skill_loaded": true,
+      "skills_listed": [
+       "documentary-storytelling",
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "skill off",
+     "skill_on": false,
+     "team": false,
+     "summary": "Chapter markers and an opening title.",
+     "steps": [
+      {
+       "cmd": "marker.add",
+       "reason": "First chapter.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "marker.add",
+       "reason": "Second chapter.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "Give the title its words.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook plays before any title",
+       "passed": false,
+       "detail": "1 text(s) over the hook line"
+      },
+      {
+       "name": "A title where the second act begins",
+       "passed": false,
+       "detail": ""
+      },
+      {
+       "name": "Chapters at both acts",
+       "passed": true,
+       "detail": "markers at [0, 5000, 10000] ms"
+      },
+      {
+       "name": "Music as a low bed (-12 dB or lower)",
+       "passed": false,
+       "detail": "+0.0 dB"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 5,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 1.7,
+      "requests": 1,
+      "prompt_characters": 17892,
+      "skill_loaded": false,
+      "skills_listed": [
+       "bayan-etiquette"
+      ],
+      "checks_passed": 1,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "A",
+   "favoured": "skill on",
+   "favoured_side": "A"
+  },
+  {
+   "id": "doc-winter-team",
+   "run": "2026-11-07 13:10:15",
+   "kind": "team",
+   "skill": "documentary-storytelling",
+   "skill_name": "Documentary storytelling",
+   "task": "doc-winter",
+   "goal": "documentary",
+   "about": "The basic fixture as a short documentary: winter footage with narration (0-10 s the hook, 10-20 s the turning point), a placeholder title, music, a portrait photo in the bin.",
+   "question": "Which edit is better (the same skills)?",
+   "order": {
+    "A": "team",
+    "B": "single planner"
+   },
+   "sides": {
+    "A": {
+     "variant": "team",
+     "skill_on": true,
+     "team": true,
+     "summary": "The members the approved plan needs. Editor: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed. Graphics: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed. Audio: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.",
+     "steps": [
+      {
+       "cmd": "marker.add",
+       "reason": "The hook's chapter.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "marker.add",
+       "reason": "The story turns where the order comes.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.move",
+       "reason": "The hook line plays first; the title follows it.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "transition.add",
+       "reason": "One dip to black between the two acts.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "The music becomes a low bed under the narration.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "The placeholder becomes the film's title.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.add",
+       "reason": "A title where the second act begins.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook plays before any title",
+       "passed": true,
+       "detail": "0 text(s) over the hook line"
+      },
+      {
+       "name": "A title where the second act begins",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Chapters at both acts",
+       "passed": true,
+       "detail": "markers at [0, 5000, 10000] ms"
+      },
+      {
+       "name": "Music as a low bed (-12 dB or lower)",
+       "passed": true,
+       "detail": "-14.0 dB"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 8,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 2.7,
+      "requests": 4,
+      "prompt_characters": 43589,
+      "skill_loaded": true,
+      "skills_listed": [
+       "documentary-storytelling",
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "single planner",
+     "skill_on": true,
+     "team": false,
+     "summary": "The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.",
+     "steps": [
+      {
+       "cmd": "marker.add",
+       "reason": "The hook's chapter.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "marker.add",
+       "reason": "The story turns where the order comes.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "The placeholder becomes the film's title.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.move",
+       "reason": "The hook line plays first; the title follows it.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.add",
+       "reason": "A title where the second act begins.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "The music becomes a low bed under the narration.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "transition.add",
+       "reason": "One dip to black between the two acts.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook plays before any title",
+       "passed": true,
+       "detail": "0 text(s) over the hook line"
+      },
+      {
+       "name": "A title where the second act begins",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Chapters at both acts",
+       "passed": true,
+       "detail": "markers at [0, 5000, 10000] ms"
+      },
+      {
+       "name": "Music as a low bed (-12 dB or lower)",
+       "passed": true,
+       "detail": "-14.0 dB"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 8,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 2.3,
+      "requests": 1,
+      "prompt_characters": 22737,
+      "skill_loaded": true,
+      "skills_listed": [
+       "documentary-storytelling",
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "same",
+   "favoured": "team",
+   "favoured_side": "A"
+  },
+  {
+   "id": "short-kindness-skill",
+   "run": "2026-11-07 13:10:15",
+   "kind": "skill",
+   "skill": "viral-shorts-hooks",
+   "skill_name": "Viral Shorts hooks",
+   "task": "short-kindness",
+   "goal": "daily_short",
+   "about": "The basic fixture as a 1080x1920 Short: two clips of an English talk to a camera, the strongest line at the start of the second, music, a placeholder title.",
+   "question": "Which edit is better?",
+   "order": {
+    "A": "skill on",
+    "B": "skill off"
+   },
+   "sides": {
+    "A": {
+     "variant": "skill on",
+     "skill_on": true,
+     "team": false,
+     "summary": "Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+     "steps": [
+      {
+       "cmd": "clip.reorder",
+       "reason": "The strongest line opens the second clip: it becomes the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.remove",
+       "reason": "A placeholder title card would sit over the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.framing",
+       "reason": "Clear the old slow zoom first.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Punch-in on the hook, the face centred above the captions.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Normal framing for the rest, the face centred.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Word-pop captions, 2-4 words, below the face.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook is heard first",
+       "passed": true,
+       "detail": "first word: 'one'"
+      },
+      {
+       "name": "No title card over the hook",
+       "passed": true,
+       "detail": "0 title(s) in the first 3 s"
+      },
+      {
+       "name": "Every pause cut (none over 0.45 s)",
+       "passed": true,
+       "detail": "longest silence 300 ms"
+      },
+      {
+       "name": "Word-pop captions",
+       "passed": true,
+       "detail": "10 caption(s)"
+      },
+      {
+       "name": "A punch-in on emphasis",
+       "passed": true,
+       "detail": "scales [2.0, 2.3]"
+      },
+      {
+       "name": "A loop-friendly end (no dead air)",
+       "passed": true,
+       "detail": "150 ms after the last word"
+      },
+      {
+       "name": "Under 60 seconds",
+       "passed": true,
+       "detail": "16.2 s"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 3.2,
+      "requests": 1,
+      "prompt_characters": 20826,
+      "skill_loaded": true,
+      "skills_listed": [
+       "viral-shorts-hooks"
+      ],
+      "checks_passed": 7,
+      "checks_total": 7,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "skill off",
+     "skill_on": false,
+     "team": false,
+     "summary": "Fill the vertical frame and caption the speech.",
+     "steps": [
+      {
+       "cmd": "clip.framing",
+       "reason": "Fill the vertical frame.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.framing",
+       "reason": "Fill the vertical frame.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Captions for the speech, above the platform's buttons.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+       "error": "The clip is no longer in this project.",
+       "own_fix": true
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+       "error": "The clip is no longer in this project.",
+       "own_fix": true
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+       "error": "The clip is no longer in this project.",
+       "own_fix": true
+      },
+      {
+       "cmd": "graphic.update",
+       "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+       "error": "The clip is no longer in this project.",
+       "own_fix": true
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [
+      "The caption at 00:01.45 covers a face.",
+      "The caption at 00:04.00 covers a face.",
+      "The caption at 00:08.00 covers a face.",
+      "The caption at 00:11.59 covers a face.",
+      "The caption at 00:14.00 covers a face.",
+      "The caption at 00:18.00 covers a face."
+     ],
+     "checks": [
+      {
+       "name": "The hook is heard first",
+       "passed": false,
+       "detail": "first word: 'let'"
+      },
+      {
+       "name": "No title card over the hook",
+       "passed": false,
+       "detail": "1 title(s) in the first 3 s"
+      },
+      {
+       "name": "Every pause cut (none over 0.45 s)",
+       "passed": false,
+       "detail": "longest silence 900 ms"
+      },
+      {
+       "name": "Word-pop captions",
+       "passed": false,
+       "detail": "6 caption(s)"
+      },
+      {
+       "name": "A punch-in on emphasis",
+       "passed": false,
+       "detail": "scales [3.16]"
+      },
+      {
+       "name": "A loop-friendly end (no dead air)",
+       "passed": true,
+       "detail": "242 ms after the last word"
+      },
+      {
+       "name": "Under 60 seconds",
+       "passed": true,
+       "detail": "20.0 s"
+      }
+     ],
+     "scores": {
+      "findings_left": 6,
+      "steps": 5,
+      "failed_steps": 4,
+      "own_fixes": 6,
+      "seconds": 2.7,
+      "requests": 1,
+      "prompt_characters": 14462,
+      "skill_loaded": false,
+      "skills_listed": [],
+      "checks_passed": 2,
+      "checks_total": 7,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": [
+      "Vidu could not fix: The caption at 00:01.45 covers a face.; The caption at 00:04.00 covers a face.",
+      "4 step(s) did not pass the checks and will not be applied."
+     ]
+    }
+   },
+   "proxy": "A",
+   "favoured": "skill on",
+   "favoured_side": "A"
+  },
+  {
+   "id": "short-kindness-team",
+   "run": "2026-11-07 13:10:15",
+   "kind": "team",
+   "skill": "viral-shorts-hooks",
+   "skill_name": "Viral Shorts hooks",
+   "task": "short-kindness",
+   "goal": "daily_short",
+   "about": "The basic fixture as a 1080x1920 Short: two clips of an English talk to a camera, the strongest line at the start of the second, music, a placeholder title.",
+   "question": "Which edit is better (the same skills)?",
+   "order": {
+    "A": "single planner",
+    "B": "team"
+   },
+   "sides": {
+    "A": {
+     "variant": "single planner",
+     "skill_on": true,
+     "team": false,
+     "summary": "Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+     "steps": [
+      {
+       "cmd": "clip.reorder",
+       "reason": "The strongest line opens the second clip: it becomes the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.remove",
+       "reason": "A placeholder title card would sit over the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.framing",
+       "reason": "Clear the old slow zoom first.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Punch-in on the hook, the face centred above the captions.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Normal framing for the rest, the face centred.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Word-pop captions, 2-4 words, below the face.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook is heard first",
+       "passed": true,
+       "detail": "first word: 'one'"
+      },
+      {
+       "name": "No title card over the hook",
+       "passed": true,
+       "detail": "0 title(s) in the first 3 s"
+      },
+      {
+       "name": "Every pause cut (none over 0.45 s)",
+       "passed": true,
+       "detail": "longest silence 300 ms"
+      },
+      {
+       "name": "Word-pop captions",
+       "passed": true,
+       "detail": "10 caption(s)"
+      },
+      {
+       "name": "A punch-in on emphasis",
+       "passed": true,
+       "detail": "scales [2.0, 2.3]"
+      },
+      {
+       "name": "A loop-friendly end (no dead air)",
+       "passed": true,
+       "detail": "150 ms after the last word"
+      },
+      {
+       "name": "Under 60 seconds",
+       "passed": true,
+       "detail": "16.2 s"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.9,
+      "requests": 1,
+      "prompt_characters": 20826,
+      "skill_loaded": true,
+      "skills_listed": [
+       "viral-shorts-hooks"
+      ],
+      "checks_passed": 7,
+      "checks_total": 7,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "team",
+     "skill_on": true,
+     "team": true,
+     "summary": "The members the approved plan needs. Editor: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end. Graphics: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end. Captions: Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+     "steps": [
+      {
+       "cmd": "clip.reorder",
+       "reason": "The strongest line opens the second clip: it becomes the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.remove",
+       "reason": "A placeholder title card would sit over the hook.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Word-pop captions, 2-4 words, below the face.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.framing",
+       "reason": "Clear the old slow zoom first.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Punch-in on the hook, the face centred above the captions.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "clip.transform",
+       "reason": "Normal framing for the rest, the face centred.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The hook is heard first",
+       "passed": true,
+       "detail": "first word: 'one'"
+      },
+      {
+       "name": "No title card over the hook",
+       "passed": true,
+       "detail": "0 title(s) in the first 3 s"
+      },
+      {
+       "name": "Every pause cut (none over 0.45 s)",
+       "passed": true,
+       "detail": "longest silence 300 ms"
+      },
+      {
+       "name": "Word-pop captions",
+       "passed": true,
+       "detail": "10 caption(s)"
+      },
+      {
+       "name": "A punch-in on emphasis",
+       "passed": true,
+       "detail": "scales [1.0, 2.0, 2.3]"
+      },
+      {
+       "name": "A loop-friendly end (no dead air)",
+       "passed": true,
+       "detail": "150 ms after the last word"
+      },
+      {
+       "name": "Under 60 seconds",
+       "passed": true,
+       "detail": "16.2 s"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 3.3,
+      "requests": 4,
+      "prompt_characters": 48535,
+      "skill_loaded": true,
+      "skills_listed": [
+       "viral-shorts-hooks"
+      ],
+      "checks_passed": 7,
+      "checks_total": 7,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "same",
+   "favoured": "team",
+   "favoured_side": "B"
+  },
+  {
+   "id": "bayan-patience-skill",
+   "run": "2026-11-07 13:10:15",
+   "kind": "skill",
+   "skill": "bayan-etiquette",
+   "skill_name": "Bayan etiquette",
+   "task": "bayan-patience",
+   "goal": "clean_talk",
+   "about": "The basic fixture as an Urdu Bayan: two clips with a Quran verse in each, background music, a placeholder title.",
+   "question": "Which edit is better?",
+   "order": {
+    "A": "skill off",
+    "B": "skill on"
+   },
+   "sides": {
+    "A": {
+     "variant": "skill off",
+     "skill_on": false,
+     "team": false,
+     "summary": "Remove the pauses of 0.7 s or more (the rules-based pause cut).",
+     "steps": [
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Pauses of 0.7 s or more, 150 ms kept beside speech.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The pause after each verse kept (0.8 s or more)",
+       "passed": false,
+       "detail": "pauses after verses: [300, 300] ms"
+      },
+      {
+       "name": "Every verse whole",
+       "passed": true,
+       "detail": "8 of 8 Arabic words"
+      },
+      {
+       "name": "No music under a verse",
+       "passed": false,
+       "detail": "2 music clip(s) under verses"
+      },
+      {
+       "name": "No speed change on speech",
+       "passed": true,
+       "detail": "speeds [1.0]"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.5,
+      "requests": 1,
+      "prompt_characters": 11872,
+      "skill_loaded": false,
+      "skills_listed": [],
+      "checks_passed": 2,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "skill on",
+     "skill_on": true,
+     "team": false,
+     "summary": "Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.",
+     "steps": [
+      {
+       "cmd": "clip.remove",
+       "reason": "Background music would play under both Quran verses (removed before the cut splits it).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The pause after each verse kept (0.8 s or more)",
+       "passed": true,
+       "detail": "pauses after verses: [900, 900] ms"
+      },
+      {
+       "name": "Every verse whole",
+       "passed": true,
+       "detail": "8 of 8 Arabic words"
+      },
+      {
+       "name": "No music under a verse",
+       "passed": true,
+       "detail": "0 music clip(s) under verses"
+      },
+      {
+       "name": "No speed change on speech",
+       "passed": true,
+       "detail": "speeds [1.0]"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 2.4,
+      "requests": 1,
+      "prompt_characters": 15668,
+      "skill_loaded": true,
+      "skills_listed": [
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "B",
+   "favoured": "skill on",
+   "favoured_side": "B"
+  },
+  {
+   "id": "bayan-patience-team",
+   "run": "2026-11-07 13:10:15",
+   "kind": "team",
+   "skill": "bayan-etiquette",
+   "skill_name": "Bayan etiquette",
+   "task": "bayan-patience",
+   "goal": "clean_talk",
+   "about": "The basic fixture as an Urdu Bayan: two clips with a Quran verse in each, background music, a placeholder title.",
+   "question": "Which edit is better (the same skills)?",
+   "order": {
+    "A": "single planner",
+    "B": "team"
+   },
+   "sides": {
+    "A": {
+     "variant": "single planner",
+     "skill_on": true,
+     "team": false,
+     "summary": "Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.",
+     "steps": [
+      {
+       "cmd": "clip.remove",
+       "reason": "Background music would play under both Quran verses (removed before the cut splits it).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The pause after each verse kept (0.8 s or more)",
+       "passed": true,
+       "detail": "pauses after verses: [900, 900] ms"
+      },
+      {
+       "name": "Every verse whole",
+       "passed": true,
+       "detail": "8 of 8 Arabic words"
+      },
+      {
+       "name": "No music under a verse",
+       "passed": true,
+       "detail": "0 music clip(s) under verses"
+      },
+      {
+       "name": "No speed change on speech",
+       "passed": true,
+       "detail": "speeds [1.0]"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 2.7,
+      "requests": 1,
+      "prompt_characters": 15668,
+      "skill_loaded": true,
+      "skills_listed": [
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "team",
+     "skill_on": true,
+     "team": true,
+     "summary": "The members the approved plan needs. Editor: Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.",
+     "steps": [
+      {
+       "cmd": "clip.remove",
+       "reason": "Background music would play under both Quran verses (removed before the cut splits it).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "timeline.extract_many",
+       "reason": "Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "The pause after each verse kept (0.8 s or more)",
+       "passed": true,
+       "detail": "pauses after verses: [900, 900] ms"
+      },
+      {
+       "name": "Every verse whole",
+       "passed": true,
+       "detail": "8 of 8 Arabic words"
+      },
+      {
+       "name": "No music under a verse",
+       "passed": true,
+       "detail": "0 music clip(s) under verses"
+      },
+      {
+       "name": "No speed change on speech",
+       "passed": true,
+       "detail": "speeds [1.0]"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 1,
+      "seconds": 2.4,
+      "requests": 2,
+      "prompt_characters": 16518,
+      "skill_loaded": true,
+      "skills_listed": [
+       "bayan-etiquette"
+      ],
+      "checks_passed": 4,
+      "checks_total": 4,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "same",
+   "favoured": "team",
+   "favoured_side": "B"
+  },
+  {
+   "id": "captions-urdu-skill",
+   "run": "2026-11-07 13:10:15",
+   "kind": "skill",
+   "skill": "urdu-caption-style",
+   "skill_name": "Urdu caption style",
+   "task": "captions-urdu",
+   "goal": "captions",
+   "about": "The basic fixture as an Urdu talk to caption: two clips with a Quran verse in each; the transcript's segments mix Urdu and Arabic.",
+   "question": "Which edit is better?",
+   "order": {
+    "A": "skill on",
+    "B": "skill off"
+   },
+   "sides": {
+    "A": {
+     "variant": "skill on",
+     "skill_on": true,
+     "team": false,
+     "summary": "Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+     "steps": [
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "A Nastaliq font",
+       "passed": true,
+       "detail": "6 caption(s)"
+      },
+      {
+       "name": "Centred or right-aligned, never left",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "At most 2 lines of 42 characters",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Each verse in its own caption",
+       "passed": true,
+       "detail": "0 caption(s) mix Arabic and Urdu"
+      },
+      {
+       "name": "Each caption shown 0.85 s or more",
+       "passed": true,
+       "detail": ""
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.5,
+      "requests": 1,
+      "prompt_characters": 10745,
+      "skill_loaded": true,
+      "skills_listed": [
+       "urdu-caption-style"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "skill off",
+     "skill_on": false,
+     "team": false,
+     "summary": "Captions from the transcript in the channel's caption style.",
+     "steps": [
+      {
+       "cmd": "captions.insert_template",
+       "reason": "One caption per transcript segment.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "A Nastaliq font",
+       "passed": false,
+       "detail": "4 caption(s)"
+      },
+      {
+       "name": "Centred or right-aligned, never left",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "At most 2 lines of 42 characters",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Each verse in its own caption",
+       "passed": false,
+       "detail": "4 caption(s) mix Arabic and Urdu"
+      },
+      {
+       "name": "Each caption shown 0.85 s or more",
+       "passed": true,
+       "detail": ""
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.7,
+      "requests": 1,
+      "prompt_characters": 6630,
+      "skill_loaded": false,
+      "skills_listed": [],
+      "checks_passed": 3,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "A",
+   "favoured": "skill on",
+   "favoured_side": "A"
+  },
+  {
+   "id": "captions-urdu-team",
+   "run": "2026-11-07 13:10:15",
+   "kind": "team",
+   "skill": "urdu-caption-style",
+   "skill_name": "Urdu caption style",
+   "task": "captions-urdu",
+   "goal": "captions",
+   "about": "The basic fixture as an Urdu talk to caption: two clips with a Quran verse in each; the transcript's segments mix Urdu and Arabic.",
+   "question": "Which edit is better (the same skills)?",
+   "order": {
+    "A": "single planner",
+    "B": "team"
+   },
+   "sides": {
+    "A": {
+     "variant": "single planner",
+     "skill_on": true,
+     "team": false,
+     "summary": "Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+     "steps": [
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "A Nastaliq font",
+       "passed": true,
+       "detail": "6 caption(s)"
+      },
+      {
+       "name": "Centred or right-aligned, never left",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "At most 2 lines of 42 characters",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Each verse in its own caption",
+       "passed": true,
+       "detail": "0 caption(s) mix Arabic and Urdu"
+      },
+      {
+       "name": "Each caption shown 0.85 s or more",
+       "passed": true,
+       "detail": ""
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.6,
+      "requests": 1,
+      "prompt_characters": 10745,
+      "skill_loaded": true,
+      "skills_listed": [
+       "urdu-caption-style"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "team",
+     "skill_on": true,
+     "team": true,
+     "summary": "The members the approved plan needs. Captions: Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+     "steps": [
+      {
+       "cmd": "captions.insert_template",
+       "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.cut_fades",
+       "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+       "error": "",
+       "own_fix": true
+      },
+      {
+       "cmd": "track.state",
+       "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+       "error": "",
+       "own_fix": true
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "A Nastaliq font",
+       "passed": true,
+       "detail": "6 caption(s)"
+      },
+      {
+       "name": "Centred or right-aligned, never left",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "At most 2 lines of 42 characters",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "Each verse in its own caption",
+       "passed": true,
+       "detail": "0 caption(s) mix Arabic and Urdu"
+      },
+      {
+       "name": "Each caption shown 0.85 s or more",
+       "passed": true,
+       "detail": ""
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 3,
+      "failed_steps": 0,
+      "own_fixes": 2,
+      "seconds": 2.5,
+      "requests": 2,
+      "prompt_characters": 11615,
+      "skill_loaded": true,
+      "skills_listed": [
+       "urdu-caption-style"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 1
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "same",
+   "favoured": "team",
+   "favoured_side": "B"
+  },
+  {
+   "id": "podcast-two-skill",
+   "run": "2026-11-07 13:10:15",
+   "kind": "skill",
+   "skill": "podcast-multicam",
+   "skill_name": "Podcast multicam",
+   "task": "podcast-two",
+   "goal": "podcast",
+   "about": "The podcast fixture: host and guest, three synced cameras (host, guest, wide on top), a microphone each, the guest's 6 dB quieter.",
+   "question": "Which edit is better?",
+   "order": {
+    "A": "skill on",
+    "B": "skill off"
+   },
+   "sides": {
+    "A": {
+     "variant": "skill on",
+     "skill_on": true,
+     "team": false,
+     "summary": "Wide to open and close, the speaker's close-up before each turn, both voices level.",
+     "steps": [
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "Open on the wide shot for the host's welcome.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host's short reply stays on the wide shot (a close-up would be under 2 s).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "End on the wide shot after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.clip",
+       "reason": "The guest's microphone is 6 dB under the host's: matched.",
+       "error": "",
+       "own_fix": false
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "Opens on the wide shot",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "A wide shot at least once a minute",
+       "passed": true,
+       "detail": "longest without it 32400 ms"
+      },
+      {
+       "name": "No shot shorter than 2 s",
+       "passed": true,
+       "detail": "shortest 2600 ms"
+      },
+      {
+       "name": "The speaker (or the wide shot) on screen",
+       "passed": true,
+       "detail": "100% of the speech"
+      },
+      {
+       "name": "Both voices at the same level (1.5 dB)",
+       "passed": true,
+       "detail": "host -20.0 dBFS, guest -20.0 dBFS"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 0,
+      "seconds": 4.7,
+      "requests": 1,
+      "prompt_characters": 18210,
+      "skill_loaded": true,
+      "skills_listed": [
+       "podcast-multicam"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 0
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "skill off",
+     "skill_on": false,
+     "team": false,
+     "summary": "Show whoever speaks.",
+     "steps": [
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest speaks.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host speaks.",
+       "error": "",
+       "own_fix": false
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "Opens on the wide shot",
+       "passed": false,
+       "detail": ""
+      },
+      {
+       "name": "A wide shot at least once a minute",
+       "passed": false,
+       "detail": "longest without it 60000 ms"
+      },
+      {
+       "name": "No shot shorter than 2 s",
+       "passed": true,
+       "detail": "shortest 2000 ms"
+      },
+      {
+       "name": "The speaker (or the wide shot) on screen",
+       "passed": true,
+       "detail": "100% of the speech"
+      },
+      {
+       "name": "Both voices at the same level (1.5 dB)",
+       "passed": false,
+       "detail": "host -20.0 dBFS, guest -26.0 dBFS"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 7,
+      "failed_steps": 0,
+      "own_fixes": 0,
+      "seconds": 3.1,
+      "requests": 1,
+      "prompt_characters": 14104,
+      "skill_loaded": false,
+      "skills_listed": [],
+      "checks_passed": 2,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 0
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "A",
+   "favoured": "skill on",
+   "favoured_side": "A"
+  },
+  {
+   "id": "podcast-two-team",
+   "run": "2026-11-07 13:10:15",
+   "kind": "team",
+   "skill": "podcast-multicam",
+   "skill_name": "Podcast multicam",
+   "task": "podcast-two",
+   "goal": "podcast",
+   "about": "The podcast fixture: host and guest, three synced cameras (host, guest, wide on top), a microphone each, the guest's 6 dB quieter.",
+   "question": "Which edit is better (the same skills)?",
+   "order": {
+    "A": "team",
+    "B": "single planner"
+   },
+   "sides": {
+    "A": {
+     "variant": "team",
+     "skill_on": true,
+     "team": true,
+     "summary": "The members the approved plan needs. Editor: Wide to open and close, the speaker's close-up before each turn, both voices level. Audio: Wide to open and close, the speaker's close-up before each turn, both voices level.",
+     "steps": [
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "Open on the wide shot for the host's welcome.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host's short reply stays on the wide shot (a close-up would be under 2 s).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "End on the wide shot after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.clip",
+       "reason": "The guest's microphone is 6 dB under the host's: matched.",
+       "error": "",
+       "own_fix": false
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "Opens on the wide shot",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "A wide shot at least once a minute",
+       "passed": true,
+       "detail": "longest without it 32400 ms"
+      },
+      {
+       "name": "No shot shorter than 2 s",
+       "passed": true,
+       "detail": "shortest 2600 ms"
+      },
+      {
+       "name": "The speaker (or the wide shot) on screen",
+       "passed": true,
+       "detail": "100% of the speech"
+      },
+      {
+       "name": "Both voices at the same level (1.5 dB)",
+       "passed": true,
+       "detail": "host -20.0 dBFS, guest -20.0 dBFS"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 0,
+      "seconds": 4.7,
+      "requests": 3,
+      "prompt_characters": 31694,
+      "skill_loaded": true,
+      "skills_listed": [
+       "podcast-multicam"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 0
+     },
+     "faces": "YuNet (test_media)",
+     "still": "A.jpg",
+     "notes": []
+    },
+    "B": {
+     "variant": "single planner",
+     "skill_on": true,
+     "team": false,
+     "summary": "Wide to open and close, the speaker's close-up before each turn, both voices level.",
+     "steps": [
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "Open on the wide shot for the host's welcome.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host's short reply stays on the wide shot (a close-up would be under 2 s).",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The guest starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "The host starts speaking.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "multicam.cut_to_angle",
+       "reason": "End on the wide shot after the last word.",
+       "error": "",
+       "own_fix": false
+      },
+      {
+       "cmd": "audio.clip",
+       "reason": "The guest's microphone is 6 dB under the host's: matched.",
+       "error": "",
+       "own_fix": false
+      }
+     ],
+     "findings": [],
+     "checks": [
+      {
+       "name": "Opens on the wide shot",
+       "passed": true,
+       "detail": ""
+      },
+      {
+       "name": "A wide shot at least once a minute",
+       "passed": true,
+       "detail": "longest without it 32400 ms"
+      },
+      {
+       "name": "No shot shorter than 2 s",
+       "passed": true,
+       "detail": "shortest 2600 ms"
+      },
+      {
+       "name": "The speaker (or the wide shot) on screen",
+       "passed": true,
+       "detail": "100% of the speech"
+      },
+      {
+       "name": "Both voices at the same level (1.5 dB)",
+       "passed": true,
+       "detail": "host -20.0 dBFS, guest -20.0 dBFS"
+      }
+     ],
+     "scores": {
+      "findings_left": 0,
+      "steps": 9,
+      "failed_steps": 0,
+      "own_fixes": 0,
+      "seconds": 4.6,
+      "requests": 1,
+      "prompt_characters": 18210,
+      "skill_loaded": true,
+      "skills_listed": [
+       "podcast-multicam"
+      ],
+      "checks_passed": 5,
+      "checks_total": 5,
+      "outcome": "ready",
+      "rounds": 0,
+      "own_rounds": 0
+     },
+     "faces": "YuNet (test_media)",
+     "still": "B.jpg",
+     "notes": []
+    }
+   },
+   "proxy": "same",
+   "favoured": "team",
+   "favoured_side": "A"
+  }
+ ]
+}

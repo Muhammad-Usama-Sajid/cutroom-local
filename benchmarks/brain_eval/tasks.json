@@ -1,0 +1,389 @@
+{
+ "format": "cutroom-brain-eval-tasks",
+ "version": 1,
+ "about": [
+  "The edit brain's golden tasks (task EVAL, 15 Nov 2026).",
+  "brain_eval.py plans each task with each planner and scores the result.",
+  "'must' = hard expectations (a miss is a failure); 'should' = soft expectations (scored 0-1).",
+  "Times are in seconds.",
+  "Media paths are relative to the repository (test_media is git-ignored and stays local).",
+  "'external' media is read where it is and never copied into the repository.",
+  "Generated media ('make') is built by brain_eval.py in its media folder (outside the repository)."
+ ],
+ "media": {
+  "fam": {
+   "file": "C:/Users/user/Videos/CutroomAgent/fam/fam.mp4",
+   "external": true,
+   "about": "The owner's family clip: 21 s, 2160 x 4096, no sound (read only)."
+  },
+  "mosque_night": {"file": "test_media/golden/broll/mixkit_4312_mosque_during_the_night_1080p.mp4"},
+  "ancient_mosque": {"file": "test_media/golden/broll/mixkit_4311_ancient_mosque_1080p.mp4"},
+  "waterfall": {"file": "test_media/golden/broll/mixkit_2213_waterfall_in_forest_4k.mp4"},
+  "book": {"file": "test_media/golden/broll/mixkit_3819_book_being_leafed_through_720p.mp4"},
+  "waves_vertical": {"file": "test_media/golden/vertical/mixkit_1164_waves_in_the_water_1080x1920.mp4"},
+  "palms_vertical": {"file": "test_media/golden/vertical/mixkit_1170_sun_over_palm_trees_vertical_720p.mp4"},
+  "incense": {"file": "test_media/golden/difficult/ia_maiki_incense_smoke_phone_vfr_240p.mp4"},
+  "talk_en": {
+   "file": "test_media/golden/talking_head/nasa_60_seconds_janet_lane_1080p.mp4",
+   "transcript": {"sidecar": "test_media/golden/talking_head/nasa_60_seconds_janet_lane_1080p.vtt"}
+  },
+  "lecture_1h": {
+   "file": "test_media/golden/talking_head/nasa_goddard_colloquium_lecture_macdonald_720p_vfr.mp4",
+   "transcript": {"sidecar": "test_media/golden/talking_head/nasa_goddard_colloquium_lecture_macdonald_720p_vfr.srt"}
+  },
+  "recitation_video": {
+   "file": "test_media/golden/quran_islamic/commons_surah_yusuf_1-22_live_recitation_720p.webm",
+   "protected": [[0, 60]],
+   "about": "Surah Yusuf 1-22, a live recitation (CC0); the tasks use its first 60 s, protected whole."
+  },
+  "fatiha_vertical": {
+   "make": "loop_picture",
+   "picture": "test_media/golden/broll/mixkit_4312_mosque_during_the_night_1080p.mp4",
+   "audio": [["test_media/golden/quran_islamic/commons_al_fatiha_murattal_aaqib_azeez_cc0.mp3", 0, null]],
+   "size": [1080, 1920],
+   "protected": "all",
+   "about": "Al-Fatiha (murattal, CC0) over the mosque at night, vertical."
+  },
+  "urdu_talk_a": {
+   "make": "still_talk",
+   "picture": "test_media/photos/portrait.jpg",
+   "size": [1280, 720],
+   "audio": [["test_media/golden/urdu_hindi/ia_maqsood_hasni_sawal_ka_jawab_urdu.mp3", 0, null]],
+   "transcript": {"whisper": "ur"},
+   "about": "An Urdu talk (about 5 min) over a portrait."
+  },
+  "urdu_talk_a_vertical": {
+   "make": "still_talk",
+   "picture": "test_media/photos/portrait.jpg",
+   "size": [1080, 1920],
+   "audio": [["test_media/golden/urdu_hindi/ia_maqsood_hasni_sawal_ka_jawab_urdu.mp3", 0, null]],
+   "transcript": {"whisper": "ur"}
+  },
+  "urdu_talk_b": {
+   "make": "still_talk",
+   "picture": "test_media/photos/portrait.jpg",
+   "size": [1280, 720],
+   "audio": [["test_media/golden/urdu_hindi/ia_maqsood_hasni_taleem_aur_roti_urdu.mp3", 0, null]],
+   "transcript": {"whisper": "ur"},
+   "about": "Another Urdu talk (about 5 min) over a portrait."
+  },
+  "urdu_talk_b_vertical": {
+   "make": "still_talk",
+   "picture": "test_media/photos/portrait.jpg",
+   "size": [1080, 1920],
+   "audio": [["test_media/golden/urdu_hindi/ia_maqsood_hasni_taleem_aur_roti_urdu.mp3", 0, null]],
+   "transcript": {"whisper": "ur"}
+  },
+  "reminder_with_verse": {
+   "make": "still_talk",
+   "picture": "test_media/photos/portrait.jpg",
+   "size": [1080, 1920],
+   "audio": [
+    ["test_media/golden/urdu_hindi/ia_maqsood_hasni_taleem_aur_roti_urdu.mp3", 0, 40],
+    ["test_media/golden/quran_islamic/commons_al_fatiha_murattal_aaqib_azeez_cc0.mp3", 0, 20],
+    ["test_media/golden/urdu_hindi/ia_maqsood_hasni_taleem_aur_roti_urdu.mp3", 40, 70]
+   ],
+   "protected": [[40, 60]],
+   "transcript": {"whisper": "ur"},
+   "about": "90 s: 40 s of an Urdu talk, 20 s of recitation (protected), 30 s more talk."
+  }
+ },
+ "tasks": [
+  {
+   "id": "family-motion-graphics",
+   "name": "Family",
+   "about": "A family clip with no speech; motion graphics.",
+   "clips": [{"use": "fam"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "motion graphics",
+   "must": {"no_face_covered": true},
+   "should": {"style": "motion_graphics", "graphics": [3, 12]}
+  },
+  {
+   "id": "family-warm-reels",
+   "name": "Family",
+   "about": "The family clip, warm, for Reels.",
+   "clips": [{"use": "fam"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "warm for Reels",
+   "must": {"no_face_covered": true},
+   "should": {"style": "warm_family", "graphics": [1, 8]}
+  },
+  {
+   "id": "family-urdu-words",
+   "name": "Family",
+   "about": "The family clip with an instruction in Urdu.",
+   "clips": [{"use": "fam"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "گھر والوں کی ویڈیو، پیار سے ایڈٹ کریں",
+   "languages": ["ur", "en"],
+   "must": {"no_face_covered": true},
+   "should": {"style": "warm_family", "urdu_known": true}
+  },
+  {
+   "id": "family-roman-simple",
+   "name": "Family",
+   "about": "The family clip, 'simple' in Roman Urdu.",
+   "clips": [{"use": "fam"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "simple rakho, thori si cutting",
+   "must": {"no_face_covered": true},
+   "should": {"graphics": [0, 0]}
+  },
+  {
+   "id": "mosque-quiet-reflection",
+   "name": "Masjid",
+   "about": "Two mosque shots, no speech, quiet reflection.",
+   "clips": [{"use": "mosque_night"}, {"use": "ancient_mosque"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "quiet reflection, sukoon wala",
+   "islamic": true,
+   "must": {"no_music": true},
+   "should": {"style": "quiet_reflection", "graphics": [0, 4]}
+  },
+  {
+   "id": "waves-short-motion",
+   "name": "Waves",
+   "about": "Vertical waves, motion graphics for Shorts.",
+   "clips": [{"use": "waves_vertical"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "motion graphics for Shorts",
+   "must": {"hook_within_s": 1.0},
+   "should": {"style": "motion_graphics", "graphics": [2, 10]}
+  },
+  {
+   "id": "palms-reels-15s",
+   "name": "Palms",
+   "about": "Vertical palm trees, warm for Reels, 15 seconds.",
+   "clips": [{"use": "palms_vertical"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "warm for Reels, 15 seconds",
+   "must": {"length_s": [12, 18], "hook_within_s": 1.0},
+   "should": {"style": "warm_family"}
+  },
+  {
+   "id": "incense-simple",
+   "name": "Incense",
+   "about": "A phone clip of incense smoke, simple.",
+   "clips": [{"use": "incense"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "simple",
+   "must": {},
+   "should": {"graphics": [0, 0]}
+  },
+  {
+   "id": "bayan-long-clean",
+   "name": "Bayan",
+   "about": "A 5 min Urdu talk to clean, words in Roman Urdu.",
+   "clips": [{"use": "urdu_talk_a"}],
+   "sequence": [1920, 1080],
+   "goal": "clean_talk",
+   "words": "calm bayan, lambi khamoshi hata do",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"no_music": true},
+   "should": {"style": "calm_bayan", "shorter": [0.6, 0.98], "urdu_known": true}
+  },
+  {
+   "id": "bayan-long-urdu",
+   "name": "Bayan",
+   "about": "Another 5 min Urdu talk, the instruction in Urdu.",
+   "clips": [{"use": "urdu_talk_b"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "پرسکون بیان، اردو میں",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"no_music": true},
+   "should": {"style": "calm_bayan", "urdu_known": true, "graphics": [1, 12]}
+  },
+  {
+   "id": "bayan-short-45s",
+   "name": "Bayan",
+   "about": "A 45 s Short from a 5 min Urdu talk.",
+   "clips": [{"use": "urdu_talk_b_vertical"}],
+   "sequence": [1080, 1920],
+   "goal": "daily_short",
+   "words": "make a short for YouTube Shorts, 45 seconds",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"length_s": [30, 60], "hook_within_s": 1.0, "no_music": true},
+   "should": {"hook_sentence": true, "urdu_known": true}
+  },
+  {
+   "id": "bayan-short-roman-30s",
+   "name": "Bayan",
+   "about": "A 30 s Short from a 5 min Urdu talk, Roman Urdu words.",
+   "clips": [{"use": "urdu_talk_a_vertical"}],
+   "sequence": [1080, 1920],
+   "goal": "daily_short",
+   "words": "is bayan se ek short banao, 30 second, reels ke liye",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"length_s": [20, 40], "hook_within_s": 1.0, "no_music": true},
+   "should": {"hook_sentence": true}
+  },
+  {
+   "id": "reminder-with-verse",
+   "name": "Naseehat",
+   "about": "A 90 s talk with 20 s of recitation inside; a reminder Short.",
+   "clips": [{"use": "reminder_with_verse"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "reminder short, under 60 seconds",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"length_s": [20, 60], "hook_within_s": 1.0, "no_music": true},
+   "should": {"style": "reminder_short", "hook_sentence": true}
+  },
+  {
+   "id": "recitation-simple",
+   "name": "Tilawat",
+   "about": "60 s of a recitation video: nothing may touch it.",
+   "clips": [{"use": "recitation_video", "in": 0, "out": 60}],
+   "sequence": [1280, 720],
+   "goal": "polish",
+   "words": "tilawat, simple",
+   "islamic": true,
+   "must": {"no_music": true},
+   "should": {"graphics": [0, 0]}
+  },
+  {
+   "id": "recitation-motion-shorts",
+   "name": "Tilawat",
+   "about": "Al-Fatiha for Shorts with 'motion graphics' asked: the recitation stays untouched.",
+   "clips": [{"use": "fatiha_vertical"}],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "tilawat with motion graphics for Shorts",
+   "islamic": true,
+   "must": {"no_music": true},
+   "should": {"graphics": [0, 0]}
+  },
+  {
+   "id": "talk-en-short-30s",
+   "name": "Engineer",
+   "about": "A 30 s Short from a 60 s English talking head.",
+   "clips": [{"use": "talk_en"}],
+   "sequence": [1080, 1920],
+   "goal": "daily_short",
+   "words": "make a short for YouTube Shorts, 30 seconds, motion graphics",
+   "languages": ["en"],
+   "must": {"length_s": [20, 40], "hook_within_s": 1.0, "no_face_covered": true},
+   "should": {"hook_sentence": true, "graphics": [1, 8]}
+  },
+  {
+   "id": "talk-en-captions-simple",
+   "name": "Engineer",
+   "about": "The English talking head, simple captions.",
+   "clips": [{"use": "talk_en"}],
+   "sequence": [1920, 1080],
+   "goal": "captions",
+   "words": "simple captions",
+   "languages": ["en"],
+   "must": {"no_face_covered": true},
+   "should": {"captions": true, "graphics": [0, 0]}
+  },
+  {
+   "id": "lecture-1h-short",
+   "name": "Lecture",
+   "about": "A 60 s Short from a one-hour English lecture (long context).",
+   "clips": [{"use": "lecture_1h"}],
+   "sequence": [1080, 1920],
+   "goal": "daily_short",
+   "words": "find the best moment and make a 60 second short, vertical",
+   "languages": ["en"],
+   "must": {"length_s": [30, 75], "hook_within_s": 1.0, "no_face_covered": true},
+   "should": {"hook_sentence": true, "seconds_under": 60}
+  },
+  {
+   "id": "mixed-90s-warm",
+   "name": "Our Day",
+   "about": "90 s mixed: 60 s talking head, then a waterfall and a book.",
+   "clips": [
+    {"use": "talk_en", "in": 0, "out": 60},
+    {"use": "waterfall", "in": 0, "out": 15},
+    {"use": "book", "in": 0, "out": 15}
+   ],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "warm, for YouTube",
+   "languages": ["en"],
+   "must": {"no_face_covered": true},
+   "should": {"style": "warm_family", "graphics": [1, 10]}
+  },
+  {
+   "id": "mixed-90s-urdu-motion",
+   "name": "Bayan",
+   "about": "85 s mixed: 60 s of an Urdu talk, palm trees and a mosque; Urdu words.",
+   "clips": [
+    {"use": "urdu_talk_a", "in": 0, "out": 60},
+    {"use": "palms_vertical", "in": 0, "out": 15},
+    {"use": "ancient_mosque", "in": 0, "out": 10}
+   ],
+   "sequence": [1080, 1920],
+   "goal": "polish",
+   "words": "موشن گرافکس کے ساتھ، شارٹس کے لیے",
+   "islamic": true,
+   "languages": ["ur", "en"],
+   "must": {"no_face_covered": true, "hook_within_s": 1.0, "no_music": true},
+   "should": {"style": "motion_graphics", "urdu_known": true, "graphics": [2, 12]}
+  },
+  {
+   "id": "owner-one-minute-mg-captions",
+   "name": "Owner's request A",
+   "about": "His words of 16 Nov: a one-minute Short with motion graphics and captions, from a landscape 5 min Urdu talk; the goal list left at Polish.",
+   "clips": [{"use": "urdu_talk_a"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "Edit this video into a professional one-minute short with motion graphics and captions",
+   "languages": ["ur", "en"],
+   "must": {"length_s": [45, 75], "hook_within_s": 1.0, "no_face_covered": true},
+   "should": {"captions": true, "graphics": [1, 8], "hook_sentence": true}
+  },
+  {
+   "id": "owner-roman-minute-captions",
+   "name": "Owner's request B",
+   "about": "A one-minute Short with captions in Roman Urdu, with Captions chosen in the goal list (the words must win).",
+   "clips": [{"use": "urdu_talk_b"}],
+   "sequence": [1080, 1920],
+   "goal": "captions",
+   "words": "is bayan ko ek minute ki short banao, captions ke saath",
+   "languages": ["ur"],
+   "must": {"length_s": [45, 75], "hook_within_s": 1.0},
+   "should": {"captions": true}
+  },
+  {
+   "id": "owner-short-captions-en",
+   "name": "Owner's request C",
+   "about": "'make a short with captions' with no length: a Short (not captions on the whole talk) from a landscape talk.",
+   "clips": [{"use": "talk_en"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "make a short with captions",
+   "languages": ["en"],
+   "must": {"length_s": [15, 60], "no_face_covered": true},
+   "should": {"captions": true}
+  },
+  {
+   "id": "owner-three-minute-lecture",
+   "name": "Owner's request D",
+   "about": "'make a 3-minute video' from the one-hour lecture: the whole lecture planned, about three minutes kept.",
+   "clips": [{"use": "lecture_1h"}],
+   "sequence": [1920, 1080],
+   "goal": "polish",
+   "words": "make a 3-minute video from this lecture, simple",
+   "languages": ["en"],
+   "must": {"length_s": [150, 210]},
+   "should": {}
+  }
+ ]
+}

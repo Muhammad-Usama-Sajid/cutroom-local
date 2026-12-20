@@ -1,0 +1,12 @@
+{
+ "id": "urdu-caption-style",
+ "name": "Urdu caption style",
+ "description": "Urdu captions done right: Urdu script with remembered spellings, a Nastaliq font, right-to-left lines broken at phrase boundaries (2 lines, 42 characters at most), Arabic quotations in their own caption.",
+ "goals": ["captions"],
+ "languages": ["ur"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["captions.insert_template"],
+ "use_when": "Captions for a video spoken in Urdu (Urdu script), including the Arabic verses and hadith quoted in it.",
+ "author": "Cutroom Local (first-party)"
+}

@@ -1,0 +1,581 @@
+{
+  "source_sha256": "eaf00939e95e9cfedf033c55d3a7460bfd6caf5bf810c8f79032e0b3623e8c44",
+  "implementation_sha256": {
+    "media_engine.py": "39f69a49ee0c74c2f82d555d00202e57067ee0a4206cf88810ae1019470c7608",
+    "live_preview.py": "f1c0170b089007473e38a7bbe99cc0e93b2a1b8d0dc17d597a3135208e5bbcd3",
+    "main_window.py": "fb4041f521648506d35e32e7a6c3fc98ce730d2ddfb1326a7a88421102079b17",
+    "render_ranges.py": "59cf2614d80e2ab92f6148b4d60f58cef1296e4af82c2b14730692b0a13d01e7",
+    "frame_identity.py": "e603d40df9fd9b9f53f961fe250d4c4541f10bd976410945430f212fe321d6b3"
+  },
+  "renderer": 5,
+  "workers": 4,
+  "platform": "win32",
+  "qt_platform": "offscreen",
+  "started": "2026-11-04 19:16:14",
+  "method": "Sequential; no tests or other renders running. Offscreen Qt. Event pumping yields the GIL (processEvents + 3 ms sleep). 360p fixed preview. Heavy fixture: blur 5, exposure -.25, saturation .8, scale 1.05, rotation 3 on real 576x432 H.264 source.",
+  "startup": {
+    "construct_ms": 229.23,
+    "show_first_events_ms": 150.56,
+    "total_ms": 379.79
+  },
+  "import": {
+    "ui_thread_call_ms": 4.06,
+    "until_job_done_ms": 330.42
+  },
+  "paused": {
+    "cold": [
+      {
+        "position_ms": 500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 5.45,
+        "queue_ms": 6.76,
+        "worker_ms": 817.78,
+        "delivery_ms": 13.73,
+        "thread_start_ms": 1.91,
+        "render_ready_ms": 840.2,
+        "presented_ms": 856.61
+      },
+      {
+        "position_ms": 2500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 3.04,
+        "queue_ms": 4.54,
+        "worker_ms": 1145.11,
+        "delivery_ms": 6.71,
+        "thread_start_ms": 5.56,
+        "render_ready_ms": 1161.94,
+        "presented_ms": 1180.15
+      },
+      {
+        "position_ms": 4500,
+        "cache_hit": false,
+        "processes": 1,
+        "identity_ms": 3.7,
+        "queue_ms": 6.38,
+        "worker_ms": 1317.56,
+        "delivery_ms": 22.18,
+        "thread_start_ms": 2.47,
+        "render_ready_ms": 1348.61,
+        "presented_ms": 1415.74
+      }
+    ],
+    "warm": [
+      {
+        "position_ms": 503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 3.01,
+        "render_ready_ms": 4.57,
+        "presented_ms": 31.75
+      },
+      {
+        "position_ms": 503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 4.51,
+        "render_ready_ms": 5.68,
+        "presented_ms": 35.03
+      },
+      {
+        "position_ms": 2503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 9.09,
+        "render_ready_ms": 14.43,
+        "presented_ms": 44.99
+      },
+      {
+        "position_ms": 2503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 4.48,
+        "render_ready_ms": 7.46,
+        "presented_ms": 28.12
+      },
+      {
+        "position_ms": 4503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 6.03,
+        "render_ready_ms": 7.66,
+        "presented_ms": 29.25
+      },
+      {
+        "position_ms": 4503,
+        "cache_hit": true,
+        "processes": 0,
+        "identity_ms": 11.63,
+        "render_ready_ms": 14.84,
+        "presented_ms": 49.95
+      }
+    ],
+    "cold_presented_ms": {
+      "n": 3,
+      "median": 1180.15,
+      "min": 856.61,
+      "max": 1415.74,
+      "p50": 1180.15,
+      "p95": 1415.74
+    },
+    "warm_presented_ms": {
+      "n": 6,
+      "median": 33.39,
+      "min": 28.12,
+      "max": 49.95,
+      "p50": 31.75,
+      "p95": 49.95
+    },
+    "seek_handler_ui_ms": {
+      "n": 9,
+      "median": 6.71,
+      "min": 4.15,
+      "max": 16.39,
+      "p50": 6.71,
+      "p95": 16.39
+    }
+  },
+  "scrub": {
+    "events": 25,
+    "duration_ms": 3620.89,
+    "handler_ui_ms": {
+      "n": 25,
+      "median": 9.63,
+      "min": 4.25,
+      "max": 181.26,
+      "p50": 9.63,
+      "p95": 87.66
+    },
+    "seek_handler_ui_ms": {
+      "n": 20,
+      "median": 7.93,
+      "min": 4.25,
+      "max": 181.26,
+      "p50": 8.48,
+      "p95": 87.66
+    },
+    "edit_handler_ui_ms": {
+      "n": 5,
+      "median": 14.2,
+      "min": 9.63,
+      "max": 14.49,
+      "p50": 14.2,
+      "p95": 14.49
+    },
+    "requests": 25,
+    "frames_presented": 4,
+    "presented_ms": {
+      "n": 4,
+      "median": 1029.72,
+      "min": 959.29,
+      "max": 1411.83,
+      "p50": 1090.51,
+      "p95": 1411.83
+    },
+    "queue_ms": {
+      "n": 7,
+      "median": 55.36,
+      "min": 15.81,
+      "max": 153.58,
+      "p50": 55.36,
+      "p95": 153.58
+    },
+    "worker_ms": {
+      "n": 4,
+      "median": 905.03,
+      "min": 849.7,
+      "max": 1325.84,
+      "p50": 959.16,
+      "p95": 1325.84
+    },
+    "final_frame_presented_ms": 1090.51,
+    "settle_after_last_event_ms": 1011.8,
+    "cache_hits": 0,
+    "events_detail": [
+      {
+        "kind": "seek",
+        "value": 2600,
+        "handler_ms": 14.97,
+        "token": 10
+      },
+      {
+        "kind": "seek",
+        "value": 2900,
+        "handler_ms": 13.77,
+        "token": 11
+      },
+      {
+        "kind": "seek",
+        "value": 3300,
+        "handler_ms": 9.58,
+        "token": 12
+      },
+      {
+        "kind": "seek",
+        "value": 3000,
+        "handler_ms": 7.38,
+        "token": 13
+      },
+      {
+        "kind": "edit",
+        "value": -0.31,
+        "handler_ms": 14.23,
+        "token": 14
+      },
+      {
+        "kind": "seek",
+        "value": 2400,
+        "handler_ms": 5.81,
+        "token": 15
+      },
+      {
+        "kind": "seek",
+        "value": 2200,
+        "handler_ms": 5.16,
+        "token": 16
+      },
+      {
+        "kind": "seek",
+        "value": 2700,
+        "handler_ms": 15.12,
+        "token": 17
+      },
+      {
+        "kind": "seek",
+        "value": 3500,
+        "handler_ms": 8.48,
+        "token": 18
+      },
+      {
+        "kind": "edit",
+        "value": -0.39,
+        "handler_ms": 14.2,
+        "token": 19
+      },
+      {
+        "kind": "seek",
+        "value": 3900,
+        "handler_ms": 5.73,
+        "token": 20
+      },
+      {
+        "kind": "seek",
+        "value": 3600,
+        "handler_ms": 12.27,
+        "token": 21
+      },
+      {
+        "kind": "seek",
+        "value": 3100,
+        "handler_ms": 16.63,
+        "token": 22
+      },
+      {
+        "kind": "seek",
+        "value": 2800,
+        "handler_ms": 4.25,
+        "token": 23
+      },
+      {
+        "kind": "edit",
+        "value": -0.47,
+        "handler_ms": 9.63,
+        "token": 24
+      },
+      {
+        "kind": "seek",
+        "value": 4100,
+        "handler_ms": 4.32,
+        "token": 25
+      },
+      {
+        "kind": "seek",
+        "value": 4400,
+        "handler_ms": 20.18,
+        "token": 26
+      },
+      {
+        "kind": "seek",
+        "value": 4000,
+        "handler_ms": 4.69,
+        "token": 27
+      },
+      {
+        "kind": "seek",
+        "value": 3700,
+        "handler_ms": 4.25,
+        "token": 28
+      },
+      {
+        "kind": "edit",
+        "value": -0.55,
+        "handler_ms": 11.88,
+        "token": 29
+      },
+      {
+        "kind": "seek",
+        "value": 2500,
+        "handler_ms": 4.59,
+        "token": 30
+      },
+      {
+        "kind": "seek",
+        "value": 2300,
+        "handler_ms": 87.66,
+        "token": 31
+      },
+      {
+        "kind": "seek",
+        "value": 2650,
+        "handler_ms": 181.26,
+        "token": 32
+      },
+      {
+        "kind": "seek",
+        "value": 3150,
+        "handler_ms": 4.75,
+        "token": 33
+      },
+      {
+        "kind": "edit",
+        "value": -0.63,
+        "handler_ms": 14.49,
+        "token": 34
+      }
+    ]
+  },
+  "during_job": {
+    "job_running_at_seek": true,
+    "seek_handler_ui_ms": 80.21,
+    "seek_created_live_request": true,
+    "seek_frame_presented_ms": 1235.34,
+    "seek_wall_until_presented_or_given_up_ms": 1270.2,
+    "seek_queue_ms": 47.53169999457896,
+    "seek_thread_start_ms": 6.688099994789809,
+    "seek_worker_ms": 1141.6310999775305,
+    "job_still_running_after_frame": true,
+    "edit_handler_ui_ms": 11.56,
+    "edit_created_live_request": true,
+    "edit_frame_presented_ms": 34.77,
+    "edit_wall_ms": 45.02,
+    "prep_total_ms": 2412.51,
+    "note": "Baseline: _request_live_frame returns early while self.job is set; edits/seeks during a job do not update the monitor."
+  },
+  "save_open": {
+    "clips": 300,
+    "save_ms": {
+      "n": 3,
+      "median": 67.42,
+      "min": 63.25,
+      "max": 77.77,
+      "p50": 67.42,
+      "p95": 77.77
+    },
+    "load_ms": {
+      "n": 3,
+      "median": 143.51,
+      "min": 138.73,
+      "max": 151.03,
+      "p50": 143.51,
+      "p95": 151.03
+    },
+    "window_replace_project_ms": {
+      "n": 3,
+      "median": 207.86,
+      "min": 189.68,
+      "max": 225.58,
+      "p50": 207.86,
+      "p95": 225.58
+    },
+    "single_edit_on_300_clip_project_ui_ms": 159.84,
+    "file_bytes": 384808
+  },
+  "ui_stalls_over_100ms": [
+    {
+      "phase": "startup",
+      "gap_ms": 634.9,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 131, in run_ui\n    from main_window import MainWindow",
+        "File \"<frozen importlib._bootstrap>\", line 1369, in _find_and_load",
+        "File \"<frozen importlib._bootstrap>\", line 1340, in _find_and_load_unlocked",
+        "File \"<frozen importlib._bootstrap>\", line 935, in _load_unlocked",
+        "File \"<frozen importlib._bootstrap_external>\", line 1023, in exec_module",
+        "File \"<frozen importlib._bootstrap_external>\", line 1161, in get_code",
+        "File \"<frozen importlib._bootstrap_external>\", line 1091, in source_to_code",
+        "File \"<frozen importlib._bootstrap>\", line 488, in _call_with_frames_removed"
+      ]
+    },
+    {
+      "phase": "import",
+      "gap_ms": 132.7,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 140, in run_ui\n    app.processEvents()"
+      ]
+    },
+    {
+      "phase": "scrub",
+      "gap_ms": 157.6,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 226, in run_ui\n    pump(app, spacing / 1000)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 120, in pump\n    time.sleep(.003)"
+      ]
+    },
+    {
+      "phase": "scrub",
+      "gap_ms": 235.1,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 226, in run_ui\n    pump(app, spacing / 1000)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 121, in pump\n    app.processEvents()"
+      ]
+    },
+    {
+      "phase": "scrub",
+      "gap_ms": 174.6,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 226, in run_ui\n    pump(app, spacing / 1000)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 117, in pump\n    app.processEvents()",
+        "File \"C:\\Users\\User\\VideoEditor\\canvas_view.py\", line 94, in paintEvent\n    painter.drawImage(canvas, self.image)"
+      ]
+    },
+    {
+      "phase": "scrub",
+      "gap_ms": 181.5,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 220, in run_ui\n    window._seek_timeline(value)",
+        "File \"C:\\Users\\User\\VideoEditor\\main_window.py\", line 1072, in _seek_timeline\n    self._request_live_frame()",
+        "File \"C:\\Users\\User\\VideoEditor\\main_window.py\", line 1089, in _request_live_frame\n    self._live_token = self.live_preview.request(",
+        "File \"C:\\Users\\User\\VideoEditor\\live_preview.py\", line 98, in request\n    cached = frame_destination(self.cache_dir, key)",
+        "File \"C:\\Users\\User\\VideoEditor\\cache_ownership.py\", line 63, in frame_destination\n    while is_pinned(directory, candidate.name):",
+        "File \"C:\\Users\\User\\VideoEditor\\cache_ownership.py\", line 58, in is_pinned\n    return (Path(directory) / (PIN_PREFIX + os.path.normcase(name))).exists()",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_abc.py\", line 450, in exists\n    self.stat(follow_symlinks=follow_symlinks)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\pathlib\\_local.py\", line 515, in stat\n    return os.stat(self, follow_symlinks=follow_symlinks)"
+      ]
+    },
+    {
+      "phase": "scrub",
+      "gap_ms": 103.4,
+      "stack": null
+    },
+    {
+      "phase": "save_open",
+      "gap_ms": 924.9,
+      "stack": [
+        "File \"<frozen runpy>\", line 203, in _run_module_as_main",
+        "File \"<frozen runpy>\", line 88, in _run_code",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 310, in run_ui\n    project_store.save_project(big, target)",
+        "File \"C:\\Users\\User\\VideoEditor\\project_store.py\", line 69, in save_project\n    project.validate()",
+        "File \"C:\\Users\\User\\VideoEditor\\composition_data.py\", line 28, in checked\n    return function(project)",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 340, in validate\n    _identifier(clip.source_id, \"Clip source ID\")",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 62, in _identifier\n    if len(value) > 128 or not all(char.isascii() and (char.isalnum() or char in \"_-\") for char in value):",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 62, in <genexpr>\n    if len(value) > 128 or not all(char.isascii() and (char.isalnum() or char in \"_-\") for char in value):"
+      ]
+    },
+    {
+      "phase": "save_open",
+      "gap_ms": 218.1,
+      "stack": [
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 197, in _deepcopy_list\n    append(deepcopy(a, memo))",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 163, in deepcopy\n    y = _reconstruct(x, memo, *rv)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 260, in _reconstruct\n    state = deepcopy(state, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 197, in _deepcopy_list\n    append(deepcopy(a, memo))",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 163, in deepcopy\n    y = _reconstruct(x, memo, *rv)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 260, in _reconstruct\n    state = deepcopy(state, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 168, in deepcopy\n    _keep_alive(x, memo) # Make sure x lives at least as long as d",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 243, in _keep_alive\n    memo[id(memo)].append(x)"
+      ]
+    },
+    {
+      "phase": "save_open",
+      "gap_ms": 227.0,
+      "stack": [
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 163, in deepcopy\n    y = _reconstruct(x, memo, *rv)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 260, in _reconstruct\n    state = deepcopy(state, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 197, in _deepcopy_list\n    append(deepcopy(a, memo))",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 163, in deepcopy\n    y = _reconstruct(x, memo, *rv)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 260, in _reconstruct\n    state = deepcopy(state, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 222, in _deepcopy_dict\n    y[deepcopy(key, memo)] = deepcopy(value, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 137, in deepcopy\n    y = copier(x, memo)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 197, in _deepcopy_list\n    append(deepcopy(a, memo))",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 163, in deepcopy\n    y = _reconstruct(x, memo, *rv)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\copy.py\", line 248, in _reconstruct\n    def _reconstruct(x, memo, func, args,"
+      ]
+    },
+    {
+      "phase": "save_open",
+      "gap_ms": 163.4,
+      "stack": [
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 508, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 486, in main\n    run_ui(copy, report, app, monitor, root)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 324, in run_ui\n    window._edit(lambda: window.editor.update_effect(loaded.clips[150].id, loaded.clips[150].effects[1].id, {\"exposure\": -.4}))",
+        "File \"C:\\Users\\User\\VideoEditor\\main_window.py\", line 668, in _edit\n    operation()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 324, in <lambda>\n    window._edit(lambda: window.editor.update_effect(loaded.clips[150].id, loaded.clips[150].effects[1].id, {\"exposure\": -.4}))",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 856, in update_effect\n    self._change(update)",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 439, in _change\n    if candidate.to_dict() != self.project.to_dict():",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 195, in to_dict\n    **asdict(self),",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1408, in asdict\n    return _asdict_inner(obj, dict_factory)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1419, in _asdict_inner\n    f.name: _asdict_inner(getattr(obj, f.name), dict)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1429, in _asdict_inner\n    return [_asdict_inner(v, dict_factory) for v in obj]",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1420, in _asdict_inner\n    for f in fields(obj)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1372, in fields\n    return tuple(f for f in fields.values() if f._field_type is _FIELD)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\dataclasses.py\", line 1372, in <genexpr>\n    return tuple(f for f in fields.values() if f._field_type is _FIELD)"
+      ]
+    }
+  ],
+  "ui_stall_count_by_phase": {
+    "startup": {
+      "count": 1,
+      "max_ms": 634.9
+    },
+    "import": {
+      "count": 1,
+      "max_ms": 132.7
+    },
+    "scrub": {
+      "count": 5,
+      "max_ms": 235.1
+    },
+    "save_open": {
+      "count": 4,
+      "max_ms": 924.9
+    }
+  },
+  "source_unchanged": true,
+  "implementation_unchanged": true
+}

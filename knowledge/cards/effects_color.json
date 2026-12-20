@@ -1,0 +1,119 @@
+{
+ "id": "effects_color",
+ "title": "Effects, colour and masks",
+ "about": "Looks and corrections on clips: colour, blur, effect packages, blend modes, mattes, object masks, background blur and removing objects.",
+ "cost": "fast",
+ "commands": {
+  "effect.add": {
+   "when": "A clip needs a look or a correction (colour, blur, glow, vignette).",
+   "not_when": "Several clips need the same look (graphic.adjustment_layer); log footage before source.color_input is set.",
+   "by_kind": {
+    "bayan_long": "Neutral, clean, slightly warm; no heavy film look.",
+    "family_moment": "Warm, soft contrast; skin natural.",
+    "motion_explainer": "Neutral footage so the graphics' colours read.",
+    "other": "Correct white balance and exposure first, then one gentle look; product videos keep true colours."
+   },
+   "limits": "One grade for the whole video; skin tones first."
+  },
+  "effect.apply_package": {
+   "when": "An installed package (a composite look, a move or a transition) should be used in one step with its named controls.",
+   "not_when": "One simple effect is enough (effect.add); a flashy transition package on a calm talk.",
+   "where": "A package transition at a real scene change: edge in at the clip's start, out at its end.",
+   "pairs_with": ["effect.set_package_controls"],
+   "limits": "Islamic video: no glitch or flashy looks; nothing over recitation."
+  },
+  "effect.apply_preset": {
+   "when": "A saved look or move (the channel's grade, a slow push-in) should be reused so every video matches.",
+   "not_when": "No saved preset fits (build it with effect.add).",
+   "pairs_with": ["effect.update"]
+  },
+  "effect.color_match": {
+   "when": "Two cameras or two recordings look different and should match before the grade.",
+   "where": "First in the chain, before the grade; match to the best-looking camera.",
+   "pairs_with": ["effect.add", "graphic.adjustment_layer"],
+   "cost": "medium"
+  },
+  "effect.enable": {
+   "when": "Compare a clip with and without an effect (a grade's before and after), or switch an effect off for now and keep its values."
+  },
+  "effect.install_package": {
+   "when": "The owner chose a .cutroomfx package file to add to the Effects browser's Packages.",
+   "needs": ["owner"]
+  },
+  "effect.move": {
+   "when": "Effects apply in the wrong order.",
+   "where": "Correction first (white balance, exposure, contrast), then the look, then blur, glow or vignette."
+  },
+  "effect.paste": {
+   "when": "The owner copied a look and several clips should share it.",
+   "not_when": "A plan: use effect.apply_preset or graphic.adjustment_layer."
+  },
+  "effect.remove": {
+   "when": "An effect is not wanted: a look that fights skin tones, an old blur, a vignette that is too heavy.",
+   "not_when": "Only to compare (effect.enable keeps the values)."
+  },
+  "effect.set_package_controls": {
+   "when": "A package effect is too strong, too weak or should look different: change its named controls (Strength, colour) in place.",
+   "where": "Start subtle (about half strength for a look); stronger only for a stylised video.",
+   "pairs_with": ["effect.apply_package"]
+  },
+  "effect.update": {
+   "when": "An effect's values should change: exposure, white balance, saturation, blur radius, vignette amount.",
+   "where": "Correct first (white balance, exposure, contrast), then the look, in small steps; skin stays natural.",
+   "by_kind": {
+    "bayan_long": "Neutral, clean, slightly warm.",
+    "family_moment": "Warm, soft contrast; skin natural.",
+    "motion_explainer": "Neutral footage so the graphics' colours read."
+   },
+   "pairs_with": ["effect.color_match"],
+   "limits": "One grade for the whole video; skin tones first."
+  },
+  "graphic.adjustment_layer": {
+   "when": "One look should apply to several clips at once.",
+   "not_when": "One clip only (effect.add); clips from different cameras that first need effect.color_match.",
+   "where": "Over the whole range it should change, on the top video track; captions and titles above it are changed too.",
+   "pairs_with": ["effect.color_match"]
+  },
+  "clip.blend_mode": {
+   "when": "A light leak, texture or glow should blend into the picture (screen, add, overlay).",
+   "not_when": "Text or a logo that must stay exact (normal); over faces, where a blend changes the skin.",
+   "where": "screen or addition for light leaks and glows, multiply for paper and dark textures, overlay for grain; lower the opacity until it is felt, not seen.",
+   "pairs_with": ["motion.assets_search"],
+   "limits": "Islamic video: no light leaks or textures over recitation."
+  },
+  "source.color_input": {
+   "when": "Footage looks flat and grey because it was filmed in a camera log (S-Log3, V-Log, Apple Log, D-Log), or an HDR or wide-colour file looks wrong.",
+   "not_when": "Phone or camera video that already looks right (keep \"\": the file's own tags).",
+   "where": "First, before any colour correction or look.",
+   "pairs_with": ["effect.add", "effect.color_match"]
+  },
+  "track.matte": {
+   "when": "A picture should show only through text or a shape above it: footage inside big title letters, a video in a circle.",
+   "not_when": "Plain titles over footage (no matte needed).",
+   "where": "The text or shape on the video track directly above; alpha for text and shapes, luma for black-and-white mattes."
+  },
+  "mask.object": {
+   "when": "A face, a number plate or a logo should be blurred, or an object recoloured.",
+   "not_when": "The whole background should change (clip.isolate_subject); the object leaves the frame often or moves very fast (the mask loses it).",
+   "where": "Click the object where it is clearest; every_n 1-3 for moving shots, more for still ones.",
+   "pairs_with": ["clip.remove_object"],
+   "cost": "slow"
+  },
+  "clip.isolate_subject": {
+   "when": "The background behind a speaker should be blurred, dimmed or removed, or text should go behind the person.",
+   "cost": "slow",
+   "needs": ["mask"],
+   "pairs_with": ["title.behind_subject"]
+  },
+  "clip.remove_subject_isolation": {
+   "when": "Background blur or removal behind the speaker is not wanted any more, or the mask edge looks bad (hair, hands, fast moves).",
+   "pairs_with": ["clip.isolate_subject"]
+  },
+  "clip.remove_object": {
+   "when": "A logo, a sign, a passer-by or a microphone should disappear from a shot.",
+   "not_when": "A large object that covers the subject, or one that moves across a moving camera (the fill smears); a person who is part of the scene.",
+   "cost": "slow",
+   "pairs_with": ["mask.object", "clip.remove_subject_isolation"]
+  }
+ }
+}

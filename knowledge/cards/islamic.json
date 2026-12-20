@@ -1,0 +1,51 @@
+{
+ "id": "islamic",
+ "title": "Islamic content: Quran, recitation and nasheeds",
+ "about": "The rules that protect recitation and verses: exact Quran text from verified sources, protected ranges no edit may touch, and nasheeds (voice only) that pause under recitation.",
+ "cost": "fast",
+ "commands": {
+  "project.islamic_video": {
+   "when": "The owner says this video is (or is not) an Islamic one: a Bayan, a recitation, a naat.",
+   "why": "While it is on, ordinary music is not offered and the recitation rules apply.",
+   "needs": ["owner"]
+  },
+  "quran.captions": {
+   "when": "Recited verses need their exact Arabic text, reference and protection.",
+   "why": "Quran text only from verified sources (Uthmani), with the Kanzul Iman Urdu line; never typed or translated by a model.",
+   "where": "Over the recitation, as still, calm captions.",
+   "cost": "medium",
+   "limits": "Give numbers only (sura, verses, times); never write verse text yourself. An uncertain match becomes a marker for the owner to check.",
+   "pairs_with": ["media.protect_ranges"]
+  },
+  "quran.keep_words": {
+   "when": "A verse was recited only in part and its Urdu line should show only the recited part.",
+   "limits": "Words can only be removed, never typed, changed or reordered."
+  },
+  "media.protect_ranges": {
+   "when": "Recitation, a quotation or a key statement must survive every automatic edit.",
+   "why": "No cut, speed change, music or effect may touch a protected range.",
+   "where": "Do this first, before any cutting."
+  },
+  "audio.background_nasheed": {
+   "when": "A long Bayan (10 minutes or more) should have a very quiet nasheed under it.",
+   "not_when": "A Short (speech carries it); a video the owner wants without any sound bed.",
+   "by_kind": {
+    "bayan_long": "About -20 dB under speech; paused during every recitation.",
+    "family_moment": "Only when the owner chooses a vocal-only nasheed, very low."
+   },
+   "cost": "medium",
+   "limits": "A nasheed is voice only, never ordinary music; silent under recitation."
+  },
+  "audio.fit_nasheed": {
+   "when": "A nasheed (or, in a video that is not Islamic, a music bed the owner asked for) plays under speech: it must sit under the voice and fall silent under every protected part.",
+   "where": "Under speech about -12 dB for a nasheed; -18 to -12 dB for a music bed; its own level in pauses and the intro.",
+   "by_kind": {
+    "bayan_long": "About -12 dB under speech by default (decision R15).",
+    "other": "A music bed about -18 dB under a podcast or tutorial voice, about -12 dB under a vlog or an ad."
+   },
+   "limits": "Islamic video: nasheeds only, never ordinary music; music only on other videos when the owner asks (decision 68).",
+   "cost": "medium",
+   "pairs_with": ["audio.background_nasheed", "track.state"]
+  }
+ }
+}

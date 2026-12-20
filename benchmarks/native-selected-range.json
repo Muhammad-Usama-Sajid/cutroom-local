@@ -1,0 +1,17 @@
+{
+  "platform": "windows",
+  "muted": true,
+  "scope": "Automated native window/player/controls; human visual judgment and listening remain pending.",
+  "media_rows": 1,
+  "valid_video_frames": 5,
+  "has_audio": true,
+  "player_position_ms": 66,
+  "global_playhead_ms": 300,
+  "range_status": "Timeline range: ready 00:00:00.234 \u2013 00:00:01.568",
+  "errors": [],
+  "window_visible": true,
+  "screenshot": "native-selected-range.png",
+  "repeat_render_processes": 0,
+  "repeat_status": "Timeline range: ready 00:00:00.234 \u2013 00:00:01.568 (reused)",
+  "source_unchanged": true
+}

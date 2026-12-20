@@ -1,0 +1,134 @@
+{
+ "id": "motion_graphics",
+ "title": "Motion graphics on the footage",
+ "about": "Animated layers ON the real video: kinetic words, glowing icons, callouts, counters, charts, maps, card scenes and text behind the speaker. The footage stays; graphics are brief emphasis tied to spoken words.",
+ "cost": "fast",
+ "commands": {
+  "kinetic.insert": {
+   "when": "A key spoken line or a title should come in word by word (a hook line, the lesson line).",
+   "not_when": "Quran verses, hadith or duas (never animate them word by word); every sentence (then it is noise).",
+   "where": "Upper or middle third, clear of the face; timed to the caption's word times.",
+   "by_kind": {
+    "bayan_short": "The hook line at 0-1 s (3-7 words) and the lesson line near the end.",
+    "motion_explainer": "One kinetic line every 4-10 s at most, one idea at a time.",
+    "family_moment": "At most one short line (a title or 'Alhamdulillah').",
+    "other": "Ads and promos: the offer or the result line; podcasts: the quote worth sharing."
+   },
+   "pairs_with": ["captions.emphasise", "keyframe.motion_personality"],
+   "limits": "Same entrance style for every graphic in the video; no shake."
+  },
+  "callout.insert": {
+   "when": "Attention should go to one place in the picture (a named person, a detail) with a few words.",
+   "not_when": "Over the speaker's face; a detail the viewer already sees; more than one callout at a time.",
+   "where": "Pointing at the thing, label on the free side of the frame.",
+   "by_kind": {
+    "motion_explainer": "One callout per detail, 2-4 words, 2-4 s.",
+    "other": "Tutorials and reviews: point to the button, the port or the step being named."
+   },
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Islamic video: never over recitation, a verse or a dua."
+  },
+  "counter.insert": {
+   "when": "A spoken number, a year, an age or a count should count up on screen.",
+   "not_when": "A number nobody says; a number inside a verse or a hadith (religious text stays still).",
+   "where": "A corner or beside the face; Urdu digits for Urdu videos when the owner wants them.",
+   "pairs_with": ["clip.cue_on_word"]
+  },
+  "chart.insert": {
+   "when": "Several numbers in the talk should be compared (bars, a line, shares).",
+   "not_when": "One number (counter.insert); numbers nobody says; more than about 6 items in a Short (too small to read).",
+   "where": "Half the frame beside the speaker, or full frame for 3-6 s while the voice runs on.",
+   "by_kind": {"bayan_long": "Rare; only for real figures the speaker gives."},
+   "pairs_with": ["clip.cue_on_word", "template.values"]
+  },
+  "map.insert": {
+   "when": "A journey or a place in a Bayan or documentary (the Hijrah, a scholar's travels, where a city lies).",
+   "not_when": "A place that is only named in passing (a pin in a title is enough).",
+   "where": "Full frame, 5-10 s, while the voice tells the journey; the route draws as the stops are named.",
+   "by_kind": {"other": "Travel vlogs, history and news: the route of the trip or where a story happens."},
+   "limits": "Pins are named points only; holy places only as named pins, never pictures."
+  },
+  "engine.render_layer": {
+   "when": "A professional animated title, name card or card scene is needed from an installed Remotion or HyperFrames composition.",
+   "cost": "slow",
+   "needs": ["engine"],
+   "where": "On a new top track at the moment it belongs to; the voice continues under it.",
+   "limits": "Card scenes at most about a quarter of the run time; the real footage stays the main picture."
+  },
+  "story.apply": {
+   "when": "Vidu's design chose a story style from the Style Library and the story was written and rendered for this edit (decision 84).",
+   "not_when": "Over recitation, Quran verses, hadith or duas (the command refuses protected parts).",
+   "cost": "slow",
+   "where": "On a new Story track above the pictures and below the captions; its sound on a quiet Story sound track, ducked under the voice.",
+   "limits": "Placed only by Vidu's design flow from a real render; never written by a model."
+  },
+  "graphic.insert_motion_overlay": {
+   "when": "One spoken idea needs one ready picture; pick the preset by the moment: a list (pill_label), a fact or steps (info_card), the thing named (photo_card), a question (message_bubble), the ending call (comment_box), a big number (number_ring). Never design one.",
+   "not_when": "Over recitation, Quran verses, hadith or duas (the command refuses protected parts); an Arabic quotation in a pill, card or bubble (refused); several overlays at the same moment; over the speaker's face; a real app's screen, a brand logo or an emoji face.",
+   "why": "One idea, one picture: a card, pill or bubble on the spoken word turns an abstract point into something the eye reads in one look (training batch 1).",
+   "cost": "fast",
+   "where": "On the free side of the frame (the video map's free areas), clear of the face and the captions; cards and bubbles over the chest, pills on the free side, left aligned (right for Urdu); 1.5-3 s each, timed to the word. Captions plus ONE main graphic at a time.",
+   "by_kind": {
+    "bayan_short": "One icon glow, pill stack or card per key idea, at most one every 3-4 s; grid_stage at chapter turns, at most about a fifth of the time; comment_box only at the end.",
+    "motion_explainer": "Heavy use is fine: an icon for each key word, a light sweep on section changes, pills and cards for every list."
+   },
+   "pairs_with": ["motion.assets_search", "clip.cue_on_word", "layout.speaker"],
+   "limits": "The footage stays the main picture; the same look and ONE accent colour for every overlay of the video. In 200-400 ms, out 150-300 ms."
+  },
+  "layout.speaker": {
+   "when": "A list or an explanation needs most of the frame but the speaker should stay in view: speaker_circle (the face in a ringed circle beside a stage), speaker_bottom (the speaker moves down, words on top), speaker_side (the speaker in a card on one side). 1.5-3 s, then straight back to the full face.",
+   "not_when": "Over recitation, Quran verses, hadith or duas (the command refuses protected parts); every few seconds (5 of 55 pro Shorts used it, about once each); without the face box from the video map.",
+   "why": "When text needs room the speaker moves, so text and face never fight (training batch 1, techniques face_circle and reframe_layout).",
+   "where": "The whole frame; give face_x / face_y from the video map so the face stays in the circle or the card.",
+   "by_kind": {
+    "bayan_short": "At most once or twice a Short, for the one list or the main point.",
+    "motion_explainer": "For each list or step-by-step part."
+   },
+   "pairs_with": ["graphic.insert_motion_overlay", "clip.cue_on_word"],
+   "limits": "The voice goes on; the footage moves back after the layout. One accent colour from the look."
+  },
+  "motion.assets_search": {
+   "when": "A plan needs an icon for a spoken key word, a lower third, a callout, a light leak or a soft sound: pick a ready-made asset.",
+   "why": "Choosing a licensed asset is faster and better than designing one.",
+   "pairs_with": ["motion.asset_fetch"],
+   "limits": "No sound effects on verses, hadith or duas; generated people stay off by default."
+  },
+  "motion.asset_fetch": {
+   "when": "A chosen motion asset is needed as a file before it is placed.",
+   "cost": "medium",
+   "needs": ["network"]
+  },
+  "motion.asset_import": {
+   "when": "The owner downloaded an icon, a sound or a clip himself and it should join the motion library with its licence and credit word for word.",
+   "limits": "Refused: non-commercial licences, BBC sound effects, Mixkit Restricted clips, files the content filter keeps out.",
+   "needs": ["owner"]
+  },
+  "title.behind_speaker": {
+   "when": "A key moment - the hook headline, a number, one key word - should sit behind the speaker, in one step.",
+   "not_when": "More than 3 a minute or closer than 8 s; over recitation, a verse or a dua; a calm Bayan beyond its title; a moving speaker or a busy background.",
+   "cost": "slow",
+   "needs": ["mask"],
+   "pairs_with": ["clip.isolate_subject"]
+  },
+  "title.behind_subject": {
+   "when": "The title or the single biggest word of the video should sit behind the speaker.",
+   "not_when": "More than 3 a minute or closer than 8 s apart; a calm Bayan beyond its title (decision 67); a moving speaker or a busy background.",
+   "limits": "Islamic video: never over recitation, a verse or a dua.",
+   "cost": "slow",
+   "needs": ["mask"],
+   "pairs_with": ["clip.isolate_subject"]
+  },
+  "clip.cue_on_word": {
+   "when": "A title, callout, icon or lower third should appear exactly when the speaker says its word.",
+   "why": "A graphic that lands on the word feels designed; one that comes early or late feels random.",
+   "where": "At the word's first sound, or 100-200 ms before it.",
+   "pairs_with": ["kinetic.insert", "callout.insert", "counter.insert", "template.insert"]
+  },
+  "effect.draw_on": {
+   "when": "A line, arrow, route, underline, shape or title should draw itself in.",
+   "not_when": "Text that must be read at once (a caption); more than one draw-on at the same moment.",
+   "where": "Under a name, across the top before a section, around a key word.",
+   "pairs_with": ["graphic.add"]
+  }
+ }
+}

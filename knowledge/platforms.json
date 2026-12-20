@@ -1,0 +1,73 @@
+{
+ "format": "cutroom-platforms",
+ "checked": "2026-11-15",
+ "note": "Limits change often. 'official' = the platform's own page; 'secondary' = guides that quote it (checked on the date given). Check again before a big upload. Safe areas are for a 1080 x 1920 frame (vendors disagree slightly; these are the strictest).",
+ "platforms": {
+  "youtube_shorts": {
+   "title": "YouTube Shorts", "aspect": "9:16", "size": [1080, 1920], "max_s": 180, "usual_s": [30, 60],
+   "safe_area_px": {"top": 120, "bottom": 380, "right": 160, "left": 60},
+   "loudness_lufs": -14,
+   "facts": [
+    "A square or vertical video up to 3 minutes is a Short (since 15 October 2024; before that 60 seconds).",
+    "Each start or replay of a Short counts as a view (since 31 March 2025).",
+    "No outro or subscribe card: end on the last word so it loops."
+   ],
+   "sources": [
+    {"url": "https://1of10.com/blog/how-long-can-youtube-shorts-be/", "kind": "secondary", "read": "2026-11-15"},
+    {"url": "https://riverside.com/blog/how-long-can-youtube-shorts-be", "kind": "secondary", "read": "2026-11-15"}
+   ]},
+  "instagram_reels": {
+   "title": "Instagram Reels", "aspect": "9:16", "size": [1080, 1920], "max_s": 1200, "usual_s": [15, 90],
+   "reach_max_s": 180,
+   "safe_area_px": {"top": 220, "bottom": 380, "right": 160, "left": 60},
+   "loudness_lufs": -14,
+   "facts": [
+    "Reels can be up to 20 minutes on many accounts (rolled out in 2025-2026; some accounts still see 3, 10 or 15 minutes).",
+    "Reels longer than 3 minutes are not recommended to new viewers: keep reach videos at 3 minutes or less.",
+    "Instagram ranks by watch time, likes per reach and sends per reach (Adam Mosseri, January 2025)."
+   ],
+   "sources": [
+    {"url": "https://creatorflow.so/blog/how-long-can-instagram-reels-be/", "kind": "secondary", "read": "2026-11-15"},
+    {"url": "https://www.inro.social/blog/instagram-reels-can-now-be-20-minutes-long-new-time-limit-explained-2025", "kind": "secondary", "read": "2026-11-15"}
+   ]},
+  "tiktok": {
+   "title": "TikTok", "aspect": "9:16", "size": [1080, 1920], "max_s": 3600, "usual_s": [20, 60],
+   "record_max_s": 600,
+   "safe_area_px": {"top": 150, "bottom": 380, "right": 160, "left": 60},
+   "loudness_lufs": -14,
+   "facts": [
+    "Uploads up to 60 minutes on most accounts; the in-app camera records up to 10 minutes (sources disagree; it varies by region and account).",
+    "TikTok's advice: show what the video offers in the first 3 seconds, the hook within 6 seconds."
+   ],
+   "sources": [
+    {"url": "https://sociality.io/blog/tiktok-video-length/", "kind": "secondary", "read": "2026-11-15"},
+    {"url": "https://openclip.app/guides/tiktok-video-length", "kind": "secondary", "read": "2026-11-15"}
+   ]},
+  "whatsapp_status": {
+   "title": "WhatsApp Status", "aspect": "9:16", "size": [1080, 1920], "max_s": 60, "usual_s": [15, 60],
+   "safe_area_px": {"top": 160, "bottom": 260, "right": 60, "left": 60},
+   "loudness_lufs": -14,
+   "facts": [
+    "A status video is up to 60 seconds; 90 seconds is rolling out to some users (not confirmed for everyone).",
+    "Longer videos are split into parts, so keep one status complete in under a minute."
+   ],
+   "sources": [
+    {"url": "https://green-api.com/en/blog/2025/whatsapp-increases-status-length-to-90-seconds/", "kind": "secondary", "read": "2026-11-15"},
+    {"url": "https://tribune.com.pk/story/2540024/1", "kind": "secondary", "read": "2026-11-15"}
+   ]},
+  "youtube_long": {
+   "title": "YouTube (long video)", "aspect": "16:9", "size": [1920, 1080], "max_s": 43200, "usual_s": [480, 3600],
+   "safe_area_px": {"top": 0, "bottom": 120, "right": 0, "left": 0},
+   "loudness_lufs": -14,
+   "facts": [
+    "Videos over 15 minutes need a verified account; the most is 12 hours or 256 GB.",
+    "Chapters: the first at 0:00, at least three, each 10 seconds or longer.",
+    "End screens go in the last 5-20 seconds of a video that is at least 25 seconds long."
+   ],
+   "sources": [
+    {"url": "https://support.google.com/youtube/answer/71673", "kind": "official", "read": "2026-11-15"},
+    {"url": "https://support.google.com/youtube/answer/9884579", "kind": "official", "read": "2026-11-15"},
+    {"url": "https://support.google.com/youtube/answer/6388789", "kind": "official", "read": "2026-11-15"}
+   ]}
+ }
+}

@@ -1,0 +1,35 @@
+daily_short on 'short-kindness'
+
+Fill the vertical frame and caption the speech.
+
+1. clip.framing
+   {"clip_id": "2cac13b93c124cbd84a89b445e26c0eb", "mode": "fill"}
+   Fill the vertical frame.
+2. clip.framing
+   {"clip_id": "fbe9bacebc4b4585bd1a00080dc1fe9c", "mode": "fill"}
+   Fill the vertical frame.
+3. captions.insert_template
+   {"payload": {"graphic": {"kind": "text", "text": "Caption", "x": 90, "y": 1290, "width": 810, "height": 200, "font_size": 56, "alignment": "center", "stroke_width": 3, "stroke_color": "#000000"}, "effects": []}, "cues": [[400, 2493, "let us talk about patience"], [3143, 6199, "it is not easy"], [7099, 9579, "but it really changes everything"], [10400, 12783, "one kind word changes everything"], [1 ...}
+   Captions for the speech, above the platform's buttons.
+4. graphic.update [Cutroom's own fix] [FAILED: The clip is no longer in this project.]
+   {"clip_id": "9589040ec07640758410eec5f7f2dae9", "graphic": {"kind": "text", "text": "but it really changes everything", "x": 90.0, "y": 32.4, "width": 810, "height": 200, "color": "#ffffff", "background": "", "font_family": "Segoe UI", "font_size": 56, "bold": false, "alignment": "center", "italic": false, "underline": false, "letter_spacing": 0.0, "stroke_color": "#000000", "stroke_width": 3, "fi ...}
+   Rule 'Never cover a face': moved off the face to the nearest clear place.
+5. graphic.update [Cutroom's own fix] [FAILED: The clip is no longer in this project.]
+   {"clip_id": "3c3650de9ad542a89456066f82b15986", "graphic": {"kind": "text", "text": "one kind word changes everything", "x": 90.0, "y": 32.4, "width": 810, "height": 200, "color": "#ffffff", "background": "", "font_family": "Segoe UI", "font_size": 56, "bold": false, "alignment": "center", "italic": false, "underline": false, "letter_spacing": 0.0, "stroke_color": "#000000", "stroke_width": 3, "fi ...}
+   Rule 'Never cover a face': moved off the face to the nearest clear place.
+6. graphic.update [Cutroom's own fix] [FAILED: The clip is no longer in this project.]
+   {"clip_id": "11c0fd8b067a47c9b824fe9d35b847bb", "graphic": {"kind": "text", "text": "I have seen it", "x": 90.0, "y": 32.4, "width": 810, "height": 200, "color": "#ffffff", "background": "", "font_family": "Segoe UI", "font_size": 56, "bold": false, "alignment": "center", "italic": false, "underline": false, "letter_spacing": 0.0, "stroke_color": "#000000", "stroke_width": 3, "fill_enabled": true, ...}
+   Rule 'Never cover a face': moved off the face to the nearest clear place.
+7. graphic.update [Cutroom's own fix] [FAILED: The clip is no longer in this project.]
+   {"clip_id": "355051d2470649ea80e8caf6e4bf7f0a", "graphic": {"kind": "text", "text": "so start with your family", "x": 90.0, "y": 32.4, "width": 810, "height": 200, "color": "#ffffff", "background": "", "font_family": "Segoe UI", "font_size": 56, "bold": false, "alignment": "center", "italic": false, "underline": false, "letter_spacing": 0.0, "stroke_color": "#000000", "stroke_width": 3, "fill_enab ...}
+   Rule 'Never cover a face': moved off the face to the nearest clear place.
+8. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+9. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.
+
+Notes:
+- Vidu could not fix: The caption at 00:01.45 covers a face.; The caption at 00:04.00 covers a face.
+- 4 step(s) did not pass the checks and will not be applied.

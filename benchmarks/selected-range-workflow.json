@@ -1,0 +1,159 @@
+{
+  "source_sha256": "eaf00939e95e9cfedf033c55d3a7460bfd6caf5bf810c8f79032e0b3623e8c44",
+  "implementation_sha256": {
+    "media_engine.py": "e155f6e67bc1030e350390ea1b913fdcb604256c062a7b25fa905ae82a82fc0a",
+    "effects.py": "1b284c9890a7b46a50310bcd814266d1459fae8b54a5eec926cea5a7843497e8",
+    "project.py": "6e1947f9666f18ba496cf4a15e79f461a242ccb606d7c5e2f35e82cd4ae9ec30",
+    "frame_rate.py": "56a8052a748297e0af8afafcb96dc815fd2082399058ec2641f1e4ad63d7f63e",
+    "native_color.py": "e733408a3f61a1509c24bf3bea6ca96b23025abc55c1feefa0250b147ebf51fd",
+    "native_transform.py": "b1af7d94f4f3a76c8bbf22434993bca9e8dfe8e981e71e727e3cb55808d637dd",
+    "render_ranges.py": "f00a4010d5f2c8bea6db8bac035e6077b02fe19560cb9adba307bfa618b0b0b5",
+    "frame_identity.py": "c1a9f16804bf1c9fc0ab4a85cf1a6d97c40b0b15f37fb1a32f29a5255b92785a"
+  },
+  "renderer": 5,
+  "workers": 4,
+  "height": 360,
+  "fps": 30,
+  "quality": "High",
+  "repeats": 3,
+  "method": "All jobs awaited; no concurrent tests/renders. Same current corrected renderer for both sides. Local-edit pairs alternate order. Opacity candidate alone; reference geq retained.",
+  "range": {
+    "seconds": 6,
+    "cold": {
+      "ms": 19955.52,
+      "cache_hit": false,
+      "rendered": 3,
+      "reused": 0,
+      "processes": [
+        {
+          "kind": "segment",
+          "ms": 5350.32
+        },
+        {
+          "kind": "segment",
+          "ms": 7446.88
+        },
+        {
+          "kind": "segment",
+          "ms": 6550.34
+        },
+        {
+          "kind": "encoding",
+          "ms": 551.61
+        }
+      ]
+    },
+    "unchanged": [
+      {
+        "ms": 1.94,
+        "cache_hit": true,
+        "rendered": 0,
+        "reused": 0,
+        "processes": []
+      },
+      {
+        "ms": 1.84,
+        "cache_hit": true,
+        "rendered": 0,
+        "reused": 0,
+        "processes": []
+      },
+      {
+        "ms": 1.72,
+        "cache_hit": true,
+        "rendered": 0,
+        "reused": 0,
+        "processes": []
+      }
+    ],
+    "local_edits": [
+      {
+        "direct_ms": 22053.57,
+        "incremental": {
+          "ms": 7228.8,
+          "cache_hit": false,
+          "rendered": 1,
+          "reused": 2,
+          "processes": [
+            {
+              "kind": "segment",
+              "ms": 6678.45
+            },
+            {
+              "kind": "encoding",
+              "ms": 522.37
+            }
+          ]
+        },
+        "decoded_video_audio_pts_exact": true
+      },
+      {
+        "direct_ms": 19752.31,
+        "incremental": {
+          "ms": 7905.86,
+          "cache_hit": false,
+          "rendered": 1,
+          "reused": 2,
+          "processes": [
+            {
+              "kind": "segment",
+              "ms": 7320.38
+            },
+            {
+              "kind": "encoding",
+              "ms": 557.41
+            }
+          ]
+        },
+        "decoded_video_audio_pts_exact": true
+      },
+      {
+        "direct_ms": 25277.77,
+        "incremental": {
+          "ms": 7429.59,
+          "cache_hit": false,
+          "rendered": 1,
+          "reused": 2,
+          "processes": [
+            {
+              "kind": "segment",
+              "ms": 6860.21
+            },
+            {
+              "kind": "encoding",
+              "ms": 528.52
+            }
+          ]
+        },
+        "decoded_video_audio_pts_exact": true
+      }
+    ],
+    "direct_median_ms": 22053.57,
+    "incremental_median_ms": 7429.59
+  },
+  "opacity_only": {
+    "seconds": 2,
+    "opacity": 0.6,
+    "runs": [
+      {
+        "reference_ms": 2529.26,
+        "native_ms": 481.09,
+        "decoded_video_audio_pts_exact": true
+      },
+      {
+        "native_ms": 490.54,
+        "reference_ms": 2547.68,
+        "decoded_video_audio_pts_exact": true
+      },
+      {
+        "reference_ms": 2504.21,
+        "native_ms": 496.04,
+        "decoded_video_audio_pts_exact": true
+      }
+    ],
+    "reference_median_ms": 2529.26,
+    "native_median_ms": 490.54
+  },
+  "source_unchanged": true,
+  "implementation_unchanged": true
+}

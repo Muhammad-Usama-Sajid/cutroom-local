@@ -1,0 +1,165 @@
+{
+ "id": "cutting",
+ "title": "Cutting and trimming",
+ "about": "Put clips on the timeline, cut them, shorten them, move them and take parts out. The first pass of every edit: the structure comes before any effect.",
+ "cost": "fast",
+ "commands": {
+  "clip.add": {
+   "when": "Media should go onto the timeline: the main recording on the first tracks, B-roll on a track above, a bed or sound effects on their own audio tracks.",
+   "not_when": "It must go between clips and push them later (clip.insert) or replace a part (clip.overwrite); many files at once (clip.add_many).",
+   "where": "Main footage at the bottom, B-roll above it, graphics and captions on top.",
+   "pairs_with": ["media.set_range", "clip.trim"],
+   "limits": "Islamic video: no B-roll or music over recitation."
+  },
+  "clip.add_many": {
+   "when": "Several files should follow one another: a trip's clips in time order, a tutorial's takes, photos for a slideshow.",
+   "where": "In time or story order; trim heads and tails next.",
+   "pairs_with": ["clip.trim", "clip.reorder"]
+  },
+  "clip.enable": {
+   "when": "A clip should be hidden for a while without deleting it: compare with and without a B-roll shot, keep a spare take.",
+   "not_when": "The clip is truly not wanted (clip.remove keeps the timeline clean)."
+  },
+  "clip.insert": {
+   "when": "New material goes between clips and everything later moves right: a missed sentence, a title card, a cutaway on the main track.",
+   "not_when": "The timing after the point must stay (clip.overwrite, or a track above).",
+   "where": "At a cut or in a pause, never inside a word.",
+   "pairs_with": ["media.set_range"],
+   "limits": "Never inside recitation (Cutroom refuses it)."
+  },
+  "clip.move": {
+   "when": "A clip is in the wrong place or on the wrong track: B-roll that should start on its word, a title that belongs on a higher track.",
+   "not_when": "A group must keep its spacing (clip.move_many); it is only a few frames off (clip.nudge).",
+   "where": "B-roll and titles start on the spoken word, or 100-200 ms before it.",
+   "pairs_with": ["clip.cue_on_word"]
+  },
+  "clip.move_many": {
+   "when": "A group (a B-roll shot with its title, one section's graphics) must shift together and keep its spacing, in one undo."
+  },
+  "clip.nudge": {
+   "when": "Sound and picture are a few frames out of sync, or a graphic should land exactly on a beat or a word.",
+   "where": "1-2 frames at a time; check the lips on a hard sound (p, b, m).",
+   "pairs_with": ["audio.link"]
+  },
+  "clip.nudge_many": {
+   "when": "Several clips are off by the same few frames (one camera angle drifts, every title lands late)."
+  },
+  "clip.overwrite": {
+   "when": "New material should replace part of the timeline and nothing should move: a better take over a mistake, a cutaway over a jump cut.",
+   "not_when": "Later clips should move to make room (clip.insert).",
+   "where": "From a pause to a pause; a cutaway usually 2-5 s.",
+   "pairs_with": ["media.set_range"],
+   "limits": "Never over recitation (Cutroom refuses it)."
+  },
+  "clip.paste": {
+   "when": "The owner copied clips with their effects (a styled title, a lower third) and wants them again elsewhere.",
+   "not_when": "A plan: use template.insert or graphic.add instead."
+  },
+  "clip.remove": {
+   "when": "A clip is not wanted. ripple false leaves its gap (other tracks keep their timing); ripple true takes its time out of every track, like timeline.extract.",
+   "not_when": "A clip that holds recitation; a B-roll or title clip with ripple true (it would cut the talk under it).",
+   "pairs_with": ["timeline.close_gaps"]
+  },
+  "clip.remove_many": {
+   "when": "Several clips are not wanted and their gaps should stay (other tracks keep their timing): stray B-roll, old titles.",
+   "not_when": "The rest should close up (timeline.extract_many, or timeline.close_gaps after); a clip that holds recitation.",
+   "pairs_with": ["timeline.close_gaps"]
+  },
+  "clip.reorder": {
+   "when": "A Short should open on its strongest line (the hook) said later, or two shots read better the other way round.",
+   "not_when": "Moving the line changes its meaning, or it would split a quotation or a verse.",
+   "why": "The first 1-3 seconds decide if a viewer stays; the best true line goes first.",
+   "by_kind": {
+    "bayan_short": "Only move whole sentences; keep 'but / lekin / magar' with the line it belongs to.",
+    "other": "Podcasts, reviews, vlogs: open on the answer, the result or the funniest moment, then the build-up."
+   },
+   "limits": "Faithful meaning first, the hook second (decision R17)."
+  },
+  "clip.replace_media": {
+   "when": "A rendered version of exactly the clip's range (stabilized, reversed) should replace its media; the timing stays.",
+   "not_when": "The new file has another length or range (it must hold exactly the clip's range)."
+  },
+  "clip.ripple_trim": {
+   "when": "The start or end of a clip should go and everything after it should move up.",
+   "not_when": "Other tracks must keep their timing (clip.trim); many pauses at once (timeline.extract_many).",
+   "where": "Keep 0.1-0.2 s of room before the first word and after the last.",
+   "pairs_with": ["audio.cut_fades"]
+  },
+  "clip.roll": {
+   "when": "A cut between two shots should move without changing the total length: cut on an action, on a look, or after the last word.",
+   "where": "On the action (a hand reaching, a head turning); in talk, in the pause. Two or three frames often fix a cut that feels early.",
+   "pairs_with": ["audio.unlink", "clip.trim"],
+   "limits": "Never roll a cut into recitation (Islamic video)."
+  },
+  "clip.slide": {
+   "when": "A short shot (B-roll, a cutaway) is in the right order but should come a little earlier or later; its neighbours give and take length.",
+   "not_when": "The neighbours are speech (their words would be cut) or have no spare footage.",
+   "pairs_with": ["clip.slip"]
+  },
+  "clip.slip": {
+   "when": "The clip has the right length and place but shows the wrong moment of its source: B-roll that starts on a blink, a cutaway that misses the action.",
+   "not_when": "A talk clip (other words would play under the same cut).",
+   "pairs_with": ["clip.slide"]
+  },
+  "clip.split": {
+   "when": "A clip must be divided at one moment, before a part is removed, moved or given its own effect.",
+   "where": "In a pause or at a sentence end, never inside a word or a breath-in.",
+   "not_when": "The cut point is inside protected recitation (Cutroom refuses it)."
+  },
+  "clip.trim": {
+   "when": "A clip starts or ends at the wrong moment: dead air at the head, a take that runs past its last word.",
+   "not_when": "Everything after should move up (clip.ripple_trim); many pauses in one talk (timeline.extract_many).",
+   "where": "Head about 0.1-0.2 s before the first word; tail 0.2-0.3 s after the last word, after the breath-out.",
+   "pairs_with": ["audio.cut_fades"],
+   "limits": "Never trim into recitation (Islamic video)."
+  },
+  "timeline.cut_all": {
+   "when": "Everything at one moment (picture, sound, music, titles) should be cut together before a section is removed or moved.",
+   "not_when": "Only one clip should be cut (clip.split).",
+   "where": "In a pause, never inside a word; locked and hidden tracks stay whole.",
+   "pairs_with": ["timeline.extract"],
+   "limits": "Protected parts (recitation) are left uncut."
+  },
+  "timeline.extract": {
+   "when": "One range of the timeline should go on every track and the rest should close up.",
+   "not_when": "The timing after the range must stay (timeline.lift); many ranges (timeline.extract_many).",
+   "where": "From silence to silence, 0.15-0.2 s away from the words.",
+   "pairs_with": ["audio.cut_fades", "audio.room_tone"],
+   "limits": "Never inside a protected range (recitation, quotations)."
+  },
+  "timeline.extract_many": {
+   "when": "Many pauses, coughs, false starts or fillers should go at once (Clean a talk).",
+   "why": "One step for all ranges: one undo, and the cuts stay in sync on every track.",
+   "where": "Ranges start and end in silence, about 0.15-0.2 s away from the words.",
+   "by_kind": {
+    "bayan_long": "Only dead air: pauses longer than about 0.7 s, shortened to about 0.4 s, not closed. Keep the pause after a verse or a strong line.",
+    "bayan_short": "Pauses longer than about 0.4 s shortened to about 0.3 s; remove silence before the first and after the last word.",
+    "recitation": "Do not cut inside the recitation at all."
+   },
+   "pairs_with": ["audio.cut_fades", "audio.room_tone", "timeline.remove_pauses"],
+   "limits": "Never inside a protected range; never shorten a pause that starts within 0.3 s after Arabic words."
+  },
+  "timeline.lift": {
+   "when": "A section should go but the timing after it must stay: a mistake under music timed to the picture, a part to fill later with B-roll or a new take.",
+   "not_when": "The rest should close up (timeline.extract); the gap would be left in the export.",
+   "pairs_with": ["clip.overwrite", "timeline.close_gaps"],
+   "limits": "Never across recitation (Islamic video)."
+  },
+  "timeline.remove_gap": {
+   "when": "One track has an unwanted empty space between two clips (after a lift or a removed clip).",
+   "not_when": "Every track has the gap (timeline.close_gaps does all at once); the gap is a planned beat of black or silence.",
+   "pairs_with": ["timeline.close_gaps"]
+  },
+  "timeline.close_gaps": {
+   "when": "Deletions left empty stretches (black picture, silence) in the sequence.",
+   "not_when": "A gap is a planned beat of black or silence (a documentary's breath between chapters).",
+   "pairs_with": ["clip.remove", "clip.remove_many"]
+  },
+  "timeline.ripple_trim_to_playhead": {
+   "when": "Cutting a talk by hand at the playhead: the false start before it (start, Q) or the rest of a lost sentence after it (end, W) should go, and the rest closes up in sync.",
+   "where": "The playhead in the pause just before the good words (start) or just after the last good word (end).",
+   "pairs_with": ["audio.cut_fades", "timeline.cut_all"],
+   "limits": "Never inside recitation (Islamic video)."
+  }
+ }
+}

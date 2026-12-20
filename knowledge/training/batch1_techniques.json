@@ -1,0 +1,1998 @@
+{
+ "format": "cutroom-training-techniques",
+ "version": 1,
+ "batch": "batch1",
+ "source": "64 Instagram Shorts the owner gave for training (55 different files); only measurements and our own descriptions are kept, never the videos.",
+ "date": "2026-11-16",
+ "videos": 55,
+ "minutes": 23.94,
+ "layouts": {
+  "a": 25,
+  "plain": 14,
+  "c": 4,
+  "b": 12
+ },
+ "status_words": {
+  "has": "a Cutroom command or preset makes it today",
+  "partial": "it can be built by hand from Cutroom commands, but there is no ready preset",
+  "missing": "Cutroom cannot make it today",
+  "avoid": "not for this channel"
+ },
+ "rules": {
+  "pace": {
+   "visual_change_every_s_median": 1.1,
+   "p25": 0.8,
+   "p75": 1.5,
+   "hard_cuts_per_s_median": 0.54,
+   "plain": "Something on screen changes about every 1.1 s (half the videos 0.8-1.5 s); a hard cut about every 1.9 s; nothing stays still longer than about 1.5 s."
+  },
+  "hook": {
+   "first_change_s_median": 0.1,
+   "plain": "Motion in the first frame; a 2-5 word headline or a big key word by 0.5-1.3 s; a second change (a card, a stage or a cut) before 2 s."
+  },
+  "density": {
+   "graphics_at_once_max": {
+    "1": 3,
+    "2": 14,
+    "3": 27,
+    "4": 10,
+    "5": 1
+   },
+   "full_screen_stage_share_median": 0.22,
+   "plain": "Captions plus one main graphic; at most 3 things at once; designed stages about a fifth of the time, never most of it."
+  },
+  "frame_sharing": "Captions and key words at chest height; headlines in the upper third or behind the head; cards over the chest or the free side; the eyes and mouth are never covered.",
+  "colour": "One accent colour per video plus white text and a dark or light neutral stage. Accents seen: warm orange / amber (about 13), blue (about 10), gold (about 8), lime / green (4), pink and violet (5).",
+  "captions": "Present in 49 of 55; 1-4 words a card; small white sans; one key word 2-3x bigger in the accent colour or a second font; words appear one by one.",
+  "ending": "Only 13 of 55 end with a visible call to action (a comment-keyword box, follow); most just stop on a line so the video loops.",
+  "sound": "52 of 55 have a music bed and 40 put sound hits on the changes - both replaced on this channel (no music; a nasheed only when the owner wants; no sound accents on Islamic videos)."
+ },
+ "sound": [
+  {
+   "id": "music_bed",
+   "name": "Music bed",
+   "seen": "52 of 55 videos",
+   "rule": "Not for this channel. Use a nasheed bed (voice only) only when the owner wants one, else the clean voice (nasheeds.py, audio.background_nasheed).",
+   "status": "avoid"
+  },
+  {
+   "id": "sfx_whoosh",
+   "name": "Sound hits on changes",
+   "seen": "40 of 55 videos (onsets on the cuts)",
+   "rule": "Never on an Islamic video (edit_compile hard check). Other videos: soft whoosh / pop / paper only, quiet under the voice (questions 175, 180).",
+   "status": "partial"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "word_captions",
+   "name": "Running word captions",
+   "family": "text",
+   "what": "The talk shown as 1-4 word captions that change with the speech.",
+   "how": "Small white bold sans, 4-6 % of the frame height, at chest height (about 55-65 % down), never at the very bottom. Words appear one by one (fade or pop, 80-150 ms) and the card is replaced, not scrolled. A soft shadow instead of a box on busy footage.",
+   "when": "All through every talking video.",
+   "why": "Most people watch muted; captions hold the eye on the speaker.",
+   "frequency": {
+    "videos": 46,
+    "of_videos": 55,
+    "events": 47,
+    "per_min": 1.96,
+    "in_first_2s": 37,
+    "median_on_screen_s": 21.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "captions.add",
+     "captions.insert_template",
+     "captions.restyle"
+    ]
+   },
+   "parameters": {
+    "words_per_card": [
+     1,
+     4
+    ],
+    "y_share": 0.6,
+    "height_share": 0.05,
+    "enter_ms": 120
+   },
+   "rank": 1
+  },
+  {
+   "id": "keyword_colour",
+   "name": "Key word in the accent colour",
+   "family": "text",
+   "what": "One word of a caption 2-3x bigger, bold caps, in the video's single accent colour, often glowing.",
+   "how": "The lead-in words stay small white; the key word sits on its own line under them, 2-3x the caption size, accent colour with a soft outer glow (radius 10-20 px). Pops in on the spoken word (scale 0.8 to 1.0 in about 150 ms, a small overshoot) and leaves with the caption.",
+   "when": "Numbers, names, the claim word, the contrast word (but, never, free). About every 4-6 s.",
+   "why": "It gives the eye one word to remember from each sentence.",
+   "frequency": {
+    "videos": 42,
+    "of_videos": 55,
+    "events": 134,
+    "per_min": 5.6,
+    "in_first_2s": 13,
+    "median_on_screen_s": 0.82
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "captions.emphasise"
+    ]
+   },
+   "parameters": {
+    "size_factor": [
+     2.0,
+     3.0
+    ],
+    "glow_px": [
+     10,
+     20
+    ],
+    "every_s": [
+     4,
+     6
+    ]
+   },
+   "rank": 2
+  },
+  {
+   "id": "kinetic_words",
+   "name": "Words built one by one",
+   "family": "text",
+   "what": "A short line whose words appear one after another (fade, blur-in, pop or typewriter).",
+   "how": "60-120 ms between words, each word blurs or fades in over 100-200 ms; the newest word can be brighter. Lines of 2-6 words, centred.",
+   "when": "Lead-in lines on stages and headlines.",
+   "why": "Movement on every word keeps attention without a cut.",
+   "frequency": {
+    "videos": 37,
+    "of_videos": 55,
+    "events": 72,
+    "per_min": 3.01,
+    "in_first_2s": 4,
+    "median_on_screen_s": 1.36
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "kinetic.insert",
+     "title.insert_motion (kinetic_words)"
+    ]
+   },
+   "parameters": {
+    "step_ms": [
+     60,
+     120
+    ],
+    "enter_ms": [
+     100,
+     200
+    ]
+   },
+   "rank": 3
+  },
+  {
+   "id": "background_stage",
+   "name": "Designed stage (no footage)",
+   "family": "graphics",
+   "what": "A full-screen gradient or textured colour stage carrying text, icons or cards; the voice goes on.",
+   "how": "2 tones of the video's palette in a soft gradient (with grain, a grid or light streaks); 1.5-3 s; about a fifth of the run time (median 22 %).",
+   "when": "Chapter turns, explanations, numbers.",
+   "why": "A full reset of the picture between talk shots.",
+   "frequency": {
+    "videos": 35,
+    "of_videos": 55,
+    "events": 70,
+    "per_min": 2.92,
+    "in_first_2s": 10,
+    "median_on_screen_s": 2.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "edit_compile card_scene",
+     "graphic.add rectangle (gradient)"
+    ]
+   },
+   "parameters": {},
+   "note": "Cards keep to about a quarter of the run time (brain card for engine.render_layer).",
+   "rank": 4
+  },
+  {
+   "id": "label_tag",
+   "name": "Pill label",
+   "family": "text",
+   "what": "A small rounded box (pill) with 1-4 words: a name, a step, a price, a benefit. Often 2-4 stack as a list.",
+   "how": "Rounded rectangle (radius = half the height), 25-60 % of the width, accent or dark fill with white text; pops (scale 0.8 to 1, 150 ms, Back-out) or slides 20 px; stacked pills come 0.4-0.9 s apart, left aligned.",
+   "when": "Naming things, benefits, the list the speaker counts.",
+   "why": "Short facts read faster in a box.",
+   "frequency": {
+    "videos": 28,
+    "of_videos": 55,
+    "events": 55,
+    "per_min": 2.3,
+    "in_first_2s": 7,
+    "median_on_screen_s": 1.4
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "title.insert_motion (lower_third)",
+     "graphic.add rectangle + text"
+    ],
+    "gap": "No pill / stack preset: a lower third is one box low on the frame.",
+    "build_spec": "Preset 'pill_label' (motion_overlay or title layout): 1-4 words in a rounded box (radius = half the height), fill = accent or dark glass, white text; enter pop 150 ms Back-out or slide 20 px; 'stack' mode adds each new pill under the last on its spoken word (400-900 ms apart), left aligned on the free side; leaves with a 150 ms fade."
+   },
+   "parameters": {
+    "radius": "height/2",
+    "stack_gap_ms": [
+     400,
+     900
+    ],
+    "width_share": [
+     0.25,
+     0.6
+    ]
+   },
+   "rank": 5
+  },
+  {
+   "id": "jump_cut",
+   "name": "Jump cut",
+   "family": "camera",
+   "what": "A cut inside the talk that removes a pause or a weak bit; the same shot continues.",
+   "how": "On a word boundary, often hidden by a punch-in or a graphic.",
+   "when": "All the time.",
+   "why": "Pace: no breath longer than about 0.3 s.",
+   "frequency": {
+    "videos": 26,
+    "of_videos": 55,
+    "events": 44,
+    "per_min": 1.84,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.87
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "timeline.remove_pauses",
+     "timeline.extract_many"
+    ]
+   },
+   "parameters": {},
+   "rank": 6
+  },
+  {
+   "id": "headline_hook",
+   "name": "Hook headline in the first second",
+   "family": "text",
+   "what": "A big bold 2-5 word headline over or around the speaker in the first 0-1.5 s.",
+   "how": "Heavy condensed caps, 60-90 % of the frame width, upper third or over the chest, never on the eyes. Two-tone: one line in the accent colour, one in white. Types on or pops by 0.5-1.3 s, stays 1-2 s.",
+   "when": "Every hook (24 of 55 used one; all of them inside the first 2 s).",
+   "why": "It tells the viewer in one look what the video promises.",
+   "frequency": {
+    "videos": 24,
+    "of_videos": 55,
+    "events": 28,
+    "per_min": 1.17,
+    "in_first_2s": 24,
+    "median_on_screen_s": 1.27
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "title.insert_motion (title_band)",
+     "graphic.insert_motion_overlay text_pop"
+    ]
+   },
+   "parameters": {
+    "width_share": [
+     0.6,
+     0.9
+    ],
+    "start_ms": [
+     0,
+     1300
+    ],
+    "hold_ms": [
+     1000,
+     2000
+    ]
+   },
+   "rank": 7
+  },
+  {
+   "id": "punch_in",
+   "name": "Punch-in / punch-out",
+   "family": "camera",
+   "what": "A sudden scale change at a cut: 1.15-1.4x in, or back out.",
+   "how": "Hard switch on the cut (no animation), centred on the face; alternate in / out so it never creeps.",
+   "when": "On a strong word or every second or third cut.",
+   "why": "A cut that feels like a new camera.",
+   "frequency": {
+    "videos": 23,
+    "of_videos": 55,
+    "events": 37,
+    "per_min": 1.55,
+    "in_first_2s": 5,
+    "median_on_screen_s": 1.6
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "edit_compile punch_in",
+     "clip.transform"
+    ]
+   },
+   "parameters": {
+    "scale": [
+     1.15,
+     1.4
+    ]
+   },
+   "rank": 8
+  },
+  {
+   "id": "ui_card",
+   "name": "Floating info card (app-style panel)",
+   "family": "graphics",
+   "what": "A small glass or dark card like an app panel: a title, rows with icons, a toggle, a progress bar, a number.",
+   "how": "Rounded card (radius 3-4 % of the width), 35-85 % of the width, over the chest (never the face), dark glass (navy / charcoal at 80-90 % opacity, 1 px light border, soft shadow) or white. Fades up 10-20 px in 200-300 ms; its rows appear one by one (150-300 ms apart); a number in it rolls; leaves with a fade or the next cut. 1.5-3 s on screen.",
+   "when": "Explaining a tool, a fact with a number, settings, a result; 2-5 times in a video.",
+   "why": "It turns an abstract point into something the eye can read.",
+   "frequency": {
+    "videos": 22,
+    "of_videos": 55,
+    "events": 52,
+    "per_min": 2.17,
+    "in_first_2s": 8,
+    "median_on_screen_s": 1.88
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "template.insert (by hand)"
+    ],
+    "gap": "No card template with rows / toggles / progress / number slots.",
+    "build_spec": "Preset 'info_card': a rounded glass card (dark 85 % or white) with a title line and 1-5 rows; each row = icon + text, or a toggle, a progress bar, or a number (counter); card rises 15 px and fades in 250 ms, rows follow 150-300 ms apart, a number rolls; 1.5-3 s; placed over the chest, off the face (video_map free areas). Slots filled by the planner; colours from motion_look."
+   },
+   "parameters": {
+    "width_share": [
+     0.35,
+     0.85
+    ],
+    "radius_share": 0.035,
+    "row_step_ms": [
+     150,
+     300
+    ],
+    "hold_ms": [
+     1500,
+     3000
+    ]
+   },
+   "rank": 9
+  },
+  {
+   "id": "image_card",
+   "name": "Photo card",
+   "family": "graphics",
+   "what": "A still picture in a rounded card with a shadow, over or beside the speaker, or full screen.",
+   "how": "Rounded 2-3 %, white or no border, soft shadow; rises 30-60 px blurred and settles sharp in 250 ms, sometimes tilted 3-6 degrees; 1.5-2.5 s.",
+   "when": "Showing the thing named (a product, a place, a person).",
+   "why": "Proof and variety without leaving the talk.",
+   "frequency": {
+    "videos": 22,
+    "of_videos": 55,
+    "events": 48,
+    "per_min": 2.01,
+    "in_first_2s": 9,
+    "median_on_screen_s": 1.95
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "broll.apply",
+     "graphic.add image",
+     "keyframe.motion_preset"
+    ],
+    "gap": "No photo-card preset (rounded frame + shadow + rise).",
+    "build_spec": "Preset 'photo_card': a library or owner picture in a rounded frame (2-3 % radius, optional white border, soft shadow); rises 40 px blurred and settles sharp in 250 ms, optional 3-6 degree tilt, a slow 3 % push while it holds; 1.5-2.5 s; full-screen variant with the key word over it."
+   },
+   "parameters": {
+    "rise_px": [
+     30,
+     60
+    ],
+    "tilt_deg": [
+     0,
+     6
+    ]
+   },
+   "rank": 10
+  },
+  {
+   "id": "flash_transition",
+   "name": "Flash / light-leak cut",
+   "family": "transitions",
+   "what": "A white flash (2-6 frames) or a warm light leak between two pictures.",
+   "how": "Dip to white 100-200 ms, or a light-leak picture screened over the cut.",
+   "when": "Into and out of stages.",
+   "why": "Hides the jump and adds a beat.",
+   "frequency": {
+    "videos": 21,
+    "of_videos": 55,
+    "events": 41,
+    "per_min": 1.71,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.2
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "transition.add dip_to_white",
+     "graphic.insert_motion_overlay light_sweep"
+    ]
+   },
+   "parameters": {
+    "ms": [
+     100,
+     200
+    ]
+   },
+   "rank": 11
+  },
+  {
+   "id": "grade_shift",
+   "name": "Grade change for emphasis",
+   "family": "look",
+   "what": "A moment in black and white, a colour tint or one negative frame; or raw grey switching to colour.",
+   "how": "0.5-2 s, hard switch.",
+   "when": "The wrong example (grey), a warning (red), a turn.",
+   "why": "Marks a contrast.",
+   "frequency": {
+    "videos": 21,
+    "of_videos": 55,
+    "events": 28,
+    "per_min": 1.17,
+    "in_first_2s": 7,
+    "median_on_screen_s": 1.4
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "effect.add color / stylize"
+    ]
+   },
+   "parameters": {},
+   "rank": 12
+  },
+  {
+   "id": "icon_badge",
+   "name": "Icon badge",
+   "family": "graphics",
+   "what": "One icon inside a shape (circle, rounded square, hexagon), often glowing, placed beside the speaker.",
+   "how": "10-20 % of the width, pops with an overshoot (Back-out, 200 ms), a halo that breathes, 1-1.5 s.",
+   "when": "A named thing (phone, house, clock, book).",
+   "why": "A picture word for the eye.",
+   "frequency": {
+    "videos": 20,
+    "of_videos": 55,
+    "events": 31,
+    "per_min": 1.29,
+    "in_first_2s": 2,
+    "median_on_screen_s": 1.27
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "graphic.insert_motion_overlay icon_glow",
+     "motion.assets_search"
+    ]
+   },
+   "parameters": {
+    "size_share": [
+     0.1,
+     0.2
+    ],
+    "hold_ms": [
+     1000,
+     1500
+    ]
+   },
+   "rank": 13
+  },
+  {
+   "id": "object_3d",
+   "name": "3D object sticker",
+   "family": "graphics",
+   "what": "A 3D-looking object (house, calendar, paper, lamp, gift) placed beside or behind the speaker.",
+   "how": "15-60 % of the width, pops or flies in tilted with motion blur, floats slightly, leaves fast.",
+   "when": "A concrete noun in the talk.",
+   "why": "Rich, premium look.",
+   "frequency": {
+    "videos": 19,
+    "of_videos": 55,
+    "events": 34,
+    "per_min": 1.42,
+    "in_first_2s": 4,
+    "median_on_screen_s": 1.4
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "media.generate (paid, online)"
+    ],
+    "gap": "The motion library has flat icons and Lottie only; no offline 3D-look object pictures.",
+    "build_spec": "Asset work first: a small offline set of CC0 3D-look object pictures (book, lamp, house, calendar, clock, gift, leaf, cup - nothing religious, no faces) in the motion library ('object' category); then the existing 'asset' preset places them with a pop / fly-in and a gentle float."
+   },
+   "parameters": {},
+   "rank": 14
+  },
+  {
+   "id": "callout_box",
+   "name": "Selection box / focus corners",
+   "family": "graphics",
+   "what": "A box, ring or four corner marks around the face or a detail, like a design-app selection.",
+   "how": "Thin white or accent lines with small corner handles, grows to size in 200 ms; the outside may darken.",
+   "when": "Pointing at a face, a word, a detail.",
+   "why": "Draws attention and looks 'edited'.",
+   "frequency": {
+    "videos": 18,
+    "of_videos": 55,
+    "events": 26,
+    "per_min": 1.09,
+    "in_first_2s": 6,
+    "median_on_screen_s": 1.25
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "callout.insert"
+    ],
+    "gap": "No four-corner bracket shape."
+   },
+   "parameters": {},
+   "rank": 15
+  },
+  {
+   "id": "broll_full",
+   "name": "Full-frame B-roll",
+   "family": "camera",
+   "what": "A picture or clip of the thing named replaces the speaker for 1-2.5 s; the voice continues.",
+   "how": "Hard cut in and out, often with a slow push; key word over it.",
+   "when": "Concrete nouns.",
+   "why": "Shows instead of tells.",
+   "frequency": {
+    "videos": 17,
+    "of_videos": 55,
+    "events": 71,
+    "per_min": 2.97,
+    "in_first_2s": 7,
+    "median_on_screen_s": 2.0
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "broll.propose",
+     "broll.apply"
+    ]
+   },
+   "parameters": {},
+   "rank": 16
+  },
+  {
+   "id": "light_effect",
+   "name": "Light rays, cone or sweep",
+   "family": "graphics",
+   "what": "Light streaks, a spotlight cone or star-burst rays behind a word or the head.",
+   "how": "Additive / screen blend, 0.5-1 s, soft edges, the accent colour or white.",
+   "when": "Reveals and the key line.",
+   "why": "Adds energy and a premium look.",
+   "frequency": {
+    "videos": 15,
+    "of_videos": 55,
+    "events": 20,
+    "per_min": 0.84,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.79
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "graphic.insert_motion_overlay light_sweep"
+    ],
+    "gap": "No cone or ray burst shape."
+   },
+   "parameters": {},
+   "rank": 17
+  },
+  {
+   "id": "particles_objects",
+   "name": "Flying objects",
+   "family": "graphics",
+   "what": "Objects flying past the lens or raining down (money, paper, confetti).",
+   "how": "Motion blur, 0.5-1 s, across the frame.",
+   "when": "Money / success moments.",
+   "why": "Energy.",
+   "frequency": {
+    "videos": 15,
+    "of_videos": 55,
+    "events": 18,
+    "per_min": 0.75,
+    "in_first_2s": 3,
+    "median_on_screen_s": 0.78
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "graphic.add particles",
+     "polish_recipe sparkles"
+    ]
+   },
+   "parameters": {},
+   "note": "For this channel use soft sparkles or paper, never money rain.",
+   "rank": 18
+  },
+  {
+   "id": "underline_draw",
+   "name": "Drawn underline or marker",
+   "family": "text",
+   "what": "A line, scribble or highlighter drawn under or behind a word.",
+   "how": "Draws on left to right in 200-400 ms (Move ease), accent colour, 4-8 px; a hand-drawn wobble is common.",
+   "when": "The one word the sentence is about.",
+   "why": "It points without a second graphic.",
+   "frequency": {
+    "videos": 15,
+    "of_videos": 55,
+    "events": 15,
+    "per_min": 0.63,
+    "in_first_2s": 6,
+    "median_on_screen_s": 0.9
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "effect.draw_on",
+     "motion_look marker_box / hand_ellipse"
+    ],
+    "gap": "No caption-linked underline move: it has to be placed by hand.",
+    "build_spec": "Move 'underline_word': a drawn line / marker under a caption's key word on its word time (effect.draw_on, 200-400 ms)."
+   },
+   "parameters": {
+    "draw_ms": [
+     200,
+     400
+    ]
+   },
+   "rank": 19
+  },
+  {
+   "id": "grid_background",
+   "name": "Grid / guide-line stage",
+   "family": "graphics",
+   "what": "A faint grid, dot pattern or design guide lines behind graphics or over the footage.",
+   "how": "1 px lines at 10-20 % opacity, 6-10 cells across; guide lines draw on in 300 ms.",
+   "when": "Under cards and stages.",
+   "why": "A 'designed' feeling, a sense of space.",
+   "frequency": {
+    "videos": 14,
+    "of_videos": 55,
+    "events": 19,
+    "per_min": 0.79,
+    "in_first_2s": 5,
+    "median_on_screen_s": 2.4
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "graphic.add path (by hand)"
+    ],
+    "gap": "No grid / dot stage preset.",
+    "build_spec": "Stage option 'grid' / 'dots' for card scenes: 1 px lines at 10-20 % opacity, 6-10 cells across, drawn on in 300 ms; also as a faint overlay over footage for the opening second."
+   },
+   "parameters": {},
+   "rank": 20
+  },
+  {
+   "id": "checklist_card",
+   "name": "Checklist card",
+   "family": "graphics",
+   "what": "A card whose rows appear one by one with a tick or a check box that fills.",
+   "how": "2-5 rows, each row 0.6-1.2 s after the last; tick pops green / accent; 3 s typical.",
+   "when": "Benefits, rules, steps done.",
+   "why": "Ticks feel like progress and closure.",
+   "frequency": {
+    "videos": 14,
+    "of_videos": 55,
+    "events": 18,
+    "per_min": 0.75,
+    "in_first_2s": 0,
+    "median_on_screen_s": 3.04
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "kinetic.insert (lines only)"
+    ],
+    "gap": "No tick / checkbox rows.",
+    "build_spec": "Variant of 'info_card' (mode 'checklist'): 2-5 rows; each row's box fills and a tick pops (accent colour, 200 ms) on its spoken word; rows 0.6-1.2 s apart; the card holds 1 s after the last tick."
+   },
+   "parameters": {
+    "rows": [
+     2,
+     5
+    ],
+    "row_step_ms": [
+     600,
+     1200
+    ]
+   },
+   "rank": 21
+  },
+  {
+   "id": "chat_bubble",
+   "name": "Chat / comment bubble",
+   "family": "graphics",
+   "what": "A message bubble, notification or comment box (avatar, a short line, a send button).",
+   "how": "Grows from 0.6 to 1.0 in 200-300 ms from the side it belongs to; typing dots first; 1.5-2 s.",
+   "when": "A question someone asked, a reply, a comment-to-get call to action.",
+   "why": "A conversation feels personal and real.",
+   "frequency": {
+    "videos": 14,
+    "of_videos": 55,
+    "events": 18,
+    "per_min": 0.75,
+    "in_first_2s": 3,
+    "median_on_screen_s": 1.72
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [],
+    "gap": "No message-bubble preset.",
+    "build_spec": "Preset 'message_bubble': a bubble from the left (question) or right (answer) with an optional small avatar circle, typing dots 400 ms first, then the text; grows 0.6 to 1.0 in 250 ms; 'comment_box' variant for the ending: one quoted keyword and a send arrow. Never Quran text."
+   },
+   "parameters": {},
+   "rank": 22
+  },
+  {
+   "id": "headline_behind_person",
+   "name": "Big word behind the speaker",
+   "family": "text",
+   "what": "A huge word placed behind the speaker's head: the person is cut out and stands in front of the letters.",
+   "how": "One word, 80-100 % of the width, tall condensed caps, upper third behind the head; a person mask from the footage sits on top. Enters with a type-on or slam (100-200 ms); 0.7-1.5 s each; pros repeat it 3-6 times in one video for each key word.",
+   "when": "The hook word and the big claim words.",
+   "why": "Depth: it looks designed and keeps the face clear.",
+   "frequency": {
+    "videos": 13,
+    "of_videos": 55,
+    "events": 40,
+    "per_min": 1.67,
+    "in_first_2s": 7,
+    "median_on_screen_s": 0.9
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "title.behind_subject",
+     "clip.isolate_subject"
+    ]
+   },
+   "parameters": {
+    "width_share": [
+     0.8,
+     1.0
+    ],
+    "hold_ms": [
+     700,
+     1500
+    ]
+   },
+   "note": "Question 189 default allows it once, on the title; the batch uses it up to 6 times.",
+   "rank": 23
+  },
+  {
+   "id": "counter_roll",
+   "name": "Rolling number",
+   "family": "graphics",
+   "what": "A number that counts up or down (views, money, days, a score).",
+   "how": "Digits roll over 0.6-1.5 s with ease-out, inside a card or alone; thousands separators.",
+   "when": "Any spoken number that grows.",
+   "why": "Change in a number feels like progress.",
+   "frequency": {
+    "videos": 13,
+    "of_videos": 55,
+    "events": 28,
+    "per_min": 1.17,
+    "in_first_2s": 3,
+    "median_on_screen_s": 2.05
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "counter.insert"
+    ]
+   },
+   "parameters": {
+    "count_ms": [
+     600,
+     1500
+    ]
+   },
+   "rank": 24
+  },
+  {
+   "id": "cta_end",
+   "name": "Ending call to action",
+   "family": "ending",
+   "what": "A comment / follow / save line at the end (often a comment box with one keyword and a send button).",
+   "how": "Last 2-4 s, over the chest or on a stage.",
+   "when": "The end.",
+   "why": "Asks for the next step.",
+   "frequency": {
+    "videos": 13,
+    "of_videos": 55,
+    "events": 13,
+    "per_min": 0.54,
+    "in_first_2s": 0,
+    "median_on_screen_s": 2.0
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "brand.insert_outro",
+     "edit_compile closing_line"
+    ],
+    "gap": "No comment-box style end card (overlaps chat_bubble).",
+    "build_spec": "Ending preset 'comment_box' (see chat_bubble) and a 'share with family' end line for this channel."
+   },
+   "parameters": {},
+   "rank": 25
+  },
+  {
+   "id": "phone_mockup",
+   "name": "Screen in a phone frame",
+   "family": "graphics",
+   "what": "A phone or browser frame showing a screen (a page, a profile, a camera view).",
+   "how": "50-85 % of the width, slides in with motion blur or pops, the page inside scrolls; 1.5-2.5 s.",
+   "when": "Talking about an app, a page or a post.",
+   "why": "Context and proof.",
+   "frequency": {
+    "videos": 12,
+    "of_videos": 55,
+    "events": 12,
+    "per_min": 0.5,
+    "in_first_2s": 2,
+    "median_on_screen_s": 1.87
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "motion.assets_search accent (app-ui / devices frames)",
+     "clip.transform"
+    ],
+    "gap": "No preset that puts the owner's own picture or clip inside a device frame.",
+    "build_spec": "Preset 'device_frame': a plain phone frame (no brand shapes) drawn by Cutroom, holding a picture or a clip from the timeline; slides in 300 ms with motion blur; the inner picture can scroll up slowly; 1.5-2.5 s."
+   },
+   "parameters": {},
+   "rank": 26
+  },
+  {
+   "id": "headline_full_screen",
+   "name": "Words alone on a stage",
+   "family": "text",
+   "what": "One big statement on a plain or gradient stage with no footage.",
+   "how": "1-3 words, 40-70 % of the width, centre; small lead-in line above in a thin weight. 0.8-1.5 s.",
+   "when": "Chapter turns and the main point.",
+   "why": "A clean pause that resets attention.",
+   "frequency": {
+    "videos": 11,
+    "of_videos": 55,
+    "events": 20,
+    "per_min": 0.84,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.1
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "title.insert_motion",
+     "edit_compile card_scene"
+    ]
+   },
+   "parameters": {
+    "hold_ms": [
+     800,
+     1500
+    ]
+   },
+   "rank": 27
+  },
+  {
+   "id": "wipe_reveal",
+   "name": "Panel wipe",
+   "family": "transitions",
+   "what": "A plain panel, strip or shape slides across and reveals the next picture.",
+   "how": "250-400 ms, ease in-out, the stage colour.",
+   "when": "Into stages.",
+   "why": "Clean scene change.",
+   "frequency": {
+    "videos": 11,
+    "of_videos": 55,
+    "events": 14,
+    "per_min": 0.58,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "transition.add wipe_* / slide_* / push_*"
+    ]
+   },
+   "parameters": {},
+   "rank": 28
+  },
+  {
+   "id": "arrow_pointer",
+   "name": "Arrow or tapping cursor",
+   "family": "graphics",
+   "what": "An arrow or a hand cursor that points or taps on a button / pill.",
+   "how": "Small (5 % of the width), moves to the target in 300 ms and taps (scale 0.9 then 1).",
+   "when": "Click / choose moments.",
+   "why": "Shows an action.",
+   "frequency": {
+    "videos": 11,
+    "of_videos": 55,
+    "events": 13,
+    "per_min": 0.54,
+    "in_first_2s": 4,
+    "median_on_screen_s": 0.8
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "callout.insert arrow",
+     "motion.assets_search arrow"
+    ]
+   },
+   "parameters": {},
+   "rank": 29
+  },
+  {
+   "id": "chart_card",
+   "name": "Chart card",
+   "family": "graphics",
+   "what": "A line, bar or pie chart that draws on, often a curve bending upward.",
+   "how": "Line draws left to right in 600-1000 ms; a dot marks the end; card or bare lines.",
+   "when": "Growth, comparison, before / after.",
+   "why": "Shows a trend in one second.",
+   "frequency": {
+    "videos": 10,
+    "of_videos": 55,
+    "events": 11,
+    "per_min": 0.46,
+    "in_first_2s": 0,
+    "median_on_screen_s": 2.6
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "chart.insert"
+    ]
+   },
+   "parameters": {},
+   "rank": 30
+  },
+  {
+   "id": "focus_pull_open",
+   "name": "Blur-to-sharp open",
+   "family": "transitions",
+   "what": "The picture opens out of focus and snaps sharp in about 0.3 s.",
+   "how": "Blur 30 to 0 px, 250-400 ms.",
+   "when": "The first frame and returns from stages.",
+   "why": "A soft start that still moves at once.",
+   "frequency": {
+    "videos": 10,
+    "of_videos": 55,
+    "events": 11,
+    "per_min": 0.46,
+    "in_first_2s": 4,
+    "median_on_screen_s": 0.33
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "effect.apply_preset blur + keyframes"
+    ],
+    "gap": "No one-step move.",
+    "build_spec": "Move 'focus_open': blur 30 px to 0 over 250-400 ms at the start of a clip (first frame, or the return from a stage); one command, keyframes made by Cutroom."
+   },
+   "parameters": {},
+   "rank": 31
+  },
+  {
+   "id": "zoom_whip",
+   "name": "Zoom-blur in / out",
+   "family": "transitions",
+   "what": "A fast zoom with blur that lands on the next shot.",
+   "how": "200-350 ms, radial blur.",
+   "when": "Back from a stage to the speaker.",
+   "why": "Energy.",
+   "frequency": {
+    "videos": 10,
+    "of_videos": 55,
+    "events": 10,
+    "per_min": 0.42,
+    "in_first_2s": 1,
+    "median_on_screen_s": 0.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "transition.add zoom_in",
+     "sequence.motion_blur"
+    ]
+   },
+   "parameters": {},
+   "rank": 32
+  },
+  {
+   "id": "keyword_serif_mix",
+   "name": "Key word in a second font",
+   "family": "text",
+   "what": "One caption word set in an italic serif or script font inside a plain sans caption.",
+   "how": "Same place and timing as the coloured key word, but the change is the font (italic serif, cream or white). Used in a whole video as its signature, 1 word per caption at most.",
+   "when": "Soft or emotional words (money, results, family, peace).",
+   "why": "Elegant contrast without a loud colour.",
+   "frequency": {
+    "videos": 9,
+    "of_videos": 55,
+    "events": 34,
+    "per_min": 1.42,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.8
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "captions.emphasise"
+    ],
+    "gap": "captions.emphasise sets only bold and a colour; it needs an emphasis_font (and size) option.",
+    "build_spec": "Option on captions.emphasise: emphasis_font (a script or italic serif from fonts.py; Nastaliq stays Nastaliq) and emphasis_size; the key word on its own line under the lead-in."
+   },
+   "parameters": {
+    "font_role": "script or italic serif",
+    "size_factor": 1.6
+   },
+   "rank": 33
+  },
+  {
+   "id": "numbered_step",
+   "name": "Step number",
+   "family": "text",
+   "what": "A big step number (1, 2, 3) or a 'Step 2' badge, alone on a stage or as a small badge.",
+   "how": "On a stage: the digit 40-60 % of the height, chrome or accent, writes on or slams. As a badge: a small rounded square or diamond beside the speaker that changes 1 to 2 to 3.",
+   "when": "Talks that teach steps.",
+   "why": "It tells the viewer where they are.",
+   "frequency": {
+    "videos": 9,
+    "of_videos": 55,
+    "events": 19,
+    "per_min": 0.79,
+    "in_first_2s": 2,
+    "median_on_screen_s": 2.1
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "counter.insert",
+     "graphic.insert_motion_overlay text_pop"
+    ],
+    "gap": "No step-badge preset that changes number on cue.",
+    "build_spec": "Preset 'step_badge': a small rounded square or diamond with a number that changes on cue (1, 2, 3) with a flip of 200 ms; a stage variant with a big digit drawn on."
+   },
+   "parameters": {},
+   "rank": 34
+  },
+  {
+   "id": "face_circle",
+   "name": "Face in a circle",
+   "family": "camera",
+   "what": "The speaker's video inside a circle (often with a ring), on a stage beside text.",
+   "how": "30-40 % of the width, thin ring in the accent colour; the full shot shrinks into it in 300-500 ms.",
+   "when": "When text needs most of the frame but the speaker should stay.",
+   "why": "Keeps the human in view.",
+   "frequency": {
+    "videos": 9,
+    "of_videos": 55,
+    "events": 11,
+    "per_min": 0.46,
+    "in_first_2s": 1,
+    "median_on_screen_s": 2.27
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "effect.add mask (ellipse)",
+     "clip.transform"
+    ],
+    "gap": "No preset that turns the speaker into a ringed circle and back.",
+    "build_spec": "Layout move 'speaker_circle': the speaker clip shrinks over 300-500 ms into a circle (ellipse mask) 30-40 % of the width with a thin accent ring, moved to one side of a stage; text / list on the free side; reverses back to full frame. Built from mask + transform keyframes."
+   },
+   "parameters": {},
+   "rank": 35
+  },
+  {
+   "id": "vignette_dim",
+   "name": "Dim the speaker behind a graphic",
+   "family": "camera",
+   "what": "The footage darkens or blurs while a graphic is on top.",
+   "how": "Brightness -30 to -60 %, 200 ms.",
+   "when": "Under cards and numbers.",
+   "why": "The graphic reads clearly.",
+   "frequency": {
+    "videos": 9,
+    "of_videos": 55,
+    "events": 9,
+    "per_min": 0.38,
+    "in_first_2s": 2,
+    "median_on_screen_s": 1.1
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "effect.add vignette / spotlight",
+     "clip.isolate_subject (background_dim)"
+    ]
+   },
+   "parameters": {},
+   "rank": 36
+  },
+  {
+   "id": "number_slam",
+   "name": "Number slam with a ring",
+   "family": "graphics",
+   "what": "A huge figure that hits the screen, often inside a progress ring or with a glow, sometimes counted by cuts.",
+   "how": "50-95 % of the width, slams in 100-150 ms (scale 1.3 to 1.0), ring draws round it in 600 ms.",
+   "when": "The key statistic.",
+   "why": "The biggest emphasis in the video.",
+   "frequency": {
+    "videos": 8,
+    "of_videos": 55,
+    "events": 9,
+    "per_min": 0.38,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.6
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "counter.insert",
+     "graphic.insert_motion_overlay text_pop"
+    ],
+    "gap": "No ring / progress-arc around the number.",
+    "build_spec": "Option on counter.insert: a progress ring / arc around the number and a slam entry (scale 1.3 to 1.0 in 120 ms)."
+   },
+   "parameters": {},
+   "rank": 37
+  },
+  {
+   "id": "progress_timeline",
+   "name": "Progress line / timer ring",
+   "family": "graphics",
+   "what": "A line with nodes, a bar or a ring that fills to show steps or time.",
+   "how": "Nodes light up one by one; a ring arc grows over 600-1000 ms.",
+   "when": "Chapters, steps, waiting.",
+   "why": "Orientation.",
+   "frequency": {
+    "videos": 7,
+    "of_videos": 55,
+    "events": 12,
+    "per_min": 0.5,
+    "in_first_2s": 0,
+    "median_on_screen_s": 2.45
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [],
+    "gap": "No progress line / ring preset.",
+    "build_spec": "Preset 'progress_line': 2-5 nodes on a line; the line draws to the next node and the node lights up on each chapter; and a 'timer_ring' arc that fills over 600-1000 ms."
+   },
+   "parameters": {},
+   "rank": 38
+  },
+  {
+   "id": "morph_dissolve",
+   "name": "Shape morph",
+   "family": "transitions",
+   "what": "One element turns into the next (the shot shrinks into a card, a pill becomes a tile, a card grows into the next stage).",
+   "how": "300-500 ms, the same object carried over.",
+   "when": "Between stages.",
+   "why": "Continuity: the eye follows one object.",
+   "frequency": {
+    "videos": 7,
+    "of_videos": 55,
+    "events": 10,
+    "per_min": 0.42,
+    "in_first_2s": 0,
+    "median_on_screen_s": 0.4
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [],
+    "gap": "No morph between two graphics.",
+    "build_spec": "Transition 'shrink_to_card': the outgoing shot scales into a rounded card (and optionally on into a circle) on the incoming stage in 300-500 ms; the reverse 'card_to_full'."
+   },
+   "parameters": {},
+   "rank": 39
+  },
+  {
+   "id": "icon_row",
+   "name": "Row of icons",
+   "family": "graphics",
+   "what": "3-6 small icons (people, items) popping in one after another in a row or grid.",
+   "how": "Each 8-12 % of the width, 200-300 ms apart, same colour; some turn the accent colour.",
+   "when": "Counting people or items.",
+   "why": "Shows quantity.",
+   "frequency": {
+    "videos": 6,
+    "of_videos": 55,
+    "events": 9,
+    "per_min": 0.38,
+    "in_first_2s": 2,
+    "median_on_screen_s": 1.8
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "graphic.insert_motion_overlay icon_glow",
+     "keyframe.stagger"
+    ],
+    "gap": "No row / grid preset.",
+    "build_spec": "Preset 'icon_row': 3-6 library icons in a row or grid popping 200-300 ms apart; some in the accent."
+   },
+   "parameters": {
+    "step_ms": [
+     200,
+     300
+    ]
+   },
+   "rank": 40
+  },
+  {
+   "id": "pip_inset",
+   "name": "Video card inset",
+   "family": "camera",
+   "what": "A smaller playing video in a rounded card inside the frame.",
+   "how": "25-70 % of the width, pops in.",
+   "when": "Examples, reactions.",
+   "why": "Shows the example while the speaker talks.",
+   "frequency": {
+    "videos": 6,
+    "of_videos": 55,
+    "events": 7,
+    "per_min": 0.29,
+    "in_first_2s": 4,
+    "median_on_screen_s": 2.94
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "clip.transform",
+     "effect.add mask"
+    ]
+   },
+   "parameters": {},
+   "rank": 41
+  },
+  {
+   "id": "background_swap",
+   "name": "New background behind the speaker",
+   "family": "camera",
+   "what": "The speaker cut out and the room behind replaced by changing pictures.",
+   "how": "Person mask, a new picture under, 0.5-1.5 s each.",
+   "when": "Listing places / jobs.",
+   "why": "Variety.",
+   "frequency": {
+    "videos": 5,
+    "of_videos": 55,
+    "events": 8,
+    "per_min": 0.33,
+    "in_first_2s": 0,
+    "median_on_screen_s": 2.0
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "clip.isolate_subject (background remove)",
+     "clip.add"
+    ],
+    "build_spec": "One step on top of clip.isolate_subject (background remove): pictures placed under the speaker, one per spoken word, 0.5-1.5 s each."
+   },
+   "parameters": {},
+   "rank": 42
+  },
+  {
+   "id": "reframe_layout",
+   "name": "Make room for text",
+   "family": "camera",
+   "what": "The speaker moves to one side, the bottom half or a corner so text or a list gets the free space.",
+   "how": "Animated move 300-500 ms or a hard cut; the free side gets a plain panel.",
+   "when": "Lists and explanations.",
+   "why": "Text and face never fight.",
+   "frequency": {
+    "videos": 5,
+    "of_videos": 55,
+    "events": 5,
+    "per_min": 0.21,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.7
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "clip.transform",
+     "clip.reframe"
+    ],
+    "gap": "No layout presets.",
+    "build_spec": "Layout presets: 'speaker_bottom' (speaker in the lower 55 %, a plain panel on top), 'speaker_side' (speaker in a card on one side) - an animated move of 300-500 ms or a hard cut."
+   },
+   "parameters": {},
+   "rank": 43
+  },
+  {
+   "id": "whip_blur_transition",
+   "name": "Sideways swipe",
+   "family": "transitions",
+   "what": "Everything leaves sideways with motion blur.",
+   "how": "150-250 ms.",
+   "when": "Clearing a stage.",
+   "why": "Fast reset.",
+   "frequency": {
+    "videos": 5,
+    "of_videos": 55,
+    "events": 5,
+    "per_min": 0.21,
+    "in_first_2s": 0,
+    "median_on_screen_s": 0.2
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "transition.add blur_sideways / push_left"
+    ]
+   },
+   "parameters": {},
+   "rank": 44
+  },
+  {
+   "id": "broll_inset",
+   "name": "B-roll in a card",
+   "family": "camera",
+   "what": "A clip in a card under / beside the speaker.",
+   "how": "As pip_inset.",
+   "when": "Examples.",
+   "why": "Keeps the speaker in view.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 16,
+    "per_min": 0.67,
+    "in_first_2s": 2,
+    "median_on_screen_s": 2.03
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "broll.apply",
+     "clip.transform"
+    ]
+   },
+   "parameters": {},
+   "rank": 45
+  },
+  {
+   "id": "letterbox_band",
+   "name": "Band framing",
+   "family": "camera",
+   "what": "The picture in a wide band with plain bars above and below that hold text.",
+   "how": "Band 35-45 % of the height; bars in the stage colour.",
+   "when": "B-roll and quotes.",
+   "why": "Cinematic and room for words.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 12,
+    "per_min": 0.5,
+    "in_first_2s": 2,
+    "median_on_screen_s": 1.85
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "effect.add crop",
+     "graphic.add"
+    ],
+    "build_spec": "Layout preset 'band': the picture in a 35-45 % high band, stage-colour bars with text slots."
+   },
+   "parameters": {},
+   "rank": 46
+  },
+  {
+   "id": "split_screen",
+   "name": "Split screen",
+   "family": "camera",
+   "what": "The frame split in two or three parts: speaker and example, before and after.",
+   "how": "Halves with a thin line; or the speaker on top and a white half with a clip card under.",
+   "when": "Comparisons, reactions.",
+   "why": "Shows two things at once.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 8,
+    "per_min": 0.33,
+    "in_first_2s": 1,
+    "median_on_screen_s": 2.75
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "clip.transform",
+     "effect.add crop"
+    ],
+    "gap": "No split layout preset.",
+    "build_spec": "Layout presets: 'split_top_bottom' and 'split_left_right' (two clips, a thin line between), 'speaker_top_card_bottom' (speaker on top, a white half with a clip card)."
+   },
+   "parameters": {},
+   "rank": 47
+  },
+  {
+   "id": "word_wall",
+   "name": "Word wall / growing list",
+   "family": "text",
+   "what": "Many words or a numbered list fill the screen and grow as the speaker names them.",
+   "how": "Empty slots shown first (01-20), each item types into its slot on its word (one about every 1 s); or pills stack under each other. Left aligned columns, 70-80 % of the width.",
+   "when": "Lists of 5-20 items.",
+   "why": "The viewer sees the size of the list and waits for the end.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 4,
+    "per_min": 0.17,
+    "in_first_2s": 1,
+    "median_on_screen_s": 2.68
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "kinetic.insert (by line, partly)"
+    ],
+    "gap": "No list-with-slots preset that fills on word times.",
+    "build_spec": "Preset 'slot_list': numbered empty slots (up to 20, two columns) shown first; each item types into its slot on its spoken word (word times from the transcript); a 'pill stack' variant."
+   },
+   "parameters": {
+    "items": [
+     3,
+     20
+    ],
+    "per_item_ms": 900
+   },
+   "rank": 48
+  },
+  {
+   "id": "echo_stack_text",
+   "name": "Echo stack of one phrase",
+   "family": "text",
+   "what": "One short phrase repeated in a vertical stack: the middle copy sharp, the outer copies blurred.",
+   "how": "5-9 copies, 0.6 of the width, opacity and blur rising toward the edges; spreads out from the centre in about 300 ms, then smears off sideways.",
+   "when": "A phrase the speaker repeats or stresses.",
+   "why": "Stutter / emphasis effect.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 4,
+    "per_min": 0.17,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.19
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [],
+    "gap": "No preset.",
+    "build_spec": "Preset 'echo_stack': 5-9 copies of a short phrase, centre sharp, outer ones blurred and fainter, spreading out in 300 ms."
+   },
+   "parameters": {},
+   "rank": 49
+  },
+  {
+   "id": "cutout_sticker",
+   "name": "Cut-out sticker",
+   "family": "camera",
+   "what": "The speaker cut out, black and white, with a thick white outline, like a sticker; often a name tag.",
+   "how": "Person mask, desaturate, 8-14 px white outline, slight drop shadow; pops for 1-2 s.",
+   "when": "Introducing the speaker or a guest.",
+   "why": "A playful, branded look.",
+   "frequency": {
+    "videos": 4,
+    "of_videos": 55,
+    "events": 4,
+    "per_min": 0.17,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.49
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [
+     "clip.isolate_subject",
+     "effect.add color"
+    ],
+    "gap": "No outline around the mask.",
+    "build_spec": "Effect option: a white outline (8-14 px) and a soft shadow around the person mask, optional black and white; with a small name pill. Uses the existing person mask."
+   },
+   "parameters": {},
+   "rank": 50
+  },
+  {
+   "id": "glitch_transition",
+   "name": "Glitch hit",
+   "family": "transitions",
+   "what": "The frame breaks into slices and shifted blocks for 3-8 frames.",
+   "how": "RGB split, slices.",
+   "when": "Tech topics.",
+   "why": "Edgy energy.",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 4,
+    "per_min": 0.17,
+    "in_first_2s": 0,
+    "median_on_screen_s": 0.4
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "transition.add slices / pixelate"
+    ]
+   },
+   "parameters": {},
+   "note": "Not fitting for Islamic talks.",
+   "rank": 51
+  },
+  {
+   "id": "orbit_icons",
+   "name": "Icons orbiting the face",
+   "family": "graphics",
+   "what": "A face in a circle with rings around it; small icons or avatars pop onto the rings.",
+   "how": "Rings draw on from the centre, icons pop 300-400 ms apart, rotate slowly.",
+   "when": "Openings about people / tools around a person.",
+   "why": "Shows a network around one person.",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 3,
+    "per_min": 0.13,
+    "in_first_2s": 1,
+    "median_on_screen_s": 1.7
+   },
+   "cutroom": {
+    "status": "missing",
+    "commands": [],
+    "gap": "No preset.",
+    "build_spec": "Preset 'orbit': a face circle with 2-3 rings drawn from the centre and 3-6 icons popping onto the rings 300 ms apart, turning slowly."
+   },
+   "parameters": {},
+   "rank": 52
+  },
+  {
+   "id": "emoji_sticker",
+   "name": "Emoji faces",
+   "family": "graphics",
+   "what": "Cartoon / emoji faces floating around the frame.",
+   "how": "-",
+   "when": "-",
+   "why": "-",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 3,
+    "per_min": 0.13,
+    "in_first_2s": 2,
+    "median_on_screen_s": 0.9
+   },
+   "cutroom": {
+    "status": "avoid",
+    "commands": []
+   },
+   "parameters": {},
+   "note": "Cutroom's content filter blocks emoji faces; use a neutral icon.",
+   "rank": 53
+  },
+  {
+   "id": "slow_push",
+   "name": "Slow push",
+   "family": "camera",
+   "what": "A slow zoom of 5-15 % over a few seconds.",
+   "how": "Linear or ease-in-out over 2-4 s.",
+   "when": "Calm parts.",
+   "why": "Life in a still shot.",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 3,
+    "per_min": 0.13,
+    "in_first_2s": 1,
+    "median_on_screen_s": 1.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "edit_compile slow_push"
+    ]
+   },
+   "parameters": {},
+   "rank": 54
+  },
+  {
+   "id": "blurred_backdrop_card",
+   "name": "Card over a blurred copy",
+   "family": "camera",
+   "what": "The shot shrinks into a rounded card over a blurred, enlarged copy of itself.",
+   "how": "Card 55-90 % of the width; the copy behind blurred 20-40 px and darkened 20 %.",
+   "when": "Before text appears under the card.",
+   "why": "Clean space without a new picture.",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 3,
+    "per_min": 0.13,
+    "in_first_2s": 1,
+    "median_on_screen_s": 2.0
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "clip.transform",
+     "effect.add blur"
+    ],
+    "gap": "No preset.",
+    "build_spec": "Preset 'card_on_blur': duplicate the clip under itself, blur 30 px and darken 20 %, scale the top copy into a rounded card 55-90 % wide."
+   },
+   "parameters": {},
+   "rank": 55
+  },
+  {
+   "id": "black_beat",
+   "name": "Black beat",
+   "family": "look",
+   "what": "0.3-0.7 s of black before the main point or at the end.",
+   "how": "Hard cut.",
+   "when": "Before the payoff.",
+   "why": "Silence for the eye.",
+   "frequency": {
+    "videos": 3,
+    "of_videos": 55,
+    "events": 3,
+    "per_min": 0.13,
+    "in_first_2s": 0,
+    "median_on_screen_s": 0.53
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "clip.split / gap"
+    ]
+   },
+   "parameters": {},
+   "rank": 56
+  },
+  {
+   "id": "persistent_title_bar",
+   "name": "Title box that stays",
+   "family": "text",
+   "what": "A topic title in a coloured box that stays on screen for most of the video (with a list under it).",
+   "how": "Top 10-15 % of the frame, accent fill, white caps; there from frame 1.",
+   "when": "List videos.",
+   "why": "New viewers who join late still know the topic.",
+   "frequency": {
+    "videos": 2,
+    "of_videos": 55,
+    "events": 2,
+    "per_min": 0.08,
+    "in_first_2s": 2,
+    "median_on_screen_s": 17.3
+   },
+   "cutroom": {
+    "status": "has",
+    "commands": [
+     "graphic.add",
+     "title.insert_motion"
+    ]
+   },
+   "parameters": {},
+   "rank": 57
+  },
+  {
+   "id": "strike_through",
+   "name": "Crossed-out word or number",
+   "family": "text",
+   "what": "A red X or line drawn over an old figure as the new one appears.",
+   "how": "Draws on in 150-250 ms over the word, then the new value pops beside it.",
+   "when": "Corrections, before / after numbers.",
+   "why": "Shows change in one look.",
+   "frequency": {
+    "videos": 1,
+    "of_videos": 55,
+    "events": 1,
+    "per_min": 0.04,
+    "in_first_2s": 0,
+    "median_on_screen_s": 1.1
+   },
+   "cutroom": {
+    "status": "partial",
+    "commands": [
+     "effect.draw_on",
+     "graphic.add path"
+    ],
+    "build_spec": "Move 'cross_out': a red line / X drawn over a caption word or number in 200 ms."
+   },
+   "parameters": {},
+   "rank": 58
+  }
+ ],
+ "missing_ranked": [
+  {
+   "rank": 1,
+   "id": "label_tag",
+   "name": "Pill label",
+   "videos": 28,
+   "events": 55,
+   "status": "partial",
+   "spec": "Preset 'pill_label' (motion_overlay or title layout): 1-4 words in a rounded box (radius = half the height), fill = accent or dark glass, white text; enter pop 150 ms Back-out or slide 20 px; 'stack' mode adds each new pill under the last on its spoken word (400-900 ms apart), left aligned on the free side; leaves with a 150 ms fade."
+  },
+  {
+   "rank": 2,
+   "id": "ui_card",
+   "name": "Floating info card (app-style panel)",
+   "videos": 22,
+   "events": 52,
+   "status": "missing",
+   "spec": "Preset 'info_card': a rounded glass card (dark 85 % or white) with a title line and 1-5 rows; each row = icon + text, or a toggle, a progress bar, or a number (counter); card rises 15 px and fades in 250 ms, rows follow 150-300 ms apart, a number rolls; 1.5-3 s; placed over the chest, off the face (video_map free areas). Slots filled by the planner; colours from motion_look."
+  },
+  {
+   "rank": 3,
+   "id": "image_card",
+   "name": "Photo card",
+   "videos": 22,
+   "events": 48,
+   "status": "partial",
+   "spec": "Preset 'photo_card': a library or owner picture in a rounded frame (2-3 % radius, optional white border, soft shadow); rises 40 px blurred and settles sharp in 250 ms, optional 3-6 degree tilt, a slow 3 % push while it holds; 1.5-2.5 s; full-screen variant with the key word over it."
+  },
+  {
+   "rank": 4,
+   "id": "object_3d",
+   "name": "3D object sticker",
+   "videos": 19,
+   "events": 34,
+   "status": "missing",
+   "spec": "Asset work first: a small offline set of CC0 3D-look object pictures (book, lamp, house, calendar, clock, gift, leaf, cup - nothing religious, no faces) in the motion library ('object' category); then the existing 'asset' preset places them with a pop / fly-in and a gentle float."
+  },
+  {
+   "rank": 5,
+   "id": "underline_draw",
+   "name": "Drawn underline or marker",
+   "videos": 15,
+   "events": 15,
+   "status": "partial",
+   "spec": "Move 'underline_word': a drawn line / marker under a caption's key word on its word time (effect.draw_on, 200-400 ms)."
+  },
+  {
+   "rank": 6,
+   "id": "grid_background",
+   "name": "Grid / guide-line stage",
+   "videos": 14,
+   "events": 19,
+   "status": "missing",
+   "spec": "Stage option 'grid' / 'dots' for card scenes: 1 px lines at 10-20 % opacity, 6-10 cells across, drawn on in 300 ms; also as a faint overlay over footage for the opening second."
+  },
+  {
+   "rank": 7,
+   "id": "checklist_card",
+   "name": "Checklist card",
+   "videos": 14,
+   "events": 18,
+   "status": "missing",
+   "spec": "Variant of 'info_card' (mode 'checklist'): 2-5 rows; each row's box fills and a tick pops (accent colour, 200 ms) on its spoken word; rows 0.6-1.2 s apart; the card holds 1 s after the last tick."
+  },
+  {
+   "rank": 8,
+   "id": "chat_bubble",
+   "name": "Chat / comment bubble",
+   "videos": 14,
+   "events": 18,
+   "status": "missing",
+   "spec": "Preset 'message_bubble': a bubble from the left (question) or right (answer) with an optional small avatar circle, typing dots 400 ms first, then the text; grows 0.6 to 1.0 in 250 ms; 'comment_box' variant for the ending: one quoted keyword and a send arrow. Never Quran text."
+  },
+  {
+   "rank": 9,
+   "id": "cta_end",
+   "name": "Ending call to action",
+   "videos": 13,
+   "events": 13,
+   "status": "partial",
+   "spec": "Ending preset 'comment_box' (see chat_bubble) and a 'share with family' end line for this channel."
+  },
+  {
+   "rank": 10,
+   "id": "phone_mockup",
+   "name": "Screen in a phone frame",
+   "videos": 12,
+   "events": 12,
+   "status": "partial",
+   "spec": "Preset 'device_frame': a plain phone frame (no brand shapes) drawn by Cutroom, holding a picture or a clip from the timeline; slides in 300 ms with motion blur; the inner picture can scroll up slowly; 1.5-2.5 s."
+  },
+  {
+   "rank": 11,
+   "id": "focus_pull_open",
+   "name": "Blur-to-sharp open",
+   "videos": 10,
+   "events": 11,
+   "status": "partial",
+   "spec": "Move 'focus_open': blur 30 px to 0 over 250-400 ms at the start of a clip (first frame, or the return from a stage); one command, keyframes made by Cutroom."
+  },
+  {
+   "rank": 12,
+   "id": "keyword_serif_mix",
+   "name": "Key word in a second font",
+   "videos": 9,
+   "events": 34,
+   "status": "missing",
+   "spec": "Option on captions.emphasise: emphasis_font (a script or italic serif from fonts.py; Nastaliq stays Nastaliq) and emphasis_size; the key word on its own line under the lead-in."
+  },
+  {
+   "rank": 13,
+   "id": "numbered_step",
+   "name": "Step number",
+   "videos": 9,
+   "events": 19,
+   "status": "partial",
+   "spec": "Preset 'step_badge': a small rounded square or diamond with a number that changes on cue (1, 2, 3) with a flip of 200 ms; a stage variant with a big digit drawn on."
+  },
+  {
+   "rank": 14,
+   "id": "face_circle",
+   "name": "Face in a circle",
+   "videos": 9,
+   "events": 11,
+   "status": "partial",
+   "spec": "Layout move 'speaker_circle': the speaker clip shrinks over 300-500 ms into a circle (ellipse mask) 30-40 % of the width with a thin accent ring, moved to one side of a stage; text / list on the free side; reverses back to full frame. Built from mask + transform keyframes."
+  },
+  {
+   "rank": 15,
+   "id": "number_slam",
+   "name": "Number slam with a ring",
+   "videos": 8,
+   "events": 9,
+   "status": "partial",
+   "spec": "Option on counter.insert: a progress ring / arc around the number and a slam entry (scale 1.3 to 1.0 in 120 ms)."
+  },
+  {
+   "rank": 16,
+   "id": "progress_timeline",
+   "name": "Progress line / timer ring",
+   "videos": 7,
+   "events": 12,
+   "status": "missing",
+   "spec": "Preset 'progress_line': 2-5 nodes on a line; the line draws to the next node and the node lights up on each chapter; and a 'timer_ring' arc that fills over 600-1000 ms."
+  },
+  {
+   "rank": 17,
+   "id": "morph_dissolve",
+   "name": "Shape morph",
+   "videos": 7,
+   "events": 10,
+   "status": "missing",
+   "spec": "Transition 'shrink_to_card': the outgoing shot scales into a rounded card (and optionally on into a circle) on the incoming stage in 300-500 ms; the reverse 'card_to_full'."
+  },
+  {
+   "rank": 18,
+   "id": "icon_row",
+   "name": "Row of icons",
+   "videos": 6,
+   "events": 9,
+   "status": "partial",
+   "spec": "Preset 'icon_row': 3-6 library icons in a row or grid popping 200-300 ms apart; some in the accent."
+  },
+  {
+   "rank": 19,
+   "id": "background_swap",
+   "name": "New background behind the speaker",
+   "videos": 5,
+   "events": 8,
+   "status": "partial",
+   "spec": "One step on top of clip.isolate_subject (background remove): pictures placed under the speaker, one per spoken word, 0.5-1.5 s each."
+  },
+  {
+   "rank": 20,
+   "id": "reframe_layout",
+   "name": "Make room for text",
+   "videos": 5,
+   "events": 5,
+   "status": "partial",
+   "spec": "Layout presets: 'speaker_bottom' (speaker in the lower 55 %, a plain panel on top), 'speaker_side' (speaker in a card on one side) - an animated move of 300-500 ms or a hard cut."
+  },
+  {
+   "rank": 21,
+   "id": "letterbox_band",
+   "name": "Band framing",
+   "videos": 4,
+   "events": 12,
+   "status": "partial",
+   "spec": "Layout preset 'band': the picture in a 35-45 % high band, stage-colour bars with text slots."
+  },
+  {
+   "rank": 22,
+   "id": "split_screen",
+   "name": "Split screen",
+   "videos": 4,
+   "events": 8,
+   "status": "partial",
+   "spec": "Layout presets: 'split_top_bottom' and 'split_left_right' (two clips, a thin line between), 'speaker_top_card_bottom' (speaker on top, a white half with a clip card)."
+  },
+  {
+   "rank": 23,
+   "id": "word_wall",
+   "name": "Word wall / growing list",
+   "videos": 4,
+   "events": 4,
+   "status": "missing",
+   "spec": "Preset 'slot_list': numbered empty slots (up to 20, two columns) shown first; each item types into its slot on its spoken word (word times from the transcript); a 'pill stack' variant."
+  },
+  {
+   "rank": 24,
+   "id": "echo_stack_text",
+   "name": "Echo stack of one phrase",
+   "videos": 4,
+   "events": 4,
+   "status": "missing",
+   "spec": "Preset 'echo_stack': 5-9 copies of a short phrase, centre sharp, outer ones blurred and fainter, spreading out in 300 ms."
+  },
+  {
+   "rank": 25,
+   "id": "cutout_sticker",
+   "name": "Cut-out sticker",
+   "videos": 4,
+   "events": 4,
+   "status": "missing",
+   "spec": "Effect option: a white outline (8-14 px) and a soft shadow around the person mask, optional black and white; with a small name pill. Uses the existing person mask."
+  },
+  {
+   "rank": 26,
+   "id": "orbit_icons",
+   "name": "Icons orbiting the face",
+   "videos": 3,
+   "events": 3,
+   "status": "missing",
+   "spec": "Preset 'orbit': a face circle with 2-3 rings drawn from the centre and 3-6 icons popping onto the rings 300 ms apart, turning slowly."
+  },
+  {
+   "rank": 27,
+   "id": "blurred_backdrop_card",
+   "name": "Card over a blurred copy",
+   "videos": 3,
+   "events": 3,
+   "status": "partial",
+   "spec": "Preset 'card_on_blur': duplicate the clip under itself, blur 30 px and darken 20 %, scale the top copy into a rounded card 55-90 % wide."
+  },
+  {
+   "rank": 28,
+   "id": "strike_through",
+   "name": "Crossed-out word or number",
+   "videos": 1,
+   "events": 1,
+   "status": "partial",
+   "spec": "Move 'cross_out': a red line / X drawn over a caption word or number in 200 ms."
+  }
+ ]
+}

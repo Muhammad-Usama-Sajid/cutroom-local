@@ -1,0 +1,186 @@
+{
+  "renderer_cache_version": 5,
+  "engine_sha256": "b9d03ff31668c3377fad3181b440985951df445929edd8466e3fe009d8a6053d",
+  "implementation_sha256": {
+    "media_engine.py": "b9d03ff31668c3377fad3181b440985951df445929edd8466e3fe009d8a6053d",
+    "effects.py": "1b284c9890a7b46a50310bcd814266d1459fae8b54a5eec926cea5a7843497e8",
+    "native_color.py": "e733408a3f61a1509c24bf3bea6ca96b23025abc55c1feefa0250b147ebf51fd",
+    "project.py": "4ac5d20bb67d64a3761ebd8f1a02b4f779c942cfb1191ecc47931dea955ac869",
+    "frame_rate.py": "56a8052a748297e0af8afafcb96dc815fd2082399058ec2641f1e4ad63d7f63e",
+    "graphics_renderer.py": "d34e92a0f309bc16b9659727459d69ab946465451681690158ddbff237d1655f"
+  },
+  "default_filter_workers": 4,
+  "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "cpu_count": 8,
+  "source_sha256": "eaf00939e95e9cfedf033c55d3a7460bfd6caf5bf810c8f79032e0b3623e8c44",
+  "source_in_ms": 30000,
+  "duration_ms": 2000,
+  "rate": "30",
+  "height": 360,
+  "source": {
+    "width": 576,
+    "height": 432,
+    "duration_ms": 315916,
+    "fps": 29.970000455817498
+  },
+  "graph": "color=c=black:s=480x360:r=30:d=2.000,settb=1/3000[base];\nanullsrc=r=48000:cl=stereo,atrim=duration=2.000[silence];\n[0:v:0]trim=start=0:duration=2.000,scale=w=480:h=360:force_original_aspect_ratio=decrease:force_divisible_by=2:out_color_matrix=bt709:out_range=tv,format=gbrap,pad=480:360:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1,fps=30[inputpicture0];\n[inputpicture0]gblur=sigma=4.16666666667:planes=15[effect0_0];\n[effect0_0]geq=r='clip((0.70847204778)*(r(X,Y))+(0.120281823238)*(g(X,Y))+(0.0121425442363)*(b(X,Y)),0,255)':g='clip((0.0357549155766)*(r(X,Y))+(0.792998955441)*(g(X,Y))+(0.0121425442363)*(b(X,Y)),0,255)':b='clip((0.0357549155766)*(r(X,Y))+(0.120281823238)*(g(X,Y))+(0.684859676439)*(b(X,Y)),0,255)':a='alpha(X,Y)'[effect0_1];\n[effect0_1]geq=r='st(0,(0.951075747385)*(X)+(0.0498437678504)*(Y)+(2.76994241445));st(1,(-0.0498437678504)*(X)+(0.951075747385)*(Y)+(20.7688697547));r(ld(0),ld(1))':g='st(0,(0.951075747385)*(X)+(0.0498437678504)*(Y)+(2.76994241445));st(1,(-0.0498437678504)*(X)+(0.951075747385)*(Y)+(20.7688697547));g(ld(0),ld(1))':b='st(0,(0.951075747385)*(X)+(0.0498437678504)*(Y)+(2.76994241445));st(1,(-0.0498437678504)*(X)+(0.951075747385)*(Y)+(20.7688697547));b(ld(0),ld(1))':a='st(0,(0.951075747385)*(X)+(0.0498437678504)*(Y)+(2.76994241445));st(1,(-0.0498437678504)*(X)+(0.951075747385)*(Y)+(20.7688697547));if(between(ld(0),0,W-1)*between(ld(1),0,H-1),alpha(ld(0),ld(1))*(1),0)'[effect0_2];\n[effect0_2]settb=1/3000,setpts=PTS+0[picture0];\n[0:a:0]atrim=start=0:duration=2.000,aresample=48000:async=1:first_pts=0,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo,adelay=0|0[sound0];\n[base][picture0]overlay=x=0:y=0:format=auto:eof_action=pass:repeatlast=0:shortest=0:enable='gte(t*3000,0-0.5)*lt(t*3000,6000-0.5)'[layer0];\n[layer0]setparams=range=limited:color_primaries=bt709:color_trc=bt709:colorspace=bt709[video];\n[silence][sound0]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,alimiter=limit=0.95:level=0:latency=1,atrim=duration=2.000[audio]",
+  "graph_sha256": "cf51c79a2e58301b8e6011afd933fd2c619a138a3f4b470cb8e8262bd4a367de",
+  "effects": [
+    {
+      "id": "02af93b440a24fd08a396044207700c4",
+      "kind": "blur",
+      "enabled": true,
+      "params": {
+        "radius": 5
+      },
+      "keyframes": {}
+    },
+    {
+      "id": "1b40b98ec5904aa9ad2f2b0ece7b5402",
+      "kind": "color",
+      "enabled": true,
+      "params": {
+        "exposure": -0.25,
+        "temperature": 0.0,
+        "contrast": 1.0,
+        "saturation": 0.8
+      },
+      "keyframes": {}
+    },
+    {
+      "id": "8a7c544ad9c04523af4922b5efcd2ed3",
+      "kind": "transform",
+      "enabled": true,
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "scale": 1.05,
+        "rotation": 3,
+        "opacity": 1.0,
+        "anchor_x": 0.5,
+        "anchor_y": 0.5
+      },
+      "keyframes": {}
+    }
+  ],
+  "diagnostic": {
+    "filter_workers": 4,
+    "instrumented_graph_sha256": "75d69611c15f3ea731a384776b4345746560d475f0fb9988018a323f2e196d2b",
+    "graph_and_raw_output_ms": 11136.77,
+    "stages": {
+      "fit_conversion": {
+        "frames": 60,
+        "total_ms": 106.61,
+        "mean_ms": 1.777
+      },
+      "blur": {
+        "frames": 59,
+        "total_ms": 154.63,
+        "mean_ms": 2.621
+      },
+      "color": {
+        "frames": 59,
+        "total_ms": 5384.19,
+        "mean_ms": 91.258
+      },
+      "transform": {
+        "frames": 59,
+        "total_ms": 4851.59,
+        "mean_ms": 82.23
+      },
+      "placement": {
+        "frames": 59,
+        "total_ms": 0.52,
+        "mean_ms": 0.009
+      }
+    },
+    "decode_seek_preroll_only_ms": 177.91,
+    "decode_evidence": [
+      "[graph -1 input from stream 0:0 @ address] w:576 h:432 pixfmt:yuv420p tb:1/90000 fr:30000/1001 sar:1/1 csp:unknown range:unknown alpha:unspecified",
+      "[out#0/null @ address]   Output stream #0:0 (video): 60 frames encoded; 60 packets muxed (25440 bytes); ",
+      "bench: utime=0.062s stime=0.078s rtime=0.089s",
+      "bench: maxrss=26892KiB",
+      "[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ address]   Input stream #0:0 (video): 147 packets read (551737 bytes); 137 frames decoded; 0 decode errors; "
+    ],
+    "exact_preencoded_frames_encode_ms": 193.14,
+    "entire_decode_fit_clocks_composite_encode_without_effects_ms": 448.07,
+    "timestamp_trace": {
+      "decoded_video_frames": 136,
+      "negative_preroll_frames": 73,
+      "first_last_decoded_s": [
+        -2.405744,
+        2.098767
+      ],
+      "composition_frames": 60,
+      "unique_composition_pts": 60,
+      "first_last_composition_s": [
+        0.0,
+        1.966667
+      ]
+    },
+    "graph_evidence": [
+      "[Parsed_scale_6 @ address] w:480 h:360 flags:'' interl:0",
+      "[Parsed_fps_11 @ address] 0 frames in, 0 frames out; 0 frames dropped, 0 frames duplicated.",
+      "  Stream #0:0 (h264) -> bench:default",
+      "[Parsed_scale_6 @ address] w:480 h:360 flags:'' interl:0",
+      "[graph 0 input from stream 0:0 @ address] w:576 h:432 pixfmt:yuv420p tb:1/90000 fr:30000/1001 sar:1/1 csp:unknown range:unknown alpha:unspecified",
+      "[graph_0_in_0:1 @ address] tb:1/44100 samplefmt:fltp samplerate:44100 chlayout:stereo",
+      "[Parsed_alimiter_32 @ address] auto-inserting filter 'auto_aresample_0' between the filter 'Parsed_amix_31' and the filter 'Parsed_alimiter_32'",
+      "[auto_scale_1 @ address] w:iw h:ih flags:'' interl:0",
+      "[format @ address] auto-inserting filter 'auto_scale_1' between the filter 'Parsed_setparams_30' and the filter 'format'",
+      "[format_out_#0:1 @ address] auto-inserting filter 'auto_aresample_2' between the filter 'Parsed_atrim_33' and the filter 'format_out_#0:1'",
+      "[Parsed_settb_1 @ address] tb:1/30 -> tb:1/3000",
+      "[Parsed_scale_6 @ address] w:576 h:432 fmt:yuv420p csp:unknown range:unknown sar:1/1 -> w:480 h:360 fmt:gbrap csp:gbr range:pc sar:1/1 flags:0x00000004",
+      "[Parsed_pad_8 @ address] w:480 h:360 -> w:480 h:360 x:0 y:0 color:0x000000FF",
+      "[Parsed_setsar_9 @ address] w:480 h:360 sar:1/1 dar:4/3 -> sar:1/1 dar:4/3",
+      "[Parsed_settb_22 @ address] tb:1/30 -> tb:1/3000",
+      "[Parsed_overlay_29 @ address] main w:480 h:360 fmt:gbrap overlay w:480 h:360 fmt:gbrap",
+      "[auto_scale_1 @ address] w:480 h:360 fmt:gbrap csp:gbr range:pc sar:1/1 -> w:480 h:360 fmt:yuv420p csp:bt709 range:tv sar:1/1 flags:0x00000004",
+      "[auto_scale_1 @ address] w:480 h:360 fmt:gbrap csp:gbr range:pc sar:1/1 -> w:480 h:360 fmt:yuv420p csp:bt709 range:tv sar:1/1 flags:0x00000004",
+      "[auto_scale_1 @ address] w:480 h:360 fmt:gbrap csp:gbr range:pc sar:1/1 -> w:480 h:360 fmt:yuv420p csp:bt709 range:tv sar:1/1 flags:0x00000004",
+      "[auto_scale_1 @ address] w:480 h:360 fmt:gbrap csp:bt709 range:tv sar:1/1 -> w:480 h:360 fmt:yuv420p csp:bt709 range:tv sar:1/1 flags:0x00000004",
+      "[Parsed_fps_11 @ address] 60 frames in, 59 frames out; 1 frames dropped, 0 frames duplicated.",
+      "[out#0/nut @ address]   Output stream #0:0 (video): 60 frames encoded; 60 packets muxed (15552000 bytes); ",
+      "[out#0/nut @ address]   Output stream #0:1 (audio): 95 frames encoded (96000 samples); 95 packets muxed (768000 bytes); ",
+      "bench: utime=35.531s stime=0.500s rtime=10.879s",
+      "bench: maxrss=62588KiB",
+      "[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ address]   Input stream #0:0 (video): 146 packets read (551256 bytes); 136 frames decoded; 0 decode errors; ",
+      "[in#0/mov,mp4,m4a,3gp,3g2,mj2 @ address]   Input stream #0:1 (audio): 204 packets read (94730 bytes); 195 frames decoded; 0 decode errors (199680 samples); "
+    ],
+    "output": {
+      "streams": [
+        {
+          "codec_type": "video",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/61440",
+          "nb_read_frames": "60"
+        },
+        {
+          "codec_type": "audio",
+          "avg_frame_rate": "0/0",
+          "time_base": "1/48000",
+          "nb_read_frames": "95"
+        }
+      ],
+      "decoded_framemd5_sha256": {
+        "video": "f2e9b56372af9da70b6f2248780720c7cb983241d9ae25755897931e38a21f26",
+        "audio": "f45429fff2753ca1b83ef323c126c8895191264bc7beb8ffeb33cfc33ccfb612"
+      }
+    },
+    "encoder_evidence": [
+      "[graph -1 input from stream 0:0 @ address] w:480 h:360 pixfmt:yuv420p tb:1/61440 fr:30/1 sar:1/1 csp:unknown range:unknown alpha:unspecified",
+      "[graph_-1_in_0:1 @ address] tb:1/48000 samplefmt:flt samplerate:48000 chlayout:stereo",
+      "[format_out_#0:1 @ address] auto-inserting filter 'auto_aresample_0' between the filter 'Parsed_anull_0' and the filter 'format_out_#0:1'",
+      "[out#0/mp4 @ address]   Output stream #0:0 (video): 60 frames encoded; 60 packets muxed (62424 bytes); ",
+      "[out#0/mp4 @ address]   Output stream #0:1 (audio): 94 frames encoded (96000 samples); 95 packets muxed (48470 bytes); ",
+      "bench: utime=0.219s stime=0.094s rtime=0.123s",
+      "bench: maxrss=53944KiB",
+      "[in#0/nut @ address]   Input stream #0:0 (video): 60 packets read (15552000 bytes); 60 frames decoded; 0 decode errors; ",
+      "[in#0/nut @ address]   Input stream #0:1 (audio): 95 packets read (768000 bytes); 95 frames decoded; 0 decode errors (96000 samples); "
+    ],
+    "timing_scope": "bench=start/stop elapsed per unary filter chain; fit timer ends BEFORE buffering fps. Standalone decode, saved-frame encode and whole-graph effect-bypass are separate runs, not additive exclusive CPU accounting. Bypass gives an upper bound on non-effect compositing/conversion/clock costs, not an isolated compositor time."
+  },
+  "source_unchanged": true,
+  "implementation_unchanged": true
+}

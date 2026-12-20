@@ -1,0 +1,248 @@
+{
+ "120": {
+  "move caption": {
+   "fast": {
+    "command_ms": 0.954,
+    "undo_ms": 0.127
+   },
+   "classic": {
+    "command_ms": 26.032,
+    "undo_ms": 0.152
+   }
+  },
+  "trim talk piece": {
+   "fast": {
+    "command_ms": 0.938,
+    "undo_ms": 0.128
+   },
+   "classic": {
+    "command_ms": 28.466,
+    "undo_ms": 0.146
+   }
+  },
+  "split talk piece": {
+   "fast": {
+    "command_ms": 1.095,
+    "undo_ms": 0.159
+   },
+   "classic": {
+    "command_ms": 26.216,
+    "undo_ms": 0.196
+   }
+  },
+  "add talk piece": {
+   "fast": {
+    "command_ms": 1.995,
+    "undo_ms": 0.145
+   },
+   "classic": {
+    "command_ms": 24.072,
+    "undo_ms": 0.165
+   }
+  },
+  "edit caption text": {
+   "fast": {
+    "command_ms": 1.19,
+    "undo_ms": 0.093
+   },
+   "classic": {
+    "command_ms": 27.955,
+    "undo_ms": 0.132
+   }
+  },
+  "volume key": {
+   "fast": {
+    "command_ms": 1.782,
+    "undo_ms": 0.127
+   },
+   "classic": {
+    "command_ms": 25.148,
+    "undo_ms": 0.141
+   }
+  },
+  "remove caption": {
+   "fast": {
+    "command_ms": 0.744,
+    "undo_ms": 0.133
+   },
+   "classic": {
+    "command_ms": 26.8,
+    "undo_ms": 0.162
+   }
+  },
+  "add marker": {
+   "fast": {
+    "command_ms": 0.434,
+    "undo_ms": 0.04
+   },
+   "classic": {
+    "command_ms": 27.578,
+    "undo_ms": 0.062
+   }
+  }
+ },
+ "1200": {
+  "move caption": {
+   "fast": {
+    "command_ms": 4.621,
+    "undo_ms": 0.757
+   },
+   "classic": {
+    "command_ms": 121.689,
+    "undo_ms": 0.94
+   }
+  },
+  "trim talk piece": {
+   "fast": {
+    "command_ms": 4.595,
+    "undo_ms": 0.735
+   },
+   "classic": {
+    "command_ms": 124.051,
+    "undo_ms": 0.937
+   }
+  },
+  "split talk piece": {
+   "fast": {
+    "command_ms": 5.247,
+    "undo_ms": 1.038
+   },
+   "classic": {
+    "command_ms": 112.971,
+    "undo_ms": 1.069
+   }
+  },
+  "add talk piece": {
+   "fast": {
+    "command_ms": 5.402,
+    "undo_ms": 0.818
+   },
+   "classic": {
+    "command_ms": 122.177,
+    "undo_ms": 0.95
+   }
+  },
+  "edit caption text": {
+   "fast": {
+    "command_ms": 4.004,
+    "undo_ms": 0.419
+   },
+   "classic": {
+    "command_ms": 123.551,
+    "undo_ms": 0.564
+   }
+  },
+  "volume key": {
+   "fast": {
+    "command_ms": 5.729,
+    "undo_ms": 0.736
+   },
+   "classic": {
+    "command_ms": 114.516,
+    "undo_ms": 0.959
+   }
+  },
+  "remove caption": {
+   "fast": {
+    "command_ms": 3.746,
+    "undo_ms": 0.98
+   },
+   "classic": {
+    "command_ms": 119.273,
+    "undo_ms": 1.177
+   }
+  },
+  "add marker": {
+   "fast": {
+    "command_ms": 1.257,
+    "undo_ms": 0.045
+   },
+   "classic": {
+    "command_ms": 114.316,
+    "undo_ms": 0.072
+   }
+  }
+ },
+ "5000": {
+  "move caption": {
+   "fast": {
+    "command_ms": 20.474,
+    "undo_ms": 3.174
+   },
+   "classic": {
+    "command_ms": 482.057,
+    "undo_ms": 6.255
+   }
+  },
+  "trim talk piece": {
+   "fast": {
+    "command_ms": 24.693,
+    "undo_ms": 3.468
+   },
+   "classic": {
+    "command_ms": 445.357,
+    "undo_ms": 4.07
+   }
+  },
+  "split talk piece": {
+   "fast": {
+    "command_ms": 23.096,
+    "undo_ms": 4.523
+   },
+   "classic": {
+    "command_ms": 543.181,
+    "undo_ms": 5.565
+   }
+  },
+  "add talk piece": {
+   "fast": {
+    "command_ms": 24.404,
+    "undo_ms": 3.957
+   },
+   "classic": {
+    "command_ms": 473.937,
+    "undo_ms": 5.357
+   }
+  },
+  "edit caption text": {
+   "fast": {
+    "command_ms": 15.821,
+    "undo_ms": 1.936
+   },
+   "classic": {
+    "command_ms": 466.696,
+    "undo_ms": 2.415
+   }
+  },
+  "volume key": {
+   "fast": {
+    "command_ms": 22.945,
+    "undo_ms": 3.898
+   },
+   "classic": {
+    "command_ms": 442.829,
+    "undo_ms": 4.828
+   }
+  },
+  "remove caption": {
+   "fast": {
+    "command_ms": 18.585,
+    "undo_ms": 4.495
+   },
+   "classic": {
+    "command_ms": 516.671,
+    "undo_ms": 5.371
+   }
+  },
+  "add marker": {
+   "fast": {
+    "command_ms": 4.794,
+    "undo_ms": 0.055
+   },
+   "classic": {
+    "command_ms": 464.581,
+    "undo_ms": 0.074
+   }
+  }
+ }
+}

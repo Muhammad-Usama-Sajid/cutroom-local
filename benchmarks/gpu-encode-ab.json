@@ -1,0 +1,46 @@
+{
+  "hardware_encoder": "h264_qsv",
+  "runs": [
+    {
+      "encoder": "libx264",
+      "ms": 19785.04,
+      "bytes": 7463389
+    },
+    {
+      "encoder": "h264_qsv",
+      "ms": 14291.12,
+      "bytes": 7786860
+    },
+    {
+      "encoder": "h264_qsv",
+      "ms": 9029.16,
+      "bytes": 7786860
+    },
+    {
+      "encoder": "libx264",
+      "ms": 15024.97,
+      "bytes": 7463389
+    },
+    {
+      "encoder": "libx264",
+      "ms": 16149.98,
+      "bytes": 7463389
+    },
+    {
+      "encoder": "h264_qsv",
+      "ms": 14199.64,
+      "bytes": 7786860
+    }
+  ],
+  "median_libx264": 16149.98,
+  "range_libx264": [
+    15024.97,
+    19785.04
+  ],
+  "median_h264_qsv": 14199.64,
+  "range_h264_qsv": [
+    9029.16,
+    14291.12
+  ],
+  "source_unchanged": true
+}

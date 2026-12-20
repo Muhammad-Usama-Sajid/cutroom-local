@@ -1,0 +1,31 @@
+daily_short on 'short-kindness'
+
+Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.
+
+1. clip.reorder
+   {"clip_id": "df37a09f35bd480f8145a203bce7ab81", "direction": -1}
+   The strongest line opens the second clip: it becomes the hook.
+2. clip.remove
+   {"clip_id": "bbd6b7d2c31d47d09f381f4cba8d0878", "ripple": false}
+   A placeholder title card would sit over the hook.
+3. clip.framing
+   {"clip_id": "df37a09f35bd480f8145a203bce7ab81", "mode": "reset"}
+   Clear the old slow zoom first.
+4. clip.transform
+   {"clip_id": "df37a09f35bd480f8145a203bce7ab81", "values": {"scale": 2.3, "x": -340, "y": -60}}
+   Punch-in on the hook, the face centred above the captions.
+5. clip.transform
+   {"clip_id": "f8cdbda751c4406895ac78810d317113", "values": {"scale": 2.0, "x": -295}}
+   Normal framing for the rest, the face centred.
+6. timeline.extract_many
+   {"ranges": [[0, 250], [2933, 3283], [4041, 4216], [4866, 5026], [5735, 5904], [6576, 7176], [9908, 10250], [12643, 12993], [13684, 13828], [14544, 14733], [15454, 15619], [16349, 16949], [19729, 20000]]}
+   Every pause over 0.4 s cut to 0.3 s; nothing after the last word.
+7. captions.insert_template
+   {"payload": {"graphic": {"kind": "text", "text": "Caption", "x": 90, "y": 1290, "width": 810, "height": 200, "font_size": 72, "bold": true, "alignment": "center", "stroke_width": 6, "stroke_color": "#000000", "highlight_color": "#ffd400", "highlight_animation": "pop"}, "effects": []}, "cues": [[150, 1050, "one kind", [[150, 439, "one"], [650, 922, "kind"]]], [1050, 2612, "word changes everything", ...}
+   Word-pop captions, 2-4 words, below the face.
+8. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+9. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

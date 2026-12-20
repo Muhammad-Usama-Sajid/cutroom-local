@@ -1,0 +1,30 @@
+{
+  "format": "cutroom-reference",
+  "version": 1,
+  "id": "b1v03",
+  "names": ["b1v03", "b1 v03", "b1-v03"],
+  "title": "The owner's b1v03 sample (training batch 1, video 3): a talking-head Short about editors and clients",
+  "measured": [
+    "29.8 s long; the picture changes about every 2.0 s; a jump cut about every 2.7 s; up to 3 graphics at once.",
+    "The edited video fills the whole frame; dark glass cards, an app-blue accent, one key word in a big cream serif.",
+    "The hook: a round income counter behind the speaker's head rolls up from a few hundred to a few thousand.",
+    "No headline title: the video opens on the speaker's own question and the captions (title \"\")."
+  ],
+  "approved": {
+    "about": "The owner's own IMG_7188 edited like b1v03 (16 Nov 2026); he judged every piece good. For IMG_7188 use the same piece on the same line; for another video give each line of the same kind the same kind of piece.",
+    "pieces": [
+      ["How can a video editor make money", "moment.value_ring", "an income counter behind the head, rolling up"],
+      ["without wasting his life away watching tutorials", "moment.media_card", "a tutorial card: the wasted effort"],
+      ["without wasting his life away watching", "moment.paper_fall", "money notes falling, right after the card"],
+      ["How does an editor start working with clients", "moment.link_rows", "client rows linking to the editor"],
+      ["I have coached 1000 Fiverr editors in last year", "moment.count_grid", "the 1000 as a dot grid"],
+      ["The real secret is just a high quality personal brand", "moment.phone_stage", "a profile page in a phone"],
+      ["This is where businesses and clients trust", "moment.notice_stack", "client messages arriving"],
+      ["But if you simply dedicate", "moment.inverted_word", "the word BUT inverted, for half a second"],
+      ["next 30 days to posting consistently", "moment.day_grid", "a 30-day grid filling"],
+      ["you will see the result as long as you just don't give up", "moment.card_row", "a row of posted videos"]
+    ],
+    "key_words": ["money", "editor", "clients", "simplest", "businesses", "30", "consistently", "result", "don't"],
+    "pace": "Pauses and fillers cut tight (54 s became about 43 s); one punch-in before the last line; word captions all through."
+  }
+}

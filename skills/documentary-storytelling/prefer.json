@@ -1,0 +1,4 @@
+{
+ "prefer": ["marker.add", "graphic.add", "track.state", "transition.add"],
+ "avoid": ["clip.speed_ramp", "clip.blend_mode"]
+}

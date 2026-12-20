@@ -1,0 +1,170 @@
+{
+ "id": "captions-urdu-team",
+ "run": "2026-11-07 13:10:15",
+ "kind": "team",
+ "skill": "urdu-caption-style",
+ "skill_name": "Urdu caption style",
+ "task": "captions-urdu",
+ "goal": "captions",
+ "about": "The basic fixture as an Urdu talk to caption: two clips with a Quran verse in each; the transcript's segments mix Urdu and Arabic.",
+ "question": "Which edit is better (the same skills)?",
+ "order": {
+  "A": "single planner",
+  "B": "team"
+ },
+ "sides": {
+  "A": {
+   "variant": "single planner",
+   "skill_on": true,
+   "team": false,
+   "summary": "Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+   "steps": [
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "A Nastaliq font",
+     "passed": true,
+     "detail": "6 caption(s)"
+    },
+    {
+     "name": "Centred or right-aligned, never left",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "At most 2 lines of 42 characters",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "Each verse in its own caption",
+     "passed": true,
+     "detail": "0 caption(s) mix Arabic and Urdu"
+    },
+    {
+     "name": "Each caption shown 0.85 s or more",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 3,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 2.6,
+    "requests": 1,
+    "prompt_characters": 10745,
+    "skill_loaded": true,
+    "skills_listed": [
+     "urdu-caption-style"
+    ],
+    "checks_passed": 5,
+    "checks_total": 5,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "team",
+   "skill_on": true,
+   "team": true,
+   "summary": "The members the approved plan needs. Captions: Urdu captions in Nastaliq, right to left, a phrase each; every verse a caption of its own.",
+   "steps": [
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Phrase-long Urdu captions; the Arabic verses stand alone.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "A Nastaliq font",
+     "passed": true,
+     "detail": "6 caption(s)"
+    },
+    {
+     "name": "Centred or right-aligned, never left",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "At most 2 lines of 42 characters",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "Each verse in its own caption",
+     "passed": true,
+     "detail": "0 caption(s) mix Arabic and Urdu"
+    },
+    {
+     "name": "Each caption shown 0.85 s or more",
+     "passed": true,
+     "detail": ""
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 3,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 2.5,
+    "requests": 2,
+    "prompt_characters": 11615,
+    "skill_loaded": true,
+    "skills_listed": [
+     "urdu-caption-style"
+    ],
+    "checks_passed": 5,
+    "checks_total": 5,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": []
+  }
+ },
+ "proxy": "same",
+ "favoured": "team",
+ "favoured_side": "B"
+}

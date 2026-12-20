@@ -1,0 +1,109 @@
+{
+  "clips": 200,
+  "minutes": 60,
+  "started": "2026-11-04 20:55:02",
+  "save_file_ms": 34.96,
+  "load_file_ms": 75.06,
+  "file_bytes": 214992,
+  "window_open_ms": 63.25,
+  "seek_handler_ms": {
+    "n": 25,
+    "median": 24.7,
+    "min": 14.55,
+    "max": 118.84,
+    "p50": 24.7,
+    "p95": 114.99
+  },
+  "edit_ms": {
+    "n": 3,
+    "median": 64.76,
+    "min": 60.64,
+    "max": 67.59,
+    "p50": 64.76,
+    "p95": 67.59
+  },
+  "undo_ms": 46.6,
+  "timeline_paint_ms": {
+    "n": 5,
+    "median": 25.0,
+    "min": 9.1,
+    "max": 65.61,
+    "p50": 25.0,
+    "p95": 65.61
+  },
+  "refresh_ms": {
+    "n": 3,
+    "median": 42.72,
+    "min": 38.43,
+    "max": 49.75,
+    "p50": 42.72,
+    "p95": 49.75
+  },
+  "window_save_ms": 115.07,
+  "autosave_ms": 7.94,
+  "ui_stalls_over_100ms": [
+    {
+      "phase": "init",
+      "gap_ms": 1132.4,
+      "top": [
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 569, in __new__\n    enum_class = super().__new__(metacls, cls, bases, classdict, **kwds)",
+        "File \"C:\\Users\\User\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\enum.py\", line 252, in __set_name__\n    def __set_name__(self, enum_class, member_name):"
+      ]
+    },
+    {
+      "phase": "open",
+      "gap_ms": 407.8,
+      "top": [
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\long_project_profile.py\", line 145, in <module>\n    main()",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\long_project_profile.py\", line 56, in main\n    app.processEvents()"
+      ]
+    },
+    {
+      "phase": "seek",
+      "gap_ms": 135.8,
+      "top": [
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 117, in pump\n    app.processEvents()",
+        "File \"C:\\Users\\User\\VideoEditor\\canvas_view.py\", line 97, in paintEvent\n    painter.fillRect(self.viewport().rect(), QColor(\"#101318\"))"
+      ]
+    },
+    {
+      "phase": "seek",
+      "gap_ms": 115.4,
+      "top": [
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 121, in clone_data\n    return [clone_data(item) for item in value]",
+        "File \"C:\\Users\\User\\VideoEditor\\project.py\", line 129, in clone_data\n    if names is not None and hasattr(value, \"__dict__\") and set(value.__dict__) <= set(names):"
+      ]
+    },
+    {
+      "phase": "seek",
+      "gap_ms": 115.6,
+      "top": [
+        ""
+      ]
+    },
+    {
+      "phase": "seek",
+      "gap_ms": 119.8,
+      "top": [
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\long_project_profile.py\", line 91, in main\n    pump(app, .05)",
+        "File \"C:\\Users\\User\\VideoEditor\\benchmarks\\runtime_profile.py\", line 121, in pump\n    app.processEvents()"
+      ]
+    },
+    {
+      "phase": "seek",
+      "gap_ms": 111.6,
+      "top": [
+        ""
+      ]
+    },
+    {
+      "phase": "save",
+      "gap_ms": 460.3,
+      "top": [
+        "File \"C:\\Users\\User\\VideoEditor\\timeline_widget.py\", line 367, in paintEvent\n    self._paint_ruler(painter, bounds)",
+        "File \"C:\\Users\\User\\VideoEditor\\timeline_widget.py\", line 452, in _paint_ruler\n    painter.setPen(QColor(\"#c0c8d5\"))"
+      ]
+    }
+  ],
+  "source_unchanged": true
+}

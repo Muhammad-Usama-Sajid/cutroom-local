@@ -1,0 +1,50 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "motion_graphics",
+  "title": "Motion-Graphics Edit",
+  "best_for": "Heavy motion graphics ON the real footage: glowing icons, kinetic key words, a title, punch-ins and a card scene, one graphic at a time, tied to what is said or seen.",
+  "kinds": ["motion_explainer", "family_moment", "bayan_short", "other"],
+  "beats": [
+    {"id": "hook", "seconds": [0, 3], "say": "The strongest true moment first, with its title by 1 s."},
+    {"id": "setup", "seconds": [3, 10], "say": "Just enough context for the hook."},
+    {"id": "build", "seconds": [10, 60], "say": "Each key moment gets one graphic: an icon, key words or a card."},
+    {"id": "payoff", "seconds": [3, 10], "say": "The moment the hook promised, held."},
+    {"id": "close", "seconds": [2, 4], "say": "The last line or a warm closing line."}
+  ],
+  "families": ["structure", "framing", "captions", "overlays", "icons", "cards", "transitions", "look", "sound"],
+  "moves": ["keep", "trim_weak", "hook_first", "punch_in", "slow_push", "title", "emphasis_word", "icon_accent",
+            "lower_third", "card_scene", "light_sweep", "closing_line", "sparkles", "nasheed_bed", "sfx_accent",
+            "accent", "word_pop", "preset"],
+  "budgets": {
+    "visual_changes_per_min": 30,
+    "overlays_at_once": 1,
+    "graphics_per_min": 30,
+    "punch_ins_per_min": 6,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 200,
+    "max_quiet_ms": 2200
+  },
+  "timing": {"title_ms": 3000, "emphasis_ms": 1800, "icon_ms": 1800, "lower_third_ms": 2400, "closing_ms": 2800,
+             "punch_ms": 1600, "cold_open_ms": 2000, "pause_max_ms": 600, "pause_keep_ms": 300, "weak_min_ms": 1000,
+             "card_ms": 3000, "sparkles_ms": 3000, "accent_ms": 1500},
+  "placement": {"anchor": ["key_moment", "key_word", "shot_change"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "best_moment", "emphasis": "top_moments", "icon": "keyword", "words": "key_words"},
+  "look": {"zoom_to": 1.06, "punch_to": 1.12, "sparkles": "payoff", "motion_look": "clean_cards"},
+  "text_behind": {"where": "key_moments", "per_minute": 3, "min_gap_ms": 8000, "never_on_protected": true},
+  "crafts": {"fillers": true, "audio_clean": "talk",
+             "colour": {"balance": true, "look": {"contrast": 1.05, "saturation": 1.05}},
+             "transitions": {"kinds": ["zoom_blur", "whip_left", "whip_right"], "per_min": 3, "min_gap_ms": 8000,
+                             "jump_cuts": "asked", "jump_kinds": ["cross_dissolve", "dip_to_white"], "jump_ms": 200,
+                             "jump_per_min": 5, "jump_gap_ms": 6000},
+             "sfx": {"per_min": 8, "min_gap_ms": 7000, "gain_db": -14,
+                     "moves": ["title", "card_scene", "lower_third", "word_pop", "icon_accent", "accent"]},
+             "music": {"nasheed": "asked", "music": "asked", "under_speech_db": -18, "mood": "lively"}},
+  "phrases": {
+    "title": {"en": "A day to remember", "ur": "یادگار لمحے"},
+    "label": {"en": "This moment", "ur": "یہ لمحہ"},
+    "closing": {"en": "Alhamdulillah", "ur": "الحمدللہ"},
+    "pops": {"ur": ["خوشی", "ساتھ", "محبت", "گھر"], "en": ["Joy", "Together", "Love", "Home"]}
+  }
+}

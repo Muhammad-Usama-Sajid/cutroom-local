@@ -1,0 +1,29 @@
+{
+  "runs": [
+    {
+      "priority": "below",
+      "ms": 8774.81
+    },
+    {
+      "priority": "normal",
+      "ms": 8717.33
+    },
+    {
+      "priority": "normal",
+      "ms": 8118.9
+    },
+    {
+      "priority": "below",
+      "ms": 10159.34
+    },
+    {
+      "priority": "below",
+      "ms": 9074.43
+    },
+    {
+      "priority": "normal",
+      "ms": 8624.13
+    }
+  ],
+  "outputs_equal": true
+}

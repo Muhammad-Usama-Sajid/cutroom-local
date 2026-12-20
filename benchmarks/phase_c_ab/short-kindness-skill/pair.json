@@ -1,0 +1,270 @@
+{
+ "id": "short-kindness-skill",
+ "run": "2026-11-07 13:10:15",
+ "kind": "skill",
+ "skill": "viral-shorts-hooks",
+ "skill_name": "Viral Shorts hooks",
+ "task": "short-kindness",
+ "goal": "daily_short",
+ "about": "The basic fixture as a 1080x1920 Short: two clips of an English talk to a camera, the strongest line at the start of the second, music, a placeholder title.",
+ "question": "Which edit is better?",
+ "order": {
+  "A": "skill on",
+  "B": "skill off"
+ },
+ "sides": {
+  "A": {
+   "variant": "skill on",
+   "skill_on": true,
+   "team": false,
+   "summary": "Hook first, a punch-in on it, every pause cut, word-pop captions, a loop-friendly end.",
+   "steps": [
+    {
+     "cmd": "clip.reorder",
+     "reason": "The strongest line opens the second clip: it becomes the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.remove",
+     "reason": "A placeholder title card would sit over the hook.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.framing",
+     "reason": "Clear the old slow zoom first.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Punch-in on the hook, the face centred above the captions.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.transform",
+     "reason": "Normal framing for the rest, the face centred.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "timeline.extract_many",
+     "reason": "Every pause over 0.4 s cut to 0.3 s; nothing after the last word.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Word-pop captions, 2-4 words, below the face.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The hook is heard first",
+     "passed": true,
+     "detail": "first word: 'one'"
+    },
+    {
+     "name": "No title card over the hook",
+     "passed": true,
+     "detail": "0 title(s) in the first 3 s"
+    },
+    {
+     "name": "Every pause cut (none over 0.45 s)",
+     "passed": true,
+     "detail": "longest silence 300 ms"
+    },
+    {
+     "name": "Word-pop captions",
+     "passed": true,
+     "detail": "10 caption(s)"
+    },
+    {
+     "name": "A punch-in on emphasis",
+     "passed": true,
+     "detail": "scales [2.0, 2.3]"
+    },
+    {
+     "name": "A loop-friendly end (no dead air)",
+     "passed": true,
+     "detail": "150 ms after the last word"
+    },
+    {
+     "name": "Under 60 seconds",
+     "passed": true,
+     "detail": "16.2 s"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 9,
+    "failed_steps": 0,
+    "own_fixes": 2,
+    "seconds": 3.2,
+    "requests": 1,
+    "prompt_characters": 20826,
+    "skill_loaded": true,
+    "skills_listed": [
+     "viral-shorts-hooks"
+    ],
+    "checks_passed": 7,
+    "checks_total": 7,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "skill off",
+   "skill_on": false,
+   "team": false,
+   "summary": "Fill the vertical frame and caption the speech.",
+   "steps": [
+    {
+     "cmd": "clip.framing",
+     "reason": "Fill the vertical frame.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.framing",
+     "reason": "Fill the vertical frame.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "captions.insert_template",
+     "reason": "Captions for the speech, above the platform's buttons.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+     "error": "The clip is no longer in this project.",
+     "own_fix": true
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+     "error": "The clip is no longer in this project.",
+     "own_fix": true
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+     "error": "The clip is no longer in this project.",
+     "own_fix": true
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "Rule 'Never cover a face': moved off the face to the nearest clear place.",
+     "error": "The clip is no longer in this project.",
+     "own_fix": true
+    },
+    {
+     "cmd": "audio.cut_fades",
+     "reason": "Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.",
+     "error": "",
+     "own_fix": true
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [
+    "The caption at 00:01.45 covers a face.",
+    "The caption at 00:04.00 covers a face.",
+    "The caption at 00:08.00 covers a face.",
+    "The caption at 00:11.59 covers a face.",
+    "The caption at 00:14.00 covers a face.",
+    "The caption at 00:18.00 covers a face."
+   ],
+   "checks": [
+    {
+     "name": "The hook is heard first",
+     "passed": false,
+     "detail": "first word: 'let'"
+    },
+    {
+     "name": "No title card over the hook",
+     "passed": false,
+     "detail": "1 title(s) in the first 3 s"
+    },
+    {
+     "name": "Every pause cut (none over 0.45 s)",
+     "passed": false,
+     "detail": "longest silence 900 ms"
+    },
+    {
+     "name": "Word-pop captions",
+     "passed": false,
+     "detail": "6 caption(s)"
+    },
+    {
+     "name": "A punch-in on emphasis",
+     "passed": false,
+     "detail": "scales [3.16]"
+    },
+    {
+     "name": "A loop-friendly end (no dead air)",
+     "passed": true,
+     "detail": "242 ms after the last word"
+    },
+    {
+     "name": "Under 60 seconds",
+     "passed": true,
+     "detail": "20.0 s"
+    }
+   ],
+   "scores": {
+    "findings_left": 6,
+    "steps": 5,
+    "failed_steps": 4,
+    "own_fixes": 6,
+    "seconds": 2.7,
+    "requests": 1,
+    "prompt_characters": 14462,
+    "skill_loaded": false,
+    "skills_listed": [],
+    "checks_passed": 2,
+    "checks_total": 7,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": [
+    "Vidu could not fix: The caption at 00:01.45 covers a face.; The caption at 00:04.00 covers a face.",
+    "4 step(s) did not pass the checks and will not be applied."
+   ]
+  }
+ },
+ "proxy": "A",
+ "favoured": "skill on",
+ "favoured_side": "A"
+}

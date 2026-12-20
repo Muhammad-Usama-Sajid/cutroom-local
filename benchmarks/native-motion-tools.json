@@ -1,0 +1,24 @@
+{
+  "platform": "windows",
+  "native_dialogs": [
+    "GraphicDialog",
+    "GraphicDialog",
+    "GroupDialog",
+    "CurveDialog"
+  ],
+  "groups": 1,
+  "path_nodes": 4,
+  "cubic_curve": [
+    0.42,
+    0.0,
+    0.58,
+    1.0
+  ],
+  "animated_mask": true,
+  "project_roundtrip_exact": true,
+  "valid_video_frames": 5,
+  "errors": [],
+  "muted": true,
+  "human_visual_audio_acceptance": "pending",
+  "range_status": "Timeline range: ready 00:00:00.000 \u2013 00:00:00.800"
+}

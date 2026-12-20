@@ -1,0 +1,115 @@
+{
+ "id": "organize_project",
+ "title": "Project, sequences, tracks and organizing",
+ "about": "The containers of an edit: sequences (one per version: the long video, each Short), tracks, markers, chapters and names.",
+ "cost": "fast",
+ "commands": {
+  "sequence.add": {
+   "when": "A second version is needed, such as a vertical Short beside the landscape video.",
+   "why": "Shorts and other derived videos become new sequences; the original stays untouched."
+  },
+  "sequence.delete": {
+   "when": "A draft sequence is no longer wanted (the project always keeps one)."
+  },
+  "sequence.duplicate": {
+   "when": "Changes should go into a new version of the edit (a Short made from the long talk)."
+  },
+  "sequence.import_timeline": {
+   "when": "An edit started in Premiere, Resolve, Final Cut, Avid or auto-editor should continue in Cutroom.",
+   "cost": "medium",
+   "needs": ["owner"]
+  },
+  "sequence.rename": {
+   "when": "A sequence name should say its use: 'Full talk', 'Short 1 - the hook', 'Reel 9x16'."
+  },
+  "sequence.set_range": {
+   "when": "Only part of the timeline should be played, exported, lifted or extracted (one chapter to review, the part for a Short).",
+   "pairs_with": ["timeline.lift", "timeline.extract"]
+  },
+  "sequence.settings": {
+   "when": "The output shape changes: 1920x1080 for long YouTube, 1080x1920 for Shorts, Reels, TikTok and Status.",
+   "pairs_with": ["clip.reframe"]
+  },
+  "sequence.switch": {
+   "when": "Work continues in another sequence of the project."
+  },
+  "project.restore_checkpoint": {
+   "when": "An AI edit should be taken back as a whole after later edits or a restart, when Undo no longer reaches it.",
+   "needs": ["owner"]
+  },
+  "composition.update": {
+   "when": "A nested composition was edited and should be saved back."
+  },
+  "track.add": {
+   "when": "More layers or sound tracks are needed: B-roll above the talk, titles, a track each for the bed and the sound effects.",
+   "where": "From the bottom: main footage, B-roll, graphics, titles, captions on top.",
+   "pairs_with": ["track.rename"]
+  },
+  "track.move": {
+   "when": "A layer sits in the wrong order: captions hidden under a graphic, B-roll under the talk.",
+   "where": "Captions and titles on top; B-roll above the main footage."
+  },
+  "track.remove": {
+   "when": "An empty track clutters the timeline (only an empty track can go)."
+  },
+  "track.rename": {
+   "when": "Tracks should say what they hold: Talk, B-roll, Titles, Captions, Nasheed or Music, SFX.",
+   "why": "captions.add looks for a Video track named Captions...; clear names make every check faster."
+  },
+  "track.state": {
+   "when": "A track should be locked (the finished talk, so later steps cannot shift it), muted, hidden, soloed, set in level or pan, or ducked under the voice.",
+   "where": "Duck the bed track under the dialogue track (duck_ratio about 4-8); lock the main track before the graphics pass.",
+   "pairs_with": ["audio.fit_nasheed", "audio.volume_key"],
+   "limits": "Islamic video: ducking is not enough - a nasheed must be silent under recitation (audio.fit_nasheed)."
+  },
+  "layer.nest": {
+   "when": "A finished arrangement (a title with its box, icon and line; a split screen) should act as one clip to move, time, fade or reuse.",
+   "not_when": "Its parts still need their own timing to the words (nest last).",
+   "pairs_with": ["layer.group"]
+  },
+  "marker.add": {
+   "when": "A moment should be remembered: a chapter, a note, a moment to check."
+  },
+  "marker.add_from_cues": {
+   "when": "Times from a list (chapter starts, quotes worth sharing, moments to check) should become markers in one step.",
+   "pairs_with": ["chapters.text", "marker.update"]
+  },
+  "marker.remove": {
+   "when": "A marker is done or wrong (a checked note, an old chapter).",
+   "not_when": "A chapter marker the description still needs (Publishing reads the markers)."
+  },
+  "marker.update": {
+   "when": "A marker should say more, change colour or cover a range: a chapter title, a note to check, a range for a Short.",
+   "where": "One colour per meaning: blue for chapters (chapters.make uses blue), red to check, green for Short ideas.",
+   "pairs_with": ["marker.add"]
+  },
+  "chapters.make": {
+   "when": "A long talk needs chapters for its YouTube description.",
+   "why": "Chapters help viewers find a part and keep them watching longer videos.",
+   "by_kind": {
+    "bayan_long": "3-6 chapters for a 20-40 minute talk; each recitation its own chapter.",
+    "other": "Podcasts, tutorials, reviews: a chapter per topic or step, named in 2-5 plain words."
+   },
+   "limits": "YouTube's rules: the first at 0:00, at least three, each 10 s or longer.",
+   "pairs_with": ["chapters.text"]
+  },
+  "chapters.text": {
+   "when": "The description's chapter lines, or short whole sentences to share, are needed."
+  },
+  "media.label": {
+   "when": "Media should be grouped by colour (interviews, B-roll, music, graphics); its clips take the colour too.",
+   "where": "One colour per kind, the same in every project."
+  },
+  "media.move_to_bin": {
+   "when": "The Media Bin has many files and needs folders (Interviews/Day 1, B-roll, Music, Graphics)."
+  },
+  "media.rename": {
+   "when": "A media name like IMG_7188 should say what it shows ('Friday Bayan 14 Nov', 'Drone river').",
+   "why": "Named media are easier to find; media.search_semantic reads names when the picture model is off."
+  },
+  "clip.rename": {
+   "when": "A clip's role should be readable on the timeline: 'Hook', 'B-roll: river', 'Take 2'.",
+   "why": "Clear names let the owner check an AI edit fast."
+  }
+ }
+}

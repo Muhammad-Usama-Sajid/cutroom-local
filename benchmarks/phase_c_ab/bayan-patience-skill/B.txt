@@ -1,0 +1,13 @@
+clean_talk on 'bayan-patience'
+
+Keep the verses and the pause after each; shorten only the dead air; no music in a Bayan.
+
+1. clip.remove
+   {"clip_id": "e2187a035ac6470297e2c301e20c9f2e", "ripple": false}
+   Background music would play under both Quran verses (removed before the cut splits it).
+2. timeline.extract_many
+   {"ranges": [[9779, 10200]]}
+   Only the long pause at the join, shortened to 0.4 s; the pauses after verses kept.
+3. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.

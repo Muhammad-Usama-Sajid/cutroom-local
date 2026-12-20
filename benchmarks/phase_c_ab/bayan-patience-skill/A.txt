@@ -1,0 +1,13 @@
+clean_talk on 'bayan-patience'
+
+Remove the pauses of 0.7 s or more (the rules-based pause cut).
+
+1. timeline.extract_many
+   {"ranges": [[6349, 6949], [9729, 10000], [16576, 17176], [19908, 20000]]}
+   Pauses of 0.7 s or more, 150 ms kept beside speech.
+2. audio.cut_fades [Cutroom's own fix]
+   {"fade_ms": 10}
+   Rule 'Fades at audio cuts, music under speech': a short fade at every audio cut.
+3. track.state [Cutroom's own fix]
+   {"track_id": "a1", "duck_under": "v1", "duck_ratio": 6.0}
+   Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.

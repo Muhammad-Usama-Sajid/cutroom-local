@@ -1,0 +1,37 @@
+{
+  "format": "cutroom-playbook",
+  "version": 1,
+  "id": "reminder_short",
+  "title": "Reminder Short",
+  "best_for": "A talk Short of 20-60 s: one idea, the strongest line first, pauses tightened, punch-ins only on key lines, a few calm key words; no sound effects.",
+  "kinds": ["bayan_short"],
+  "beats": [
+    {"id": "hook", "seconds": [0, 3], "say": "The strongest true line first, as a whole sentence."},
+    {"id": "context", "seconds": [5, 20], "say": "Just enough for the hook to make sense."},
+    {"id": "payoff", "seconds": [10, 30], "say": "The lesson the hook promised."},
+    {"id": "close", "seconds": [2, 5], "say": "End on the strong line; no outro."}
+  ],
+  "families": ["structure", "framing", "captions", "overlays", "icons", "sound"],
+  "moves": ["keep", "trim_weak", "hook_first", "punch_in", "emphasis_word", "icon_accent", "nasheed_bed"],
+  "budgets": {
+    "visual_changes_per_min": 20,
+    "overlays_at_once": 1,
+    "graphics_per_min": 6,
+    "punch_ins_per_min": 6,
+    "sound_accents_per_min": 0,
+    "min_gap_ms": 3000,
+    "max_quiet_ms": 0
+  },
+  "timing": {"title_ms": 2500, "emphasis_ms": 2400, "icon_ms": 1800, "lower_third_ms": 3000, "closing_ms": 2500,
+             "punch_ms": 1800, "cold_open_ms": 3000, "pause_max_ms": 400, "pause_keep_ms": 250, "weak_min_ms": 0},
+  "placement": {"anchor": ["key_moment", "key_word"], "never_on_protected": true, "safe_area": true,
+                "off_faces": true},
+  "defaults": {"hook": "best_moment", "emphasis": "top_moments", "icon": "keyword", "words": "key_words"},
+  "look": {"zoom_to": 1.0, "punch_to": 1.12, "sparkles": "none"},
+  "crafts": {"fillers": true, "audio_clean": "talk", "colour": {"balance": true, "look": {}},
+             "transitions": {"kinds": [], "per_min": 0, "jump_cuts": "asked", "jump_kinds": ["cross_dissolve"],
+                             "jump_ms": 250, "jump_per_min": 3, "jump_gap_ms": 8000},
+             "sfx": {"per_min": 0},
+             "music": {"nasheed": "asked", "music": "asked", "under_speech_db": -18, "mood": "emotional"}},
+  "phrases": {}
+}

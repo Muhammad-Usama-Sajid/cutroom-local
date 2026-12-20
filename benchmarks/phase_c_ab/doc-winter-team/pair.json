@@ -1,0 +1,222 @@
+{
+ "id": "doc-winter-team",
+ "run": "2026-11-07 13:10:15",
+ "kind": "team",
+ "skill": "documentary-storytelling",
+ "skill_name": "Documentary storytelling",
+ "task": "doc-winter",
+ "goal": "documentary",
+ "about": "The basic fixture as a short documentary: winter footage with narration (0-10 s the hook, 10-20 s the turning point), a placeholder title, music, a portrait photo in the bin.",
+ "question": "Which edit is better (the same skills)?",
+ "order": {
+  "A": "team",
+  "B": "single planner"
+ },
+ "sides": {
+  "A": {
+   "variant": "team",
+   "skill_on": true,
+   "team": true,
+   "summary": "The members the approved plan needs. Editor: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed. Graphics: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed. Audio: The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.",
+   "steps": [
+    {
+     "cmd": "marker.add",
+     "reason": "The hook's chapter.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "marker.add",
+     "reason": "The story turns where the order comes.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.move",
+     "reason": "The hook line plays first; the title follows it.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "transition.add",
+     "reason": "One dip to black between the two acts.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "track.state",
+     "reason": "The music becomes a low bed under the narration.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "The placeholder becomes the film's title.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "graphic.add",
+     "reason": "A title where the second act begins.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The hook plays before any title",
+     "passed": true,
+     "detail": "0 text(s) over the hook line"
+    },
+    {
+     "name": "A title where the second act begins",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "Chapters at both acts",
+     "passed": true,
+     "detail": "markers at [0, 5000, 10000] ms"
+    },
+    {
+     "name": "Music as a low bed (-12 dB or lower)",
+     "passed": true,
+     "detail": "-14.0 dB"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 8,
+    "failed_steps": 0,
+    "own_fixes": 1,
+    "seconds": 2.7,
+    "requests": 4,
+    "prompt_characters": 43589,
+    "skill_loaded": true,
+    "skills_listed": [
+     "documentary-storytelling",
+     "bayan-etiquette"
+    ],
+    "checks_passed": 4,
+    "checks_total": 4,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "A.jpg",
+   "notes": []
+  },
+  "B": {
+   "variant": "single planner",
+   "skill_on": true,
+   "team": false,
+   "summary": "The hook, then the title; chapters at the beats; a title at the turning point; a low music bed.",
+   "steps": [
+    {
+     "cmd": "marker.add",
+     "reason": "The hook's chapter.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "marker.add",
+     "reason": "The story turns where the order comes.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "graphic.update",
+     "reason": "The placeholder becomes the film's title.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "clip.move",
+     "reason": "The hook line plays first; the title follows it.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "graphic.add",
+     "reason": "A title where the second act begins.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "track.state",
+     "reason": "The music becomes a low bed under the narration.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "transition.add",
+     "reason": "One dip to black between the two acts.",
+     "error": "",
+     "own_fix": false
+    },
+    {
+     "cmd": "track.state",
+     "reason": "Rule 'Fades at audio cuts, music under speech': the music goes down while someone speaks.",
+     "error": "",
+     "own_fix": true
+    }
+   ],
+   "findings": [],
+   "checks": [
+    {
+     "name": "The hook plays before any title",
+     "passed": true,
+     "detail": "0 text(s) over the hook line"
+    },
+    {
+     "name": "A title where the second act begins",
+     "passed": true,
+     "detail": ""
+    },
+    {
+     "name": "Chapters at both acts",
+     "passed": true,
+     "detail": "markers at [0, 5000, 10000] ms"
+    },
+    {
+     "name": "Music as a low bed (-12 dB or lower)",
+     "passed": true,
+     "detail": "-14.0 dB"
+    }
+   ],
+   "scores": {
+    "findings_left": 0,
+    "steps": 8,
+    "failed_steps": 0,
+    "own_fixes": 1,
+    "seconds": 2.3,
+    "requests": 1,
+    "prompt_characters": 22737,
+    "skill_loaded": true,
+    "skills_listed": [
+     "documentary-storytelling",
+     "bayan-etiquette"
+    ],
+    "checks_passed": 4,
+    "checks_total": 4,
+    "outcome": "ready",
+    "rounds": 0,
+    "own_rounds": 1
+   },
+   "faces": "YuNet (test_media)",
+   "still": "B.jpg",
+   "notes": []
+  }
+ },
+ "proxy": "same",
+ "favoured": "team",
+ "favoured_side": "A"
+}

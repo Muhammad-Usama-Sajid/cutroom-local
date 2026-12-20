@@ -1,0 +1,90 @@
+{
+  "renderer": 5,
+  "workers": 4,
+  "height": 360,
+  "samples": 5,
+  "ffmpeg_spawn_null_ms": {
+    "n": 5,
+    "median": 112.12,
+    "min": 108.3,
+    "max": 170.27
+  },
+  "effects": {
+    "render_frame_ms": {
+      "n": 5,
+      "median": 603.88,
+      "min": 535.45,
+      "max": 659.1
+    },
+    "ffmpeg_process_ms": {
+      "n": 5,
+      "median": 575.14,
+      "min": 515.55,
+      "max": 628.57
+    },
+    "python_overhead_ms": {
+      "n": 5,
+      "median": 28.74,
+      "min": 19.9,
+      "max": 30.53
+    }
+  },
+  "bypassed": {
+    "render_frame_ms": {
+      "n": 5,
+      "median": 453.65,
+      "min": 354.55,
+      "max": 586.79
+    },
+    "ffmpeg_process_ms": {
+      "n": 5,
+      "median": 407.37,
+      "min": 329.09,
+      "max": 538.2
+    },
+    "python_overhead_ms": {
+      "n": 5,
+      "median": 46.27,
+      "min": 25.46,
+      "max": 73.92
+    }
+  },
+  "example_command": [
+    "C:\\Users\\User\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\\ffmpeg-9.0.2-full_build\\bin\\ffmpeg.EXE",
+    "-hide_banner",
+    "-loglevel",
+    "error",
+    "-nostdin",
+    "-y",
+    "-filter_complex_threads",
+    "4",
+    "-threads",
+    "2",
+    "-noaccurate_seek",
+    "-ss",
+    "30.100",
+    "-i",
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cutroom-paused-breakdown-nnc2t4qt\\source.mp4",
+    "-/filter_complex",
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cutroom-paused-breakdown-nnc2t4qt\\.effects-0.cutroom-frame-a1q9m5wm.filters",
+    "-map",
+    "[video]",
+    "-an",
+    "-frames:v",
+    "1",
+    "-c:v",
+    "png",
+    "-threads",
+    "1",
+    "-pix_fmt",
+    "rgb24",
+    "-progress",
+    "pipe:1",
+    "-stats_period",
+    "0.1",
+    "-nostats",
+    "C:\\Users\\User\\AppData\\Local\\Temp\\cutroom-paused-breakdown-nnc2t4qt\\.effects-0.cutroom-frame-f_1hq7lz.png"
+  ],
+  "example_graph": ".effects-0.cutroom-frame-a1q9m5wm.filters",
+  "source_unchanged": true
+}

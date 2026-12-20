@@ -1,0 +1,12 @@
+{
+ "id": "podcast-multicam",
+ "name": "Podcast multicam",
+ "description": "Cuts a multicam podcast or interview: the close-up of whoever speaks (from the speaker labels), a wide shot every 30-60 s, no shot under 2 s, both voices at the same level.",
+ "goals": ["podcast"],
+ "languages": ["en", "ur", "hi"],
+ "version": "1.0.0",
+ "cutroom_versions": ">=0.5.0",
+ "requires": ["multicam.cut_to_angle", "audio.clip"],
+ "use_when": "A podcast or interview filmed with two or more synced cameras stacked on video tracks, with speaker labels in the transcript.",
+ "author": "Cutroom Local (first-party)"
+}

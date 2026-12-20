@@ -1,0 +1,245 @@
+{
+ "id": "animation_library",
+ "title": "Ready animations (the animation library)",
+ "about": "High-end ready animations for graphic.insert_motion_overlay, built to the level of the owner's training batch: dark glass cards with a thin light border, small grey labels, numbers that roll, lines that draw on, one accent colour. The brain names a preset and fills its words; it never designs one. Each preset's card is under \"presets\" (the same fields as a command card, plus \"how\": size, place and timing).",
+ "cost": "fast",
+ "commands": {
+  "motion.anim_presets": {
+   "when": "A plan needs a ready animation for a moment (a number, a chart, a price, a rating, a quote, a name, a place, a quiz, an ending) and should pick the preset and its words.",
+   "not_when": "The moment is recitation, a verse, a hadith or a dua; the plan already has a big card at that time.",
+   "why": "Picking from tested presets keeps every video at the training batch's level and fast to export.",
+   "pairs_with": ["graphic.insert_motion_overlay", "clip.cue_on_word"],
+   "limits": "Islamic presets (hadith_card, prayer_times, geometric_frame) are listed only in an Islamic video and show only the owner's own words."
+  }
+ },
+ "presets": {
+  "serif_keyword": {
+   "when": "One word carries the sentence: a hook line or a key line where the speaker stresses one word. Podcasts ('and the *Reason* why I say'), motivation ('this is *discipline*'), business ('the real *profit*'), fitness ('your *form* first'), relationships and family talks.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; never over the face; not with another big title on screen; not for more than one word in stars; not every sentence (once every 8-15 s at most).",
+   "why": "Two type voices - small clean sans and a large cream italic serif - make one word land without a box, the most used text style of the training batch.",
+   "where": "Hook (0-2 s) and key lines in the middle; Shorts and long videos; chest height (y 0.6-0.7), clear of the face and the captions.",
+   "how": "text 'small words *Key* small words' (the starred word is big); size 0.15 (key word share of the shorter side); 1.5-2.5 s, starting on the stressed word; mode focus (blur to sharp) or rise.",
+   "by_kind": {
+    "bayan_short": "The lesson word of a talk (Sabr, Shukr) in the hook or at the end; Urdu words use Nastaliq, never Arabic quotations.",
+    "motion_explainer": "Every key idea's one word, at most every 8 s.",
+    "family_moment": "One warm word (Together, Home) near the end."
+   },
+   "pairs_with": ["clip.cue_on_word", "captions.emphasise"],
+   "limits": "Never an Arabic quotation; one key word only; never over a protected part."
+  },
+  "lower_third": {
+   "when": "A person appears or speaks for the first time and the viewer should know who: interviews, podcasts, news, business owners, teachers, doctors, real estate agents, scholars in a Bayan.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; never over the face or the captions; not for the same person twice in a minute; not with another card on screen.",
+   "why": "A clean glass bar with a drawn accent line tells name and role in one look and leaves the picture alone.",
+   "where": "First 2-6 s of a person's first appearance; lower left (lower right for Urdu); y 0.78-0.84 above the captions; Shorts and long videos.",
+   "how": "text: the name, title: the role; size 0.05 (name height); 3-5 s; mode glass (bar) or line (only a drawn line).",
+   "by_kind": {
+    "bayan_long": "The speaker's name and title once near the start, mode line for a calm look.",
+    "bayan_short": "Only when the speaker is not the channel's own.",
+    "motion_explainer": "Guests and experts at their first answer."
+   },
+   "pairs_with": ["clip.cue_on_word", "speakers.rename"],
+   "limits": "Names only as the owner gives them; never a brand logo."
+  },
+  "quote_card": {
+   "when": "A quotation someone said is the point of the moment: motivation, history, business advice, book reviews, education, a teacher's saying, a scholar's words in Urdu or English.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua (use hadith_card for a hadith translation, Quran captions for a verse); never an Arabic quotation (refused); not longer than 120 letters; never over the face.",
+   "why": "A large serif quote on dark glass reads like a page from a book: calm and trusted.",
+   "where": "Middle of a video while the speaker quotes, or the ending thought; upper middle (y 0.38-0.45); Shorts and long videos.",
+   "how": "text: the quote, title: who said it, items: one line (book, year, role); size 0.84 (card width); 4-6 s (1 s per 15 letters, at least 3 s).",
+   "by_kind": {
+    "bayan_long": "An Urdu saying of a scholar, the owner's own words only.",
+    "motion_explainer": "One quote per section at most.",
+    "family_moment": "A short saying at the end over a calm shot."
+   },
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Only words the owner or the speaker says; never generated quotes; never an Arabic quotation."
+  },
+  "stat_card": {
+   "when": "One number is the news: sales, followers, money saved, weight lost, homes sold, students taught, years of work. Finance, business, real estate, fitness, creators' growth, education results.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; not for numbers nobody said; not with another chart on screen; never over the face.",
+   "why": "A big rolling number with a small grey label and a change chip is the training batch's most used data card (the '155 Total Listing Sold' card).",
+   "where": "The moment the number is said; middle of the frame over the chest (y 0.55-0.65); hooks with a big result; Shorts and long videos.",
+   "how": "text: the number (155, $12,400, 2.4M), title: the label, items: one change (+24% or -8%); mode spark adds a small line chart; size 0.66 (card width); 2.5-4 s; the number rolls in 0.9 s.",
+   "by_kind": {
+    "motion_explainer": "Every key figure, one at a time.",
+    "bayan_short": "Rare; only a real count the speaker gives (for example years of teaching)."
+   },
+   "pairs_with": ["clip.cue_on_word", "graphic.insert_motion_overlay"],
+   "limits": "Only real numbers from the speech or the owner; one accent colour."
+  },
+  "compare_bars": {
+   "when": "Two to four amounts are compared: result vs effort, before vs after, plan A vs plan B, this year vs last year, protein vs carbs. Productivity, fitness, finance, marketing, study tips.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; more than 4 rows (use bar_chart); never over the face; not with another card.",
+   "why": "Thin bars that fill one after another while their numbers roll make a comparison clear in two seconds (training batch: Result 154% / Effort 100%).",
+   "where": "When the comparison is said; lower middle (y 0.62-0.7) under the face; Shorts and long videos.",
+   "how": "items 'Label: 154%' (1-4); title: a small header; size 0.74 (card width); 3-4 s; over 100 % a dotted line marks 100 %.",
+   "by_kind": {"motion_explainer": "Before / after results and A / B choices."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Numbers only from the speech; the first row is the accent row."
+  },
+  "bar_chart": {
+   "when": "A trend over a few steps or a ranking: views per month, sales per year, prices by area, scores by subject, steps per day. Business, YouTube growth, real estate, education, health.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; one or seven-plus values; numbers nobody said; never over the face.",
+   "why": "Bars that grow from the base line one by one, the biggest in the accent colour, show the story of the numbers at once.",
+   "where": "Middle of the frame (y 0.45-0.55) while the numbers are explained; long videos and Shorts with a speaker layout.",
+   "how": "items 'Label: 40' (2-6); title: the header; size 0.86 (card width); 3-5 s; bars 90 ms apart.",
+   "by_kind": {"motion_explainer": "Each data point of a section; pairs well with layout.speaker speaker_bottom."},
+   "pairs_with": ["layout.speaker", "clip.cue_on_word"],
+   "limits": "Real numbers only; at most one chart on screen."
+  },
+  "line_chart": {
+   "when": "Growth or change over time: channel growth, savings, a stock, weight over weeks, learning curve, temperature. Finance, creators, fitness, science.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; made-up trends presented as data; never over the face; not with another card.",
+   "why": "A glowing line that draws on to a bright end point (the training batch's curve) shows 'it went up' faster than any number.",
+   "where": "The moment the change is told; middle (y 0.5); hooks ('look at this curve') and results; Shorts and long videos.",
+   "how": "items 'Label: 10' (3-8 points) or none for a growth curve; text: the end chip (+320%); title: the header; size 0.86; 3.5-5 s (the line draws in 1.3 s).",
+   "by_kind": {"motion_explainer": "Growth stories and results."},
+   "pairs_with": ["clip.cue_on_word", "layout.speaker"],
+   "limits": "A curve without items is a picture of growth, not data: say so in the words."
+  },
+  "rating_stars": {
+   "when": "A score or review is mentioned: product reviews, restaurants and cooking, apps, books, hotels and travel, courses, client feedback.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; scores nobody gave; never over the face.",
+   "why": "Stars that fill one after another with the score rolling make the verdict feel earned.",
+   "where": "When the verdict is said, often near the end of a review; middle or lower middle (y 0.6); Shorts and long videos.",
+   "how": "value 0-5 (halves too), text: the score shown (else the value), title: a grey line (2,140 reviews); size 0.72; 2.5-3.5 s.",
+   "by_kind": {"motion_explainer": "Reviews and comparisons.", "family_moment": "A playful family verdict (5 stars for mum's cooking)."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Gold stars unless color is given; real scores only."
+  },
+  "price_tag": {
+   "when": "A price or a deal matters: product launches, sales and discounts, real estate prices, course prices, budget tips, cooking costs.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; prices nobody said; never over the face; not with another card.",
+   "why": "The old price struck through, the new one rising big and a discount chip popping in tell the deal without words.",
+   "where": "When the price is said; middle (y 0.6); offers near the end of a sales video; Shorts mostly.",
+   "how": "text: the new price, items: the old price (optional; the discount is worked out), title: the product's name; size 0.62; 2.5-4 s.",
+   "by_kind": {"motion_explainer": "Prices in reviews and comparisons."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Prices exactly as said; no brand logos."
+  },
+  "specs_card": {
+   "when": "Two to four facts side by side: beds / baths / size in real estate; calories / protein / time in cooking and fitness; RAM / storage / battery in tech; duration / cost / level for a course; distance / days / budget in travel.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; more than 4 facts; never over the face; not with another card.",
+   "why": "Big values with small grey labels and thin dividers read like a product page: fast and premium.",
+   "where": "When the facts are listed; lower middle (y 0.62-0.7); Shorts and long videos.",
+   "how": "items 'Label: value' (2-4), title: a header; size 0.9 (card width); 3-4 s; cells 90 ms apart, numbers roll.",
+   "by_kind": {"motion_explainer": "A product's key facts in one card.", "family_moment": "A trip's facts (days, cities)."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Facts as given; short labels (one word works best)."
+  },
+  "callout_pointer": {
+   "when": "One detail in the picture should be seen: a product feature, a part of a machine, a dish's ingredient, a room in a house tour, a setting on a screen, a place in a landscape.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; pointing at a face or a person's body; without knowing where the thing is (x / y from the video map); several at once.",
+   "why": "A pulsing dot and a thin line that draws out to a glass label guide the eye like a pro product video.",
+   "where": "x / y on the thing itself; the label goes to the side with more room; 2-3 s while it is talked about; Shorts and long videos.",
+   "how": "text: the label, title: a small grey line above; x / y: the point (shares of the frame); 2-3 s.",
+   "by_kind": {"motion_explainer": "Each feature as it is named.", "family_moment": "A small detail (a gift, a dish)."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Never on a face; short labels (2-4 words)."
+  },
+  "spotlight": {
+   "when": "Everything but one spot should fade: a detail in a tutorial, the key part of a chart, a person in a group photo, a product on a table, the spot of a trick.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; long holds (over 3 s); with other overlays; when the spot moves fast.",
+   "why": "Darkening the rest is the strongest way to say 'look here' without covering anything.",
+   "where": "x / y on the spot, size the circle's width; 1.5-3 s; Shorts and tutorials.",
+   "how": "x / y the middle, size 0.42 (circle width); text: an optional word under it; 1.5-3 s.",
+   "by_kind": {"motion_explainer": "The one detail of a screen or picture."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "The spot must stay still while it shows."
+  },
+  "location_pin": {
+   "when": "A place is named: travel and vlogs, real estate areas, news locations, a business's branch, a historic place, where a family lives or visits.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; never a picture of a holy place made by Cutroom (a named pin only); never over a face.",
+   "why": "A pin that drops with a soft bounce and a ripple, with a glass name label, gives a place a clear moment.",
+   "where": "x / y where the place is in the picture (or a free area); 2-3 s when the place is named; Shorts and long videos.",
+   "how": "text: the place, title: a grey line (city or country); x / y the pin's tip; size 0.06 (pin width); 2-3 s.",
+   "by_kind": {"family_moment": "The city of a family trip.", "bayan_long": "A historic place the speaker names, as a pin only."},
+   "pairs_with": ["clip.cue_on_word", "map.insert"],
+   "limits": "No map tiles and no pictures of holy places; names only."
+  },
+  "quiz_card": {
+   "when": "The viewer is asked a question and the answer comes after a pause: education, kids, general knowledge, finance tips, language learning, true / false myths in health and fitness.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; questions with no clear right answer; shorter than 3 s (no time to think); never over the face.",
+   "why": "A timer line and the right option lighting up with a tick turns watching into playing, which keeps people to the end.",
+   "where": "Hooks ('can you answer this?') and the middle of lessons; middle of the frame (y 0.55); Shorts mostly.",
+   "how": "text: the question, items: 2-4 options, value: the right one (1-4); mode true_false for True / False; size 0.86; 4-7 s (the answer shows at about 60 %).",
+   "by_kind": {"motion_explainer": "A question per section.", "family_moment": "A family quiz moment for kids."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Right answers only from the owner or the speaker."
+  },
+  "pros_cons": {
+   "when": "Good and bad points are weighed: product reviews, career and study choices, tools, diets, cities to live in, buying vs renting.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; one-sided lists (use info_card); more than 8 points; never over the face.",
+   "why": "Two glass columns with ticks and crosses built row by row make a balanced judgement easy to follow.",
+   "where": "The middle of a review or the summary at the end; y 0.55-0.65; Shorts and long videos.",
+   "how": "items '+ good point' and '- bad point' (2-8, at least one of each), title 'Pros | Cons' (optional); size 0.92 (both columns); 4-6 s.",
+   "by_kind": {"motion_explainer": "The verdict of a comparison."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "Short points (2-4 words)."
+  },
+  "news_banner": {
+   "when": "A headline is announced: news and updates, an event, a launch, a channel announcement, a school or community notice, breaking information in a vlog.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; long sentences (over 70 letters); over the captions; for ordinary lines (it means news).",
+   "why": "A slim glass banner with an accent tag that slides in is the language of news: it gives the line weight.",
+   "where": "Low in the frame (y 0.76-0.8), above the captions; at the start of a news item; Shorts and long videos.",
+   "how": "text: the headline, title: the tag (default BREAKING); mode live adds a pulsing dot; size 0.92 (banner width share); 3-5 s.",
+   "by_kind": {"motion_explainer": "Section headlines in news-style explainers."},
+   "pairs_with": ["clip.cue_on_word"],
+   "limits": "No real channel names or logos."
+  },
+  "podcast_speaker": {
+   "when": "A podcast or interview speaker is introduced or starts talking: podcasts, panel talks, interviews, Q&A, Islamic talk shows with two speakers.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; never over the face; not each time the speaker changes (only the first time or after a long break).",
+   "why": "A glass pill with an initial badge and a moving sound wave says 'this person is talking now' in podcast style.",
+   "where": "Lower left (lower right for Urdu), y 0.8; at a speaker's first answer; long videos and clips.",
+   "how": "text: the name, title: the role; size 0.046 (name height); 3-5 s.",
+   "by_kind": {"bayan_long": "A guest scholar's name in a talk show, once."},
+   "pairs_with": ["speakers.rename", "clip.cue_on_word"],
+   "limits": "The sound wave is a drawing, not the real audio."
+  },
+  "follow_card": {
+   "when": "The ending call to follow the channel: every creator's outro, the end of a Short, after a strong tip.",
+   "not_when": "In an Islamic video: never over recitation, a verse, a hadith or a dua; in the first half of a video; more than once; with the comment box at the same time.",
+   "why": "A clean glass card whose button is pressed and turns to 'Following' with a tick asks without shouting.",
+   "where": "The last 2-4 s; lower middle (y 0.7); Shorts and long videos.",
+   "how": "text: the channel handle, title: a line (New video every Friday), items: the button word and the word after the press; size 0.84; 3-4 s.",
+   "by_kind": {"bayan_short": "A calm ending card after the lesson line.", "family_moment": "Rare; family videos end on the moment."},
+   "pairs_with": ["graphic.insert_motion_overlay"],
+   "limits": "No platform logos or platform colours; the owner's own handle only."
+  },
+  "hadith_card": {
+   "when": "Only in an Islamic video: the speaker explains a hadith or a dua and its translation should be read, with its reference.",
+   "not_when": "Over recitation, a verse, a hadith being recited or a dua being said (the command refuses protected parts); never Arabic text (refused; Quran captions show verses); never generated or paraphrased text; not in a video that is not Islamic.",
+   "why": "A calm glass card with a thin gold border and a geometric star gives the words respect and lets them be read.",
+   "where": "After the hadith is said, while it is explained; upper middle (y 0.45); Shorts and long Bayans.",
+   "how": "text: the translation exactly as the owner gives it (Urdu or English), title: the reference; mode dua for a dua's translation; size 0.86; 1 s per 12 letters, at least 4 s.",
+   "by_kind": {
+    "bayan_long": "One card per hadith explained, never over the recitation of it.",
+    "bayan_short": "The one hadith of the Short, after it is said."
+   },
+   "pairs_with": ["quran.captions"],
+   "limits": "Text ONLY from the owner (verified); no Arabic; no music under it; never over a protected part."
+  },
+  "prayer_times": {
+   "when": "Only in an Islamic video: prayer times for a city and day the owner gives (Ramadan videos, mosque notices, travel reminders).",
+   "not_when": "Over recitation, a verse, a hadith or a dua; times Cutroom did not get from the owner (never computed or guessed); a video that is not Islamic.",
+   "why": "A clear glass timetable with the next prayer lit is useful and calm.",
+   "where": "Middle (y 0.55); the start of a reminder Short or a notice; 4-6 s.",
+   "how": "items 'Fajr: 05:12' (2-6), title: the place and day, value: the row that lights; size 0.74.",
+   "by_kind": {"bayan_short": "A Ramadan or Jumu'ah reminder with the owner's times."},
+   "pairs_with": ["graphic.insert_motion_overlay"],
+   "limits": "Times only from the owner; never generated."
+  },
+  "geometric_frame": {
+   "when": "Only in an Islamic video: an elegant frame for a title moment, a reminder or the opening of a Bayan.",
+   "not_when": "Over recitation, a verse, a hadith or a dua; over the whole video (2-5 s only); with other overlays; a video that is not Islamic.",
+   "why": "A thin gold double border with eight-point stars draws on round the picture: dignified, never loud.",
+   "where": "The opening title or a closing reminder; the whole frame (inset 0.05); 2-5 s.",
+   "how": "text: an optional heading (the owner's words); size 0.05 (inset share); 2-5 s; the border draws in 1.1 s.",
+   "by_kind": {"bayan_long": "The opening title moment.", "bayan_short": "The ending reminder."},
+   "pairs_with": ["graphic.insert_motion_overlay"],
+   "limits": "No pictures of holy places; no Quran text unless the owner gives verified text (and then Quran captions)."
+  }
+ }
+}

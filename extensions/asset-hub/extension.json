@@ -1,0 +1,14 @@
+{
+  "id": "asset-hub",
+  "name": "Asset Hub",
+  "version": "0.2.0",
+  "api_version": 2,
+  "cutroom_versions": ">=0.5.0,<1.0",
+  "entry": "main.py",
+  "author": "Cutroom",
+  "command_prefix": "asset",
+  "description": "Finds free photos, video, icons, sounds and textures (Pexels, Unsplash, Pixabay, Openverse, Wikimedia Commons, Iconify, Freesound, Poly Haven), downloads them into the asset library with their licence and credit, finishes them (recolour, crop, colour match, background removal, animation) and generates pictures with a Gemini key that allows it, or a local placeholder card when none does. Adds the asset.search, asset.fetch, asset.generate, asset.finish and asset.credits commands for Auto Edit and the Self-Test.",
+  "permissions": ["commands", "read_project", "edit_project", "panel", "background_jobs", "network", "media_import",
+                  "templates", "model_providers", "render", "command_layer", "asset_library"],
+  "self_check": true
+}
